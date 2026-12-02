@@ -7,7 +7,6 @@ fig3_motion_chemistry    slow-motion similarity per family; charged and proline 
 fig4_validation          AlphaFold vs crystal compliance
 """
 import os
-import sys
 
 import matplotlib
 
@@ -23,8 +22,21 @@ DATA = os.path.join(RESEARCH, "data")
 VAL = os.path.join(RESEARCH, "validation")
 OUT = os.path.join(HERE, "figures")
 os.makedirs(OUT, exist_ok=True)
-sys.path.insert(0, RESEARCH)
-import analyze as A  # noqa: E402  (loader and helpers reused, analyze.py not edited)
+
+
+def load_tpiA():
+    """Figure 1 input: the committed tpiA pilot table, Bacteria + Archaea only.
+
+    Same row filter as analyze.load() (minus its taxonomy merge, which fig1 does
+    not use), so it needs no file outside the repository's committed tables.
+    """
+    cols = ["ogt", "n", "compliance", "compliance_median", "contacts", "rg"]
+    df = pd.read_csv(os.path.join(DATA, "pilot_tpiA.csv"))
+    df = df[df.domain.isin(["Bacteria", "Archaea"])].copy()
+    df = df.replace([np.inf, -np.inf], np.nan).dropna(subset=cols)
+    df = df[(df[cols[1:]] > 0).all(axis=1)].reset_index(drop=True)
+    df["T_K"] = df.ogt + 273.15
+    return df, None
 
 # Okabe-Ito colour-blind-safe palette
 BLUE, ORANGE, GREEN, PINK = "#0072B2", "#D55E00", "#009E73", "#CC79A7"
@@ -79,7 +91,7 @@ def forest_order(pooled):
 # Figure 1: the ancestry trap, tpiA
 # ----------------------------------------------------------------------------
 def fig1():
-    df, _ = A.load("tpiA", DATA)
+    df, _ = load_tpiA()
     x = df.ogt.values
     y = np.log(df.compliance.values)
     lT = np.log(df.T_K.values)

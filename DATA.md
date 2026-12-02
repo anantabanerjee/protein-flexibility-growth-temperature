@@ -17,14 +17,27 @@ The repository does not include the datasets below. They are either third-party 
 ## Growth temperatures: `research/data/temperature_data.tsv`
 
 - **What:** optimal growth temperature (OGT) for each prokaryote, with NCBI taxonomy columns (taxid, phylum, class, order, family, genus).
-- **Source:** the scripts cite Zenodo record 1175609 (`research/pilot.py`, docstring). The project brief cites DOI 10.5281/zenodo.1175608. These two identifiers differ and must be checked against the Zenodo record before publishing. Download URL: see script.
-- **Re-creation:** no script in this repository downloads or builds this file. The scripts only read it. It must be obtained from the source above and placed at `research/data/temperature_data.tsv`.
+- **Source:** Zenodo record 1175609, "Growth temperatures for 21,498 microorganisms" (licence CC-BY-SA 4.0, published 2018-02-26). The file is `temperature_data.tsv` (4,659,306 bytes, MD5 `631fef3c2598ada3a87acf6a6871081a` as published by Zenodo). Zenodo 10.5281/zenodo.1175608 is the all-versions concept DOI; it resolves to this record, so cite 10.5281/zenodo.1175609 for this version.
+- **Re-creation:** `research/fetch_data.py` reads the download URL and MD5 from the Zenodo API record (`https://zenodo.org/api/records/1175609`), downloads the file into `research/data/`, and checks the MD5 before writing. It does not overwrite an existing file unless run with `--force`, and it prints the size and SHA-256 of the file.
 
 ## ProMelt melting temperatures: `research/data/meltome/`
 
-- **What:** the ProMelt training, validation and test CSV files (ProteinID, Organism, Tm, Method, cluster, Length, sequence) derived from the Meltome data.
-- **Source:** Zenodo record 20067528, as described in `research/meltome.py` (docstring). Download URL: see script.
-- **Re-creation:** no script downloads these files. Place `train_promelt_seq.csv`, `val_promelt_seq.csv` and `test_promelt_seq.csv` in `research/data/meltome/`. `research/meltome.py` and `research/calibrate.py` read them.
+- **What:** the ProMelt training, validation and test CSV files (ProteinID, Organism, Tm, Method, cluster, Length, sequence).
+- **Source:** Zenodo record 20067528, "Training and evaluation datasets for the TmProt tool" (Pailozian K, Kohout P, Damborsky J, Mazurenko S; published 2026-05-07; licence CC-BY-4.0). This is a **third-party derived dataset**: the ProMelt training data are compiled from the Meltome Atlas (Jarzab et al., 2020) and ProThermDB (Nikam et al., 2021), and the record also contains five biophysical validation sets that this project does not use. Cite the original sources as well as the Zenodo record.
+- **Re-creation:** no script downloads these files. Download the record from Zenodo and place `train_promelt_seq.csv`, `val_promelt_seq.csv` and `test_promelt_seq.csv` in `research/data/meltome/`. `research/meltome.py`, `research/calibrate.py` and `research/orthologs.py` read them.
+
+## Derived tables committed with their inputs excluded
+
+Two result tables are committed, but the files they were computed from are not. Those inputs contain third-party measured melting temperatures (ProMelt/Meltome) and the UniProt/KEGG lookups, whose licence has not been checked, so they stay out of Git (see `.gitignore`).
+
+- **`research/data/calibrate_summary.csv`**: the within-species calibration summary, written by the `analyze` step of `research/calibrate.py`. Its inputs are `research/data/calibrate.csv`, `calibrate_sample.csv` and `calibrate_fetch.csv`, which are built from `research/data/meltome/` and the AlphaFold models in `research/data/af/`. To regenerate: place the ProMelt CSVs (above), then run from `research/`: `../.venv/bin/python -I calibrate.py sample`, then `calibrate.py fetch` (downloads AlphaFold models), `calibrate.py features`, and `calibrate.py analyze`.
+- **`research/data/ortholog_slopes.csv`**: the per-group ortholog slopes, written by `research/orthologs.py`. Its inputs are `research/data/ortholog_tm.csv` and `ortholog_tm_eggnog.csv` (built from `research/data/meltome/` and the UniProt/KEGG annotations cached in `research/data/uniprot_cache/`). To regenerate: place the ProMelt CSVs, make sure the network is available to UniProt and KEGG, then run `../.venv/bin/python -I orthologs.py` from `research/`. The UniProt cache is re-created if it is missing. Results can differ slightly if UniProt or KEGG has changed since the table was made.
+
+## Ortholog annotations: `research/data/uniprot_cache/`
+
+- **What:** cached UniProt and KEGG responses used to group orthologs.
+- **Source:** `https://rest.uniprot.org/` and `https://rest.kegg.jp/` (in `research/orthologs.py`).
+- **Re-creation:** `research/orthologs.py` fetches and caches these again.
 
 ## Crystal structures and UniProt entries for validation: `research/validation/cache/`
 
@@ -38,6 +51,8 @@ The repository does not include the datasets below. They are either third-party 
 
 ## Order of setup
 
-1. Place `temperature_data.tsv` and the three ProMelt CSVs as described above.
-2. Run `research/pilot.py` for each gene (this fills `data/af/`).
-3. Run the remaining scripts as listed in `README_PUBLIC.md`.
+1. Install the environment: `python3 -m venv .venv` and `.venv/bin/pip install -r requirements.txt`.
+2. Run `research/fetch_data.py` to place `research/data/temperature_data.tsv`.
+3. Place the three ProMelt CSVs in `research/data/meltome/` (only needed for `meltome.py`, `calibrate.py` and `orthologs.py`).
+4. Run the per-family structure step (`research/pilot.py <gene>` for each of the 11 families) to fill `data/af/`.
+5. Run the remaining scripts in the order given in `README.md`.

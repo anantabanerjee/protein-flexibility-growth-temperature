@@ -86,3 +86,13 @@ Any departure from this document (a bug fix, a family that cannot be processed, 
 - **Noisy temperatures.** About 40% of species sit at default laboratory values, which biases slopes toward zero. The secondary analysis in section 7 probes this but does not remove it.
 - **Predicted, single-chain structures.** Salt bridges and contacts come from AlphaFold models without partners or ligands.
 - **Family selection.** Families are single-gene, well-annotated, mostly housekeeping proteins from reviewed UniProt entries. Results may not transfer to other protein classes.
+
+## Amendment 1 (2026-12-02, before any confirmatory analysis was run)
+
+While testing `confirm.py` on the 11 exploratory families, the species-cluster interval for the flexibility slope came out narrower than the conventional across-family interval ([+0.01, +0.11] against [−0.04, +0.15]). The reason: resampling species treats the set of families as fixed, so it does not carry the uncertainty that comes from families differing from one another. Each interval misses something the other covers.
+
+Stricter rule, replacing the last sentence of "Multiplicity" in section 5: a test is **confirmed** only if (i) the species-cluster interval meets its criterion, (ii) its Holm-corrected p-value is at most 0.05, and (iii) the across-family interval meets the same criterion. The across-family interval is the Hartung-Knapp interval of the pooled estimate (95% for T1a and T3, 90% for T1b and T4); for T2 it is the 95% t-interval of the per-family attenuation s × (L1 − L4), with families as the units.
+
+Also recorded: the feature table built by `confirm.py` leaves out the apolar-surface signature (slow to compute, secondary only). It will be added later as a secondary result. No confirmatory data had been analysed when this amendment was written.
+
+**Code check before the run (2026-12-02).** `confirm.py` was tested on the 11 exploratory families only. A bug was found and fixed in that test: saving the feature table rounded taxonomy ID numbers above one million, which merged a few unrelated taxonomic families. After the fix, two runs give identical output, and the 704 per-family estimates match the earlier audit to five decimal places. Per-family standard errors differ slightly from the earlier audit because the bootstrap depends on row order. Known quirk kept as is: a family with very few species at the within-family level can get an enormous standard error and so almost no weight.

@@ -1,0 +1,8 @@
+species,n_proteins,median_Tm,p10_Tm,p90_Tm,growth_temp_C,gap_median,gap_p10
+Oleispira antarctica,1349,41.79,37.596,48.956,15.0,26.79,22.596
+Saccharomyces cerevisiae,1935,49.54,43.582,53.97,28.0,21.54,15.582
+Bacillus subtilis,1549,44.05,39.13,50.944,30.0,14.05,9.13
+Escherichia coli,2280,51.495,45.28,61.662,36.0,15.495,9.28
+Geobacillus stearothermophilus,776,70.27,63.575,77.09,54.0,16.27,9.575
+Picrophilus torridus,907,71.54,66.18,79.52,55.0,16.54,11.18
+Thermus thermophilus,1273,85.92,77.382,93.778,71.0,14.92,6.382

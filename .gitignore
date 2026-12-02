@@ -1,0 +1,36 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# OS and editor files
+.DS_Store
+
+# Local Claude Code settings
+.claude/
+
+# Downloaded third-party data: not redistributed, too large, or re-created by the scripts (see DATA.md)
+research/data/af/
+research/data/af_filt/
+research/data/meltome/
+research/data/temperature_data.tsv
+research/validation/cache/
+research/logs/
+
+# Private notes: name other people or are internal planning
+CLAUDE.md
+LOG.md
+research/RESEARCH_LOG.md
+research/*_BRIDGE.md
+research/OPPORTUNITIES.md
+research/RULES_CHECK.md
+research/BIG_PROJECT_PLAN.md
+research/PHASE2_NOTES.md
+research/NOVELTY_CHECK.md
+research/NOVELTY_PHASE0.md
+research/CLOSEST_PAPERS.md
+research/READING_NOTES.md
+research/paper1/*.md
+
+ROADMAP_PRIVATE.md
+01-random-walk/

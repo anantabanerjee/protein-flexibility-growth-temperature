@@ -1,0 +1,9 @@
+gene,ref_kind,ref_acc,rerun,n_species,n_positions_tested,n_sig_original,n_sig_rerun,n_survive_same_sign,survive_frac,n_sig_own_col_gap_gt10,n_sig_own_or_adjacent_gap_gt10,n_covered_cols_gap_gt10,n_covered_cols
+cmk,E. coli K12,P0A6I0,baseline,253,217,42,42,42,1,2,3,13,217
+cmk,E. coli K12,P0A6I0,R1_len_within_5pct,233,217,42,49,40,0.9524,,,,
+cmk,E. coli K12,P0A6I0,R2_gapfree_pm5,253,217,42,49,41,0.9762,,,,
+cmk,E. coli K12,P0A6I0,R3_identity_covariate,253,217,42,58,42,1,,,,
+rnhA,E. coli K12,P0A7Y4,baseline,169,136,35,35,35,1,2,3,3,136
+rnhA,E. coli K12,P0A7Y4,R1_len_within_5pct,131,136,35,39,24,0.6857,,,,
+rnhA,E. coli K12,P0A7Y4,R2_gapfree_pm5,169,136,35,32,30,0.8571,,,,
+rnhA,E. coli K12,P0A7Y4,R3_identity_covariate,169,136,35,29,23,0.6571,,,,

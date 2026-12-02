@@ -1,0 +1,88 @@
+section,method,metric,value,note
+1_describe,Meltome/TPP,proteins,41916,
+1_describe,Meltome/TPP,species,13,
+1_describe,Meltome/TPP,proteins_per_species_min,776,
+1_describe,Meltome/TPP,proteins_per_species_median,1935.0,
+1_describe,Meltome/TPP,proteins_per_species_max,13633,
+1_describe,Meltome/TPP,Tm_min,27.58,
+1_describe,Meltome/TPP,Tm_max,98.99,
+1_describe,Meltome/TPP,Tm_median,50.56,
+1_describe,Meltome/TPP,species_list,Arabidopsis thaliana (2485); Bacillus subtilis (1549); Caenorhabditis elegans (3311); Danio rerio (3484); Drosophila melanogaster (1629); Escherichia coli (2280); Geobacillus stearothermophilus (776); Homo sapiens (13633); Mus musculus (7305); Oleispira antarctica (1349); Picrophilus torridus (907); Saccharomyces cerevisiae (1935); Thermus thermophilus (1273),
+1_describe,TPP/ProTherm,proteins,2008,
+1_describe,TPP/ProTherm,species,1,
+1_describe,TPP/ProTherm,proteins_per_species_min,2008,
+1_describe,TPP/ProTherm,proteins_per_species_median,2008.0,
+1_describe,TPP/ProTherm,proteins_per_species_max,2008,
+1_describe,TPP/ProTherm,Tm_min,42.33,
+1_describe,TPP/ProTherm,Tm_max,66.64,
+1_describe,TPP/ProTherm,Tm_median,53.33,
+1_describe,TPP/ProTherm,species_list,Toxoplasma gondii (2008),
+1_describe,LiP-MS,proteins,1517,
+1_describe,LiP-MS,species,4,
+1_describe,LiP-MS,proteins_per_species_min,127,
+1_describe,LiP-MS,proteins_per_species_median,155.5,
+1_describe,LiP-MS,proteins_per_species_max,1079,
+1_describe,LiP-MS,Tm_min,26.57,
+1_describe,LiP-MS,Tm_max,90.99,
+1_describe,LiP-MS,Tm_median,74.93,
+1_describe,LiP-MS,species_list,Escherichia coli (168); Homo sapiens (143); Saccharomyces cerevisiae (127); Thermus thermophilus (1079),
+2_growth,Meltome/TPP,species_with_growth_T,7,Bacillus subtilis=30; Escherichia coli=36; Geobacillus stearothermophilus=54; Oleispira antarctica=15; Picrophilus torridus=55; Saccharomyces cerevisiae=28; Thermus thermophilus=71
+2_growth,Meltome/TPP,proteins_with_growth_T,10069,
+2_growth,Meltome/TPP,species_without_growth_T,6,Arabidopsis thaliana; Caenorhabditis elegans; Danio rerio; Drosophila melanogaster; Homo sapiens; Mus musculus
+2_growth,TPP/ProTherm,species_with_growth_T,1,Toxoplasma gondii=35
+2_growth,TPP/ProTherm,proteins_with_growth_T,2008,
+2_growth,TPP/ProTherm,species_without_growth_T,0,
+2_growth,LiP-MS,species_with_growth_T,3,Escherichia coli=36; Saccharomyces cerevisiae=28; Thermus thermophilus=71
+2_growth,LiP-MS,proteins_with_growth_T,1374,
+2_growth,LiP-MS,species_without_growth_T,1,Homo sapiens
+3_main,Meltome/TPP,species_included,7,Bacillus subtilis; Escherichia coli; Geobacillus stearothermophilus; Oleispira antarctica; Picrophilus torridus; Saccharomyces cerevisiae; Thermus thermophilus
+3_main,Meltome/TPP,growth_T_min,15.0,
+3_main,Meltome/TPP,growth_T_max,71.0,
+3_main,Meltome/TPP,proteins_included,10069,
+3_main,Meltome/TPP,a_species_n,7,
+3_main,Meltome/TPP,a_spearman_rho,0.964,
+3_main,Meltome/TPP,a_spearman_p,0.0005,
+3_main,Meltome/TPP,a_slope,0.843,
+3_main,Meltome/TPP,a_slope_CI95,0.640 to 1.047,"OLS, t-based, df=n-2"
+3_main,Meltome/TPP,b_between_species_share_of_Tm_var,0.8861,"one-way, protein level; n/a if <2 species"
+3_main,Meltome/TPP,c_protein_slope,0.831,"pooled OLS, no species effect"
+3_main,Meltome/TPP,c_slope_boot_CI95,0.617 to 1.022,"species bootstrap, 2000 draws, seed 0, 0 draws skipped (one growth T)"
+3_main,TPP/ProTherm,species_included,1,Toxoplasma gondii
+3_main,TPP/ProTherm,growth_T_min,35.0,
+3_main,TPP/ProTherm,growth_T_max,35.0,
+3_main,TPP/ProTherm,proteins_included,2008,
+3_main,TPP/ProTherm,a_species_n,1,fewer than 3 species: no species-level regression
+3_main,TPP/ProTherm,b_between_species_share_of_Tm_var,n/a,"one-way, protein level; n/a if <2 species"
+3_main,TPP/ProTherm,c_protein_slope,n/a,one species: slope not estimable
+3_main,LiP-MS,species_included,3,Escherichia coli; Saccharomyces cerevisiae; Thermus thermophilus
+3_main,LiP-MS,growth_T_min,28.0,
+3_main,LiP-MS,growth_T_max,71.0,
+3_main,LiP-MS,proteins_included,1374,
+3_main,LiP-MS,a_species_n,3,
+3_main,LiP-MS,a_spearman_rho,0.5,
+3_main,LiP-MS,a_spearman_p,0.6667,
+3_main,LiP-MS,a_slope,0.819,
+3_main,LiP-MS,a_slope_CI95,-3.999 to 5.637,"OLS, t-based, df=n-2"
+3_main,LiP-MS,b_between_species_share_of_Tm_var,0.7389,"one-way, protein level; n/a if <2 species"
+3_main,LiP-MS,c_protein_slope,0.802,"pooled OLS, no species effect"
+3_main,LiP-MS,c_slope_boot_CI95,-0.911 to 0.996,"species bootstrap, 2000 draws, seed 0, 215 draws skipped (one growth T)"
+3_restricted,Meltome/TPP restricted,species_included,6,Bacillus subtilis; Escherichia coli; Geobacillus stearothermophilus; Picrophilus torridus; Saccharomyces cerevisiae; Thermus thermophilus
+3_restricted,Meltome/TPP restricted,growth_T_min,28.0,
+3_restricted,Meltome/TPP restricted,growth_T_max,71.0,
+3_restricted,Meltome/TPP restricted,proteins_included,8720,
+3_restricted,Meltome/TPP restricted,a_species_n,6,
+3_restricted,Meltome/TPP restricted,a_spearman_rho,0.943,
+3_restricted,Meltome/TPP restricted,a_spearman_p,0.0048,
+3_restricted,Meltome/TPP restricted,a_slope,0.943,
+3_restricted,Meltome/TPP restricted,a_slope_CI95,0.742 to 1.144,"OLS, t-based, df=n-2"
+3_restricted,Meltome/TPP restricted,b_between_species_share_of_Tm_var,0.8797,"one-way, protein level; n/a if <2 species"
+3_restricted,Meltome/TPP restricted,c_protein_slope,0.924,"pooled OLS, no species effect"
+3_restricted,Meltome/TPP restricted,c_slope_boot_CI95,0.806 to 1.085,"species bootstrap, 2000 draws, seed 0, 0 draws skipped (one growth T)"
+3d_overlap,all,proteins_in_>=2_methods_by_sequence_and_organism,227,
+3d_overlap,all,ProteinID_shared_between_methods,0,
+3d_overlap,Meltome/TPP vs LiP-MS,n_shared,227,
+3d_overlap,Meltome/TPP vs LiP-MS,spearman_rho,0.268,
+3d_overlap,Meltome/TPP vs LiP-MS,spearman_p,0.0,
+3d_overlap,Meltome/TPP vs LiP-MS,mean_Tm_diff_first_minus_second,3.263,
+3d_overlap,Meltome/TPP vs TPP/ProTherm,n_shared,0,too few to compare
+3d_overlap,LiP-MS vs TPP/ProTherm,n_shared,0,too few to compare

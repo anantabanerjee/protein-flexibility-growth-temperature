@@ -9,7 +9,7 @@ Analysis code was written with the assistance of Claude (Anthropic) under the au
 ## Before you start
 
 1. **Growth-temperature table (required for almost every script).** Run `research/fetch_data.py` once. It downloads `temperature_data.tsv` from Zenodo record 1175609 into `research/data/`. Without it, `analyze.py` and most scripts that import it stop with `FileNotFoundError`.
-2. **Melting-temperature CSVs (only for `meltome.py`, `calibrate.py`, `orthologs.py`).** These are not downloaded by any script. Place `train_promelt_seq.csv`, `val_promelt_seq.csv` and `test_promelt_seq.csv` from Zenodo record 20067528 in `research/data/meltome/`. See `DATA.md`.
+2. **Melting-temperature CSVs (only for `meltome.py`, `calibrate.py`, `orthologs.py`).** Run `research/fetch_data.py --meltome` once. It downloads `train_promelt_seq.csv`, `val_promelt_seq.csv` and `test_promelt_seq.csv` from Zenodo record 20067528 (ProMelt training and evaluation sets, "Training and evaluation datasets for the TmProt tool", CC-BY-4.0) into `research/data/meltome/`, checks each against the MD5 that Zenodo publishes, and does not overwrite existing files unless `--force` is given. See `DATA.md`.
 3. **Network access.** Some scripts download data from the internet:
    - AlphaFold Database: `pilot.py` (all families), `calibrate.py` (its `fetch` step).
    - UniProt: `pilot.py`, `orthologs.py`, `validation/validate.py`.
@@ -18,7 +18,14 @@ Analysis code was written with the assistance of Claude (Anthropic) under the au
    - Zenodo: `fetch_data.py` only.
    Downloads are cached in `research/data/af/`, `research/data/uniprot_cache/` and `research/validation/cache/`, so a re-run does not fetch them again.
 4. **Disk space.** The AlphaFold models take about 650 MB for 3,500 models (rough estimate). The pLDDT-filtered copies in `research/data/af_filt/` add to that.
-5. **Committed result tables.** The `research/data/*_<gene>.csv` and `*_summary.csv` tables are committed, so you can read and re-plot results without re-running the pipeline. Re-running a script overwrites its table.
+5. **Committed result tables.** `research/data/` holds the tables the scripts write, so you can read and re-plot results without re-running the pipeline. What is actually committed:
+   - `pilot_<gene>.csv`: 13 gene names (the 11 analysis families, plus `folA` and `trxA`, which no analysis uses).
+   - `pilot_summary.csv`: only `tpiA` and `rnhA`.
+   - `short_summary.csv`: all 11 analysis families.
+   - `pairs_summary.csv`: `adk`, `tpiA` and `POOLED`. The `adk` row does not match what the current `pairs.py` gives from `pilot_adk.csv` (169 species in the committed row, 383 from the current code), so regenerate it before quoting it.
+   - `pooled_summary.csv`: the 11 families and the pooled rows.
+
+   Re-running a script replaces the rows for the genes it was given (see below). `pairs_all.csv` is overwritten by every run and holds only the genes in that run.
 
 Install first (see below), then run the commands from `research/`.
 
@@ -28,18 +35,18 @@ Run from `research/`. Each script's docstring gives its full usage and outputs.
 
 | Script | What it does |
 |--------|--------------|
-| `fetch_data.py` | Downloads `data/temperature_data.tsv` (growth temperatures) from Zenodo record 1175609. Does not overwrite an existing file unless `--force` is given. |
+| `fetch_data.py` | Downloads `data/temperature_data.tsv` (growth temperatures) from Zenodo record 1175609. With `--meltome`, downloads the three ProMelt CSVs into `data/meltome/` from Zenodo record 20067528. Checks MD5 against the Zenodo API. Does not overwrite existing files unless `--force` is given. |
 | `pilot.py` | Per gene family: gets UniProt entries, matches growth temperatures, downloads AlphaFold models and computes elastic-network compliance per residue. Writes `data/pilot_<gene>.csv`. |
 | `analyze.py` | Fits ln(compliance) against ln(growth temperature) for the pilot families, with bootstrap intervals, and draws the figures. |
 | `features.py` | Adds other elastic network models and chemistry-aware features (salt bridges, hydrogen bonds, packing) to the pilot proteins. |
 | `encom_pilot.py` | Feasibility check: amino-acid-aware ENCoM versus shape-only GNM on two families. Writes pLDDT-filtered models and `data/encom_<gene>.csv`. |
 | `encom_all.py` | Runs ENCoM across all families, within-phylum slopes, sensitivity fits, and pooling. |
-| `short.py` | Short version of the test, one row per gene, with a length filter. |
+| `short.py` | Short version of the test, one row per gene, with a length filter. Updates `data/short_summary.csv` by gene: rows for the genes given are replaced, other genes' rows are kept. |
 | `pooled.py` | Pools the within-phylum slopes across families (DerSimonian-Laird and Hartung-Knapp). |
 | `motion.py` | Tests whether slow-mode motion profiles and sequence chemistry change with growth temperature. Exports `build_family()`. |
 | `weakspots.py` | Per-position test: which reference positions are more or less flexible in hotter species, within phylum, with FDR control and a permutation null. |
 | `indelcheck.py` | Checks whether the weak-spot positions survive when indels and length variants are removed. |
-| `pairs.py` | Phylogeny-controlled test on sister pairs of close relatives at different growth temperatures (NCBI taxonomy only). |
+| `pairs.py` | Phylogeny-controlled test on sister pairs of close relatives at different growth temperatures (NCBI taxonomy only). Updates `data/pairs_summary.csv` by gene, as `short.py` does. Its `POOLED` row is computed only from the genes in that run, so run it with no arguments (all families) to get the pooled row over every family. |
 | `power.py` | Simulation: how many species and families are needed to tell slope 0 from slope -1. |
 | `meltome.py` | Describes the ProMelt melting-temperature data and checks the growth-temperature safety margin. |
 | `calibrate.py` | Within-species check: do structure-based flexibility measures predict measured melting temperatures? Four steps: sample, fetch, features, analyze. |
@@ -48,6 +55,38 @@ Run from `research/`. Each script's docstring gives its full usage and outputs.
 | `paper1/make_figures.py` | Draws the figures for the first paper draft from the result tables. Figure 1 reads `data/pilot_tpiA.csv`; figures 2 to 4 read `data/pooled_summary.csv`, `data/motion_summary.csv` and `validation/validation_results.csv`. Needs no download. |
 
 The 11 gene families used throughout are: tpiA, adk, gmk, cmk, rnhA, efp, frr, pth, pgk, ndk, ppa. Three of them (adk, pgk, frr) are the "hinge" families, reported separately. `data/pilot_folA.csv` and `data/pilot_trxA.csv` are committed but not used by any analysis.
+
+### Which scripts take a list of families
+
+Only the scripts below accept gene names on the command line. Any other script runs a fixed set of families or none.
+
+- **Accept a list:** `analyze.py`, `short.py`, `features.py`, `pairs.py` (optional; with no names it uses every `data/pilot_<gene>.csv`).
+- **One gene per call:** `pilot.py` (default `tpiA`; it reads only `argv[1]`).
+- **Hard-coded to all 11 families:** `pooled.py` (its `GENES` list), `motion.py` (`GENES`), and therefore `weakspots.py` and `encom_all.py`, which import it. Passing family names to them does nothing.
+- **Hard-coded to fewer families:** `encom_pilot.py` (tpiA and cmk), `indelcheck.py` (cmk and rnhA), `validation/validate.py` (tpiA, adk, rnhA, pgk, ndk).
+- **Not family-based:** `power.py` (reads `data/pilot_tpiA.csv` only), `meltome.py`, `orthologs.py` (no arguments), `calibrate.py` (takes a stage name: `sample`, `fetch`, `features` or `analyze`).
+
+`pooled.py` reads `data/short_summary.csv` for its 11 families, so run `short.py` for all 11 before it.
+
+### Expected counts
+
+Use this table to check a rerun. Swiss-Prot entries are the UniProt hits for the family, taken from the `<gene>: N Swiss-Prot entries` line of `research/logs/rerun_<gene>.log`. Usable species are the proteins with a growth temperature, one per species, which is the row count of the committed `data/pilot_<gene>.csv`; the logs report the same number. `analyze.py` then applies its own filters and analyses fewer species (for `ppa`, 65 of the 66 in a test rerun).
+
+| Family | Swiss-Prot entries | Usable species |
+|--------|-------------------:|---------------:|
+| tpiA | 572 | 319 |
+| adk | 713 | 385 |
+| gmk | 329 | 194 |
+| cmk | 533 | 303 |
+| rnhA | 338 | 179 |
+| efp | 712 | 373 |
+| frr | 747 | 396 |
+| pth | 761 | 391 |
+| pgk | 656 | 371 |
+| ndk | 654 | 357 |
+| ppa | 101 | 66 |
+
+UniProt changes over time, so a rerun may give slightly different counts. A large change should be checked before the result tables are overwritten.
 
 ## Install
 
@@ -65,7 +104,7 @@ Run from `research/` with `../.venv/bin/python`. Steps within a group can be run
 **Get data**
 
 1. `fetch_data.py`
-2. Place the three ProMelt CSVs in `data/meltome/` (manual step, see "Before you start").
+2. `fetch_data.py --meltome` (places the three ProMelt CSVs in `data/meltome/`; see "Before you start").
 
 **Per-family structures** (downloads AlphaFold models; needs network; cached)
 

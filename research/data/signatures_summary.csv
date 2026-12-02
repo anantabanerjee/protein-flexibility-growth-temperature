@@ -1,0 +1,69 @@
+signature,description,level,level_def,pooled11_est,pooled11_lo,pooled11_hi,pooled11_I2,k11,same_sign11,pooled8_est,pooled8_lo,pooled8_hi,pooled8_I2,k8,same_sign8,n_proteins_min,n_proteins_max,verdict
+frac_charged,charged fraction (DEKR),L1,"naive (all prokaryotes, no length filter, simple slope)",0.2465,0.1821,0.3109,79.39,11,11,0.226,0.1409,0.3111,82.01,8,8,65,396,SHRINKS
+frac_charged,charged fraction (DEKR),L2,"Bacteria, length filter, simple slope",0.2718,0.1899,0.3536,81.12,11,11,0.2316,0.1366,0.3266,74.12,8,8,43,396,SHRINKS
+frac_charged,charged fraction (DEKR),L3,"Bacteria, length filter, within phylum, ln(n)",0.1227,0.05307,0.1922,50.42,11,10,0.07317,0.02296,0.1234,0,8,7,37,393,SHRINKS
+frac_charged,charged fraction (DEKR),L4,"Bacteria, length filter, within family, ln(n)",0.01963,-0.0666,0.1059,56.56,11,6,-0.01226,-0.09846,0.07393,0,8,4,17,294,SHRINKS
+ek_qh,(E+K+1)/(Q+H+1),L1,"naive (all prokaryotes, no length filter, simple slope)",0.257,0.1657,0.3482,88,11,10,0.2752,0.1446,0.4059,90.91,8,7,65,396,SHRINKS
+ek_qh,(E+K+1)/(Q+H+1),L2,"Bacteria, length filter, simple slope",0.2299,0.1245,0.3354,88.84,11,10,0.2074,0.05726,0.3575,91.27,8,7,43,396,SHRINKS
+ek_qh,(E+K+1)/(Q+H+1),L3,"Bacteria, length filter, within phylum, ln(n)",0.06665,0.007021,0.1263,29.12,11,7,0.07249,-0.009612,0.1546,32.08,8,5,37,393,SHRINKS
+ek_qh,(E+K+1)/(Q+H+1),L4,"Bacteria, length filter, within family, ln(n)",-0.021,-0.1028,0.0608,32.89,11,4,-0.02255,-0.1341,0.08901,40.77,8,3,17,294,SHRINKS
+ivywrel,fraction IVYWREL,L1,"naive (all prokaryotes, no length filter, simple slope)",0.3492,0.3085,0.3899,59.65,11,11,0.3276,0.296,0.3592,5.642,8,8,65,396,SURVIVES
+ivywrel,fraction IVYWREL,L2,"Bacteria, length filter, simple slope",0.3474,0.3125,0.3823,0,11,11,0.3396,0.2929,0.3863,0,8,8,43,396,SURVIVES
+ivywrel,fraction IVYWREL,L3,"Bacteria, length filter, within phylum, ln(n)",0.2398,0.1641,0.3154,57.17,11,10,0.1993,0.1605,0.2381,0,8,7,37,393,SURVIVES
+ivywrel,fraction IVYWREL,L4,"Bacteria, length filter, within family, ln(n)",0.1426,0.08042,0.2047,0,11,9,0.1428,0.09322,0.1924,0,8,7,17,294,SURVIVES
+cvp_bias,charged minus polar fraction (NQST),L1,"naive (all prokaryotes, no length filter, simple slope)",0.2474,0.185,0.3097,75.93,11,11,0.2511,0.167,0.3351,77.4,8,8,65,396,SURVIVES
+cvp_bias,charged minus polar fraction (NQST),L2,"Bacteria, length filter, simple slope",0.2426,0.1547,0.3306,80.47,11,11,0.2147,0.1202,0.3092,68.06,8,8,43,396,SURVIVES
+cvp_bias,charged minus polar fraction (NQST),L3,"Bacteria, length filter, within phylum, ln(n)",0.1845,0.08586,0.2832,71.12,11,9,0.1483,0.02775,0.2688,66.82,8,6,37,393,SURVIVES
+cvp_bias,charged minus polar fraction (NQST),L4,"Bacteria, length filter, within family, ln(n)",0.1498,0.06645,0.2331,31.37,11,9,0.1188,0.01749,0.2201,19.93,8,6,17,294,SURVIVES
+frac_aromatic,aromatic fraction (FWY),L1,"naive (all prokaryotes, no length filter, simple slope)",0.1373,0.0277,0.247,91.84,11,8,0.107,-0.04546,0.2594,93.62,8,5,65,396,SURVIVES
+frac_aromatic,aromatic fraction (FWY),L2,"Bacteria, length filter, simple slope",0.1658,0.09699,0.2346,65.67,11,10,0.173,0.0689,0.2772,72.66,8,7,43,396,SURVIVES
+frac_aromatic,aromatic fraction (FWY),L3,"Bacteria, length filter, within phylum, ln(n)",0.09061,0.02106,0.1601,48.3,11,10,0.1072,-0.005164,0.2196,62.72,8,7,37,393,SURVIVES
+frac_aromatic,aromatic fraction (FWY),L4,"Bacteria, length filter, within family, ln(n)",0.03682,-0.0001097,0.07376,0,11,7,0.0472,0.002574,0.09182,0,8,5,17,294,SURVIVES
+frac_gly,glycine fraction,L1,"naive (all prokaryotes, no length filter, simple slope)",-0.1077,-0.2154,8.666e-05,92.38,11,8,-0.06645,-0.2119,0.07903,93.1,8,5,65,396,NO NAIVE SIGNAL
+frac_gly,glycine fraction,L2,"Bacteria, length filter, simple slope",-0.09378,-0.2221,0.03453,90.84,11,7,-0.05762,-0.2321,0.1169,90.14,8,4,43,396,NO NAIVE SIGNAL
+frac_gly,glycine fraction,L3,"Bacteria, length filter, within phylum, ln(n)",-0.0736,-0.1714,0.02419,71.98,11,6,-0.02334,-0.1494,0.1027,59.74,8,3,37,393,NO NAIVE SIGNAL
+frac_gly,glycine fraction,L4,"Bacteria, length filter, within family, ln(n)",-0.006326,-0.07591,0.06326,22.55,11,5,0.0049,-0.06345,0.07325,0,8,4,17,294,NO NAIVE SIGNAL
+frac_pro,proline fraction,L1,"naive (all prokaryotes, no length filter, simple slope)",0.0698,-0.03058,0.1702,94.71,11,7,0.05479,-0.07264,0.1822,95.65,8,4,65,396,NO NAIVE SIGNAL; L3 CI excludes 0 anyway
+frac_pro,proline fraction,L2,"Bacteria, length filter, simple slope",0.04826,-0.04437,0.1409,82.68,11,6,0.008683,-0.09081,0.1082,67.35,8,4,43,396,NO NAIVE SIGNAL; L3 CI excludes 0 anyway
+frac_pro,proline fraction,L3,"Bacteria, length filter, within phylum, ln(n)",0.1144,0.04036,0.1885,46.36,11,9,0.08808,-0.01863,0.1948,53.75,8,6,37,393,NO NAIVE SIGNAL; L3 CI excludes 0 anyway
+frac_pro,proline fraction,L4,"Bacteria, length filter, within family, ln(n)",0.1704,0.1105,0.2302,0,11,10,0.1781,0.08799,0.2683,18,8,7,17,294,NO NAIVE SIGNAL; L3 CI excludes 0 anyway
+arg_ratio,Arg/(Arg+Lys),L1,"naive (all prokaryotes, no length filter, simple slope)",-0.07271,-0.1238,-0.02163,68.72,11,10,-0.08699,-0.1308,-0.04322,34.82,8,8,65,396,VANISHES
+arg_ratio,Arg/(Arg+Lys),L2,"Bacteria, length filter, simple slope",-0.1,-0.1469,-0.05315,17.82,11,10,-0.09455,-0.1532,-0.03587,12.95,8,7,43,396,VANISHES
+arg_ratio,Arg/(Arg+Lys),L3,"Bacteria, length filter, within phylum, ln(n)",0.04875,-0.01227,0.1098,21.29,11,8,0.05604,-0.01326,0.1253,0,8,6,37,393,VANISHES
+arg_ratio,Arg/(Arg+Lys),L4,"Bacteria, length filter, within family, ln(n)",0.07627,-0.005829,0.1584,46.93,11,7,0.0668,-0.03862,0.1722,34.68,8,5,17,294,VANISHES
+frac_thermolabile,thermolabile fraction (NQCM),L1,"naive (all prokaryotes, no length filter, simple slope)",-0.1045,-0.18,-0.02896,86.51,11,9,-0.1427,-0.2298,-0.05565,80.68,8,7,65,396,VANISHES
+frac_thermolabile,thermolabile fraction (NQCM),L2,"Bacteria, length filter, simple slope",-0.04562,-0.1224,0.03115,68.24,11,7,-0.05942,-0.1587,0.03989,66.73,8,5,43,396,VANISHES
+frac_thermolabile,thermolabile fraction (NQCM),L3,"Bacteria, length filter, within phylum, ln(n)",-0.0735,-0.1826,0.03564,67.17,11,9,-0.0586,-0.2386,0.1214,76.48,8,6,37,393,VANISHES
+frac_thermolabile,thermolabile fraction (NQCM),L4,"Bacteria, length filter, within family, ln(n)",-0.02128,-0.1087,0.06618,34.6,11,5,-0.02209,-0.1202,0.07606,6.075,8,3,17,294,VANISHES
+frac_ala,alanine fraction,L1,"naive (all prokaryotes, no length filter, simple slope)",-0.2005,-0.2766,-0.1245,88.61,11,11,-0.1618,-0.2492,-0.07448,87.19,8,8,65,396,VANISHES
+frac_ala,alanine fraction,L2,"Bacteria, length filter, simple slope",-0.2689,-0.3348,-0.203,65.12,11,11,-0.2494,-0.3381,-0.1607,66.95,8,8,43,396,VANISHES
+frac_ala,alanine fraction,L3,"Bacteria, length filter, within phylum, ln(n)",-0.03299,-0.09854,0.03257,51.72,11,6,-0.001069,-0.06646,0.06432,19.49,8,4,37,393,VANISHES
+frac_ala,alanine fraction,L4,"Bacteria, length filter, within family, ln(n)",0.04428,-0.01154,0.1001,27.19,11,8,0.04715,-0.02242,0.1167,16.91,8,6,17,294,VANISHES
+frac_hydrophobic,hydrophobic fraction (AVILMFW),L1,"naive (all prokaryotes, no length filter, simple slope)",-0.063,-0.1554,0.02945,91.44,11,7,-0.00892,-0.1115,0.09366,90.37,8,4,65,396,NO NAIVE SIGNAL
+frac_hydrophobic,hydrophobic fraction (AVILMFW),L2,"Bacteria, length filter, simple slope",-0.1371,-0.216,-0.05817,77.11,11,8,-0.09877,-0.1971,-0.0004932,76.32,8,5,43,396,NO NAIVE SIGNAL
+frac_hydrophobic,hydrophobic fraction (AVILMFW),L3,"Bacteria, length filter, within phylum, ln(n)",0.04893,-0.0366,0.1345,70.07,11,8,0.09829,-0.002041,0.1986,57.12,8,7,37,393,NO NAIVE SIGNAL
+frac_hydrophobic,hydrophobic fraction (AVILMFW),L4,"Bacteria, length filter, within family, ln(n)",0.09445,0.03054,0.1584,8.276,11,10,0.1103,0.0429,0.1776,0,8,8,17,294,NO NAIVE SIGNAL
+salt_bridges_per100,salt bridges per 100 residues,L1,"naive (all prokaryotes, no length filter, simple slope)",0.1561,0.08946,0.2227,81.49,11,11,0.1465,0.05996,0.233,81.88,8,8,65,396,SURVIVES
+salt_bridges_per100,salt bridges per 100 residues,L2,"Bacteria, length filter, simple slope",0.1797,0.1084,0.251,65.18,11,11,0.1645,0.1108,0.2181,7.444,8,8,43,396,SURVIVES
+salt_bridges_per100,salt bridges per 100 residues,L3,"Bacteria, length filter, within phylum, ln(n)",0.1541,0.09321,0.2149,31.9,11,11,0.1296,0.06741,0.1919,0,8,8,37,393,SURVIVES
+salt_bridges_per100,salt bridges per 100 residues,L4,"Bacteria, length filter, within family, ln(n)",0.1492,0.0639,0.2344,24.22,11,11,0.1004,0.04857,0.1523,0,8,8,17,294,SURVIVES
+hbonds_per100,hydrogen bonds per 100 residues (crude),L1,"naive (all prokaryotes, no length filter, simple slope)",0.03654,-0.06403,0.1371,95.34,11,7,0.003346,-0.1186,0.1253,95.51,8,4,65,396,NO NAIVE SIGNAL
+hbonds_per100,hydrogen bonds per 100 residues (crude),L2,"Bacteria, length filter, simple slope",0.002722,-0.07273,0.07817,76.87,11,6,-0.01192,-0.1139,0.09011,78.94,8,4,43,396,NO NAIVE SIGNAL
+hbonds_per100,hydrogen bonds per 100 residues (crude),L3,"Bacteria, length filter, within phylum, ln(n)",-0.04443,-0.09939,0.01052,33.3,11,8,-0.07695,-0.1187,-0.0352,0,8,6,37,393,NO NAIVE SIGNAL
+hbonds_per100,hydrogen bonds per 100 residues (crude),L4,"Bacteria, length filter, within family, ln(n)",-0.03729,-0.09829,0.02371,0,11,9,-0.05515,-0.1258,0.0155,0,8,7,17,294,NO NAIVE SIGNAL
+contacts_per_res,C-alpha contacts per residue (7.3 A),L1,"naive (all prokaryotes, no length filter, simple slope)",0.009916,-0.1111,0.1309,95.46,11,6,0.03519,-0.1274,0.1978,96.18,8,5,65,396,NO NAIVE SIGNAL
+contacts_per_res,C-alpha contacts per residue (7.3 A),L2,"Bacteria, length filter, simple slope",-0.05589,-0.1703,0.05855,88.7,11,8,-0.06316,-0.2263,0.09997,90.54,8,6,43,396,NO NAIVE SIGNAL
+contacts_per_res,C-alpha contacts per residue (7.3 A),L3,"Bacteria, length filter, within phylum, ln(n)",-0.02751,-0.06552,0.01051,0,11,9,-0.02461,-0.08417,0.03495,16.12,8,6,37,393,NO NAIVE SIGNAL
+contacts_per_res,C-alpha contacts per residue (7.3 A),L4,"Bacteria, length filter, within family, ln(n)",0.008079,-0.02976,0.04592,0,11,5,0.01183,-0.0341,0.05775,0,8,4,17,294,NO NAIVE SIGNAL
+rg_over_n13,Rg / n^(1/3),L1,"naive (all prokaryotes, no length filter, simple slope)",-0.001102,-0.1206,0.1184,95.96,11,6,-0.007612,-0.1547,0.1394,95.19,8,5,65,396,NO NAIVE SIGNAL
+rg_over_n13,Rg / n^(1/3),L2,"Bacteria, length filter, simple slope",-0.007195,-0.09037,0.07598,85.8,11,4,-0.00198,-0.08284,0.07888,64.54,8,3,43,396,NO NAIVE SIGNAL
+rg_over_n13,Rg / n^(1/3),L3,"Bacteria, length filter, within phylum, ln(n)",0.007301,-0.03924,0.05385,42.9,11,6,0.02965,0.009877,0.04942,0,8,4,37,393,NO NAIVE SIGNAL
+rg_over_n13,Rg / n^(1/3),L4,"Bacteria, length filter, within family, ln(n)",-0.04991,-0.1045,0.004648,65.38,11,6,-0.08543,-0.1472,-0.02368,68.79,8,6,17,294,NO NAIVE SIGNAL
+rel_contact_order,"relative contact order (mean |i-j| of CA pairs < 8 A, / n)",L1,"naive (all prokaryotes, no length filter, simple slope)",-0.05447,-0.1815,0.07261,95.03,11,7,-0.05789,-0.2404,0.1247,95.99,8,5,65,396,NO NAIVE SIGNAL
+rel_contact_order,"relative contact order (mean |i-j| of CA pairs < 8 A, / n)",L2,"Bacteria, length filter, simple slope",-0.06037,-0.1596,0.03884,90.04,11,8,-0.09192,-0.1965,0.01265,84.42,8,6,43,396,NO NAIVE SIGNAL
+rel_contact_order,"relative contact order (mean |i-j| of CA pairs < 8 A, / n)",L3,"Bacteria, length filter, within phylum, ln(n)",-0.04425,-0.1093,0.02083,72.49,11,7,-0.04177,-0.09973,0.01619,53.59,8,6,37,393,NO NAIVE SIGNAL
+rel_contact_order,"relative contact order (mean |i-j| of CA pairs < 8 A, / n)",L4,"Bacteria, length filter, within family, ln(n)",-0.02116,-0.05849,0.01617,1.405,11,7,-0.02599,-0.06761,0.01563,0,8,6,17,294,NO NAIVE SIGNAL
+apolar_sasa_frac,apolar fraction of SASA (carbon atoms),L1,"naive (all prokaryotes, no length filter, simple slope)",0.004587,-0.07062,0.0798,82.41,11,6,0.02467,-0.0726,0.1219,81.71,8,5,65,396,NO NAIVE SIGNAL
+apolar_sasa_frac,apolar fraction of SASA (carbon atoms),L2,"Bacteria, length filter, simple slope",-0.04781,-0.1286,0.03298,83.76,11,6,-0.01539,-0.07473,0.04394,23.67,8,4,43,396,NO NAIVE SIGNAL
+apolar_sasa_frac,apolar fraction of SASA (carbon atoms),L3,"Bacteria, length filter, within phylum, ln(n)",0.09113,-0.001651,0.1839,70.26,11,8,0.1515,0.07097,0.232,16.51,8,7,37,393,NO NAIVE SIGNAL
+apolar_sasa_frac,apolar fraction of SASA (carbon atoms),L4,"Bacteria, length filter, within family, ln(n)",0.1289,0.05082,0.207,11.14,11,9,0.1684,0.1096,0.2273,0,8,7,17,294,NO NAIVE SIGNAL

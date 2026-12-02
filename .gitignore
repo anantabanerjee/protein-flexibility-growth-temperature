@@ -44,3 +44,6 @@ research/data/calibrate.csv
 research/data/calibrate_fetch.csv
 research/data/calibrate_sample.csv
 research/data/ortholog_tm*.csv
+
+research/data/uniprot_cache_scale/
+research/data/scale_bytes.txt

@@ -26,6 +26,17 @@ import analyze as A  # noqa: E402  (reuse helpers, analyze.py is not edited)
 
 DATA_DIR = os.path.join(HERE, "data")
 MIN_BACTERIA = 30       # skip a gene with fewer Bacteria than this
+
+def merge_by_gene(new, path):
+    """Rows for the genes in `new` replace their old rows in place; other genes' rows are kept;
+    genes not in the file yet are appended. Row order of the existing file is preserved."""
+    if not os.path.exists(path):
+        return new
+    old = pd.read_csv(path)
+    order = list(old.gene) + [g for g in new.gene if g not in set(old.gene)]
+    combined = pd.concat([old, new], ignore_index=True).drop_duplicates("gene", keep="last")
+    return combined.set_index("gene").loc[order].reset_index()
+
 MIN_GROUP = 3           # phylum / family needs this many species for a fixed effect
 LEN_TOL = 0.15          # drop if |n - family median n| / family median n > this
 SPECIAL_OGT = [28, 30, 37]   # common default lab temperatures
@@ -179,7 +190,7 @@ def main(genes):
 
     summary = pd.DataFrame(rows)
     out_csv = os.path.join(DATA_DIR, "short_summary.csv")
-    summary.to_csv(out_csv, index=False, float_format="%.4g")
+    merge_by_gene(summary, out_csv).to_csv(out_csv, index=False, float_format="%.4g")
     print(f"summary: {out_csv}")
     make_figure(rows, os.path.join(HERE, "figures", "short_forest.png"))
 

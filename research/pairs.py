@@ -53,6 +53,18 @@ SEED = 12345         # fixed seed -> same numbers every run
 MIN_PAIRS = 3        # below this we do not report a slope at all
 
 
+def merge_by_gene(new, path, drop=()):
+    """Rows for the genes in `new` replace their old rows in place; other genes' rows are kept;
+    genes not in the file yet are appended. Rows whose gene is in `drop` (e.g. POOLED) are removed."""
+    if not os.path.exists(path):
+        return new
+    old = pd.read_csv(path)
+    old = old[~old.gene.isin(list(drop))]
+    order = list(old.gene) + [g for g in new.gene if g not in set(old.gene)]
+    combined = pd.concat([old, new], ignore_index=True).drop_duplicates("gene", keep="last")
+    return combined.set_index("gene").loc[order].reset_index()
+
+
 # ----------------------------------------------------------------------------
 # Loading
 # ----------------------------------------------------------------------------
@@ -467,7 +479,9 @@ def main():
         print("    none")
 
     # ---- files ----
-    summary_out = pd.concat([summary, pd.DataFrame([pooled])], ignore_index=True)
+    summary_genes = merge_by_gene(summary, os.path.join(args.data_dir, "pairs_summary.csv"),
+                                  drop=("POOLED",))
+    summary_out = pd.concat([summary_genes, pd.DataFrame([pooled])], ignore_index=True)
     for tag in ["", "_adj"]:   # explicit yes/no columns for the two reference slopes
         lo, hi = summary_out["pair_lo" + tag], summary_out["pair_hi" + tag]
         ok = lo.notna() & hi.notna()

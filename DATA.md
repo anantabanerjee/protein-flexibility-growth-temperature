@@ -24,7 +24,17 @@ The repository does not include the datasets below. They are either third-party 
 
 - **What:** the ProMelt training, validation and test CSV files (ProteinID, Organism, Tm, Method, cluster, Length, sequence).
 - **Source:** Zenodo record 20067528, "Training and evaluation datasets for the TmProt tool" (Pailozian K, Kohout P, Damborsky J, Mazurenko S; published 2026-05-07; licence CC-BY-4.0). This is a **third-party derived dataset**: the ProMelt training data are compiled from the Meltome Atlas (Jarzab et al., 2020) and ProThermDB (Nikam et al., 2021), and the record also contains five biophysical validation sets that this project does not use. Cite the original sources as well as the Zenodo record.
-- **Re-creation:** no script downloads these files. Download the record from Zenodo and place `train_promelt_seq.csv`, `val_promelt_seq.csv` and `test_promelt_seq.csv` in `research/data/meltome/`. `research/meltome.py`, `research/calibrate.py` and `research/orthologs.py` read them.
+- **Re-creation:** run `research/fetch_data.py --meltome` from `research/`. It reads the URLs and MD5 values from the Zenodo API record (`https://zenodo.org/api/records/20067528`), downloads the three files into `research/data/meltome/`, checks each MD5 before writing, and does not overwrite existing files unless `--force` is given. Add `--out-dir DIR` to write them somewhere else. The script prints the size and SHA-256 of each file. `research/meltome.py`, `research/calibrate.py` and `research/orthologs.py` read them.
+- **Checksums (SHA-256, as recorded in `research/PHASE2_NOTES.md`):**
+
+  | file | bytes | SHA-256 |
+  |---|---|---|
+  | `train_promelt_seq.csv` | 18,790,084 | `801c6dcc39bf99ed4aa9951c0259afdcc9e9d2167e5c50e5c088d101a206949f` |
+  | `val_promelt_seq.csv` | 2,114,357 | `d3f6a3c0f9f604b79200f81fdc191cbf2cef58131ca75d3e3be6a14321d9393e` |
+  | `test_promelt_seq.csv` | 3,560,559 | `ef6ab8bf24305f12480a827079fc7b209edba0fcf8e56f079ad4103ded8a5da4` |
+
+  A fresh `--out-dir` download of all three reproduced these values exactly.
+- **Licence:** CC-BY-4.0 (Zenodo record licence `cc-by-4.0`). Attribution: Pailozian K, Kohout P, Damborsky J, Mazurenko S, "Training and evaluation datasets for the TmProt tool", Zenodo, doi 10.5281/zenodo.20067528.
 
 ## Derived tables committed with their inputs excluded
 
@@ -53,6 +63,6 @@ Two result tables are committed, but the files they were computed from are not. 
 
 1. Install the environment: `python3 -m venv .venv` and `.venv/bin/pip install -r requirements.txt`.
 2. Run `research/fetch_data.py` to place `research/data/temperature_data.tsv`.
-3. Place the three ProMelt CSVs in `research/data/meltome/` (only needed for `meltome.py`, `calibrate.py` and `orthologs.py`).
+3. Run `research/fetch_data.py --meltome` to place the three ProMelt CSVs in `research/data/meltome/` (only needed for `meltome.py`, `calibrate.py` and `orthologs.py`).
 4. Run the per-family structure step (`research/pilot.py <gene>` for each of the 11 families) to fill `data/af/`.
 5. Run the remaining scripts in the order given in `README.md`.

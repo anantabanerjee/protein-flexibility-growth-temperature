@@ -1,0 +1,183 @@
+grouping,analysis,metric,value
+coverage,Oleispira antarctica,found,1349
+coverage,Oleispira antarctica,n_proteins,1349
+coverage,Oleispira antarctica,n_KO,909
+coverage,Oleispira antarctica,n_eggNOG,0
+coverage,Oleispira antarctica,cov_KO,0.6738
+coverage,Oleispira antarctica,cov_eggNOG,0.0
+coverage,Saccharomyces cerevisiae,found,1935
+coverage,Saccharomyces cerevisiae,n_proteins,1935
+coverage,Saccharomyces cerevisiae,n_KO,1641
+coverage,Saccharomyces cerevisiae,n_eggNOG,1895
+coverage,Saccharomyces cerevisiae,cov_KO,0.8481
+coverage,Saccharomyces cerevisiae,cov_eggNOG,0.9793
+coverage,Bacillus subtilis,found,1549
+coverage,Bacillus subtilis,n_proteins,1549
+coverage,Bacillus subtilis,n_KO,1152
+coverage,Bacillus subtilis,n_eggNOG,1534
+coverage,Bacillus subtilis,cov_KO,0.7437
+coverage,Bacillus subtilis,cov_eggNOG,0.9903
+coverage,Escherichia coli,found,2280
+coverage,Escherichia coli,n_proteins,2280
+coverage,Escherichia coli,n_KO,2000
+coverage,Escherichia coli,n_eggNOG,2265
+coverage,Escherichia coli,cov_KO,0.8772
+coverage,Escherichia coli,cov_eggNOG,0.9934
+coverage,Geobacillus stearothermophilus,found,776
+coverage,Geobacillus stearothermophilus,n_proteins,776
+coverage,Geobacillus stearothermophilus,n_KO,0
+coverage,Geobacillus stearothermophilus,n_eggNOG,0
+coverage,Geobacillus stearothermophilus,cov_KO,0.0
+coverage,Geobacillus stearothermophilus,cov_eggNOG,0.0
+coverage,Picrophilus torridus,found,907
+coverage,Picrophilus torridus,n_proteins,907
+coverage,Picrophilus torridus,n_KO,288
+coverage,Picrophilus torridus,n_eggNOG,360
+coverage,Picrophilus torridus,cov_KO,0.3175
+coverage,Picrophilus torridus,cov_eggNOG,0.3969
+coverage,Thermus thermophilus,found,1273
+coverage,Thermus thermophilus,n_proteins,1273
+coverage,Thermus thermophilus,n_KO,842
+coverage,Thermus thermophilus,n_eggNOG,1240
+coverage,Thermus thermophilus,cov_KO,0.6614
+coverage,Thermus thermophilus,cov_eggNOG,0.9741
+coverage,KO,species_dropped,Geobacillus stearothermophilus
+coverage,eggNOG,species_dropped,Oleispira antarctica;Geobacillus stearothermophilus
+KO,all,step2_groups_kept,99
+KO,all,step2_single_copy_all_species,67
+KO,all,step2_multicopy_cells,48
+KO,all,n_species_in_set,6
+KO,all,n_groups,99
+KO,all,a_slope_median,0.8464860907759882
+KO,all,a_slope_mean,0.8629176918686671
+KO,all,a_slope_p10,0.6905198186168998
+KO,all,a_slope_p25,0.7645061270937765
+KO,all,a_slope_p75,0.9565871733723244
+KO,all,a_slope_p90,1.0228548676939986
+KO,all,a_frac_below_0.5,0.0
+KO,all,a_frac_above_1.2,0.010101010101010102
+KO,all,b_pooled_slope,0.8591854523045007
+KO,all,b_ci95_low,0.8341237600396965
+KO,all,b_ci95_high,0.8841017220657134
+KO,all,c_sd_observed,0.13318233672921712
+KO,all,c_sd_null_mean,0.14443159176210477
+KO,all,c_p_empirical,0.9201596806387226
+KO,all,d_spearman[Oleispira antarctica|Saccharomyces cerevisiae],-0.009896626837515328
+KO,all,d_shared_groups[Oleispira antarctica|Saccharomyces cerevisiae],62
+KO,all,d_spearman[Oleispira antarctica|Bacillus subtilis],-0.03872969870753733
+KO,all,d_shared_groups[Oleispira antarctica|Bacillus subtilis],76
+KO,all,d_spearman[Oleispira antarctica|Escherichia coli],0.20702414206896314
+KO,all,d_shared_groups[Oleispira antarctica|Escherichia coli],79
+KO,all,d_spearman[Oleispira antarctica|Picrophilus torridus],-0.07890663349905748
+KO,all,d_shared_groups[Oleispira antarctica|Picrophilus torridus],43
+KO,all,d_spearman[Oleispira antarctica|Thermus thermophilus],-0.09991540844518303
+KO,all,d_shared_groups[Oleispira antarctica|Thermus thermophilus],79
+KO,all,d_spearman[Saccharomyces cerevisiae|Bacillus subtilis],0.2187678698196688
+KO,all,d_shared_groups[Saccharomyces cerevisiae|Bacillus subtilis],77
+KO,all,d_spearman[Saccharomyces cerevisiae|Escherichia coli],0.6225379021069531
+KO,all,d_shared_groups[Saccharomyces cerevisiae|Escherichia coli],80
+KO,all,d_spearman[Saccharomyces cerevisiae|Picrophilus torridus],0.3146692979155027
+KO,all,d_shared_groups[Saccharomyces cerevisiae|Picrophilus torridus],44
+KO,all,d_spearman[Saccharomyces cerevisiae|Thermus thermophilus],0.31030602798694906
+KO,all,d_shared_groups[Saccharomyces cerevisiae|Thermus thermophilus],80
+KO,all,d_spearman[Bacillus subtilis|Escherichia coli],0.21881163802291814
+KO,all,d_shared_groups[Bacillus subtilis|Escherichia coli],94
+KO,all,d_spearman[Bacillus subtilis|Picrophilus torridus],0.020796480716145687
+KO,all,d_shared_groups[Bacillus subtilis|Picrophilus torridus],58
+KO,all,d_spearman[Bacillus subtilis|Thermus thermophilus],0.2698422447700101
+KO,all,d_shared_groups[Bacillus subtilis|Thermus thermophilus],94
+KO,all,d_spearman[Escherichia coli|Picrophilus torridus],0.2875009916655917
+KO,all,d_shared_groups[Escherichia coli|Picrophilus torridus],61
+KO,all,d_spearman[Escherichia coli|Thermus thermophilus],0.38357074057797724
+KO,all,d_shared_groups[Escherichia coli|Thermus thermophilus],97
+KO,all,d_spearman[Picrophilus torridus|Thermus thermophilus],0.4913273400317291
+KO,all,d_shared_groups[Picrophilus torridus|Thermus thermophilus],61
+KO,all,d_spearman_median,0.21881163802291814
+KO,all,d_var_share_species,0.9125979591340038
+KO,all,d_var_share_group,0.026949519976508258
+KO,all,d_var_share_residual,0.04685187729931927
+KO,all,e_extreme_min_species,6
+KO,all,e_n_groups_extreme_pool,19
+KO,all,e_ribosomal_n,13
+KO,all,e_ribosomal_median_slope,0.8498609077598831
+KO,all,e_other_median_slope,0.8464069031414012
+KO,all,e_ribosomal_mannwhitney_p,0.3592049804984775
+KO,all,species_set,Oleispira antarctica;Saccharomyces cerevisiae;Bacillus subtilis;Escherichia coli;Picrophilus torridus;Thermus thermophilus
+KO,all,group_min_species,5
+KO,bacteria,n_species_in_set,4
+KO,bacteria,n_groups,390
+KO,bacteria,a_slope_median,0.8377332361516037
+KO,bacteria,a_slope_mean,0.8518565345288032
+KO,bacteria,a_slope_p10,0.6570385527876629
+KO,bacteria,a_slope_p25,0.7337944839857652
+KO,bacteria,a_slope_p75,0.9531517675050984
+KO,bacteria,a_slope_p90,1.063367777022434
+KO,bacteria,a_frac_below_0.5,0.005128205128205128
+KO,bacteria,a_frac_above_1.2,0.03333333333333333
+KO,bacteria,b_pooled_slope,0.8354613935806312
+KO,bacteria,b_ci95_low,0.8205953075029262
+KO,bacteria,b_ci95_high,0.8500170377862495
+KO,bacteria,c_sd_observed,0.16502834909468359
+KO,bacteria,c_sd_null_mean,0.17278984723135496
+KO,bacteria,c_p_empirical,0.9520958083832335
+KO,bacteria,d_spearman[Oleispira antarctica|Bacillus subtilis],-0.08973463871751595
+KO,bacteria,d_shared_groups[Oleispira antarctica|Bacillus subtilis],217
+KO,bacteria,d_spearman[Oleispira antarctica|Escherichia coli],0.18702008397195954
+KO,bacteria,d_shared_groups[Oleispira antarctica|Escherichia coli],263
+KO,bacteria,d_spearman[Oleispira antarctica|Thermus thermophilus],0.05807049035457195
+KO,bacteria,d_shared_groups[Oleispira antarctica|Thermus thermophilus],282
+KO,bacteria,d_spearman[Bacillus subtilis|Escherichia coli],0.17678444848616837
+KO,bacteria,d_shared_groups[Bacillus subtilis|Escherichia coli],306
+KO,bacteria,d_spearman[Bacillus subtilis|Thermus thermophilus],0.15411500922154645
+KO,bacteria,d_shared_groups[Bacillus subtilis|Thermus thermophilus],325
+KO,bacteria,d_spearman[Escherichia coli|Thermus thermophilus],0.332379358590387
+KO,bacteria,d_shared_groups[Escherichia coli|Thermus thermophilus],371
+KO,bacteria,d_spearman_median,0.1654497288538574
+KO,bacteria,d_var_share_species,0.9094458321292177
+KO,bacteria,d_var_share_group,0.030528238419568185
+KO,bacteria,d_var_share_residual,0.04415741920973971
+KO,bacteria,e_extreme_min_species,3
+KO,bacteria,e_n_groups_extreme_pool,390
+KO,bacteria,e_ribosomal_n,13
+KO,bacteria,e_ribosomal_median_slope,0.8660673011556763
+KO,bacteria,e_other_median_slope,0.8369238613188307
+KO,bacteria,e_ribosomal_mannwhitney_p,0.8786762554427809
+KO,bacteria,species_set,Oleispira antarctica;Bacillus subtilis;Escherichia coli;Thermus thermophilus
+KO,bacteria,group_min_species,3
+eggNOG,all,step2_groups_kept,0
+eggNOG,all,step2_single_copy_all_species,0
+eggNOG,all,step2_multicopy_cells,0
+eggNOG,bacteria,n_species_in_set,3
+eggNOG,bacteria,n_groups,443
+eggNOG,bacteria,a_slope_median,0.990260027192386
+eggNOG,bacteria,a_slope_mean,0.995783384715485
+eggNOG,bacteria,a_slope_p10,0.7938766145479267
+eggNOG,bacteria,a_slope_p25,0.8811760707002039
+eggNOG,bacteria,a_slope_p75,1.1108880013596192
+eggNOG,bacteria,a_slope_p90,1.1935479265805573
+eggNOG,bacteria,a_frac_below_0.5,0.002257336343115124
+eggNOG,bacteria,a_frac_above_1.2,0.09480812641083522
+eggNOG,bacteria,b_pooled_slope,0.995783384715485
+eggNOG,bacteria,b_ci95_low,0.9809627454143539
+eggNOG,bacteria,b_ci95_high,1.0102719775708853
+eggNOG,bacteria,c_sd_observed,0.15776852398207206
+eggNOG,bacteria,c_sd_null_mean,0.17906346581367888
+eggNOG,bacteria,c_p_empirical,1.0
+eggNOG,bacteria,d_spearman[Bacillus subtilis|Escherichia coli],0.16002047955381923
+eggNOG,bacteria,d_shared_groups[Bacillus subtilis|Escherichia coli],443
+eggNOG,bacteria,d_spearman[Bacillus subtilis|Thermus thermophilus],0.1551361285051103
+eggNOG,bacteria,d_shared_groups[Bacillus subtilis|Thermus thermophilus],443
+eggNOG,bacteria,d_spearman[Escherichia coli|Thermus thermophilus],0.38342303509866715
+eggNOG,bacteria,d_shared_groups[Escherichia coli|Thermus thermophilus],443
+eggNOG,bacteria,d_spearman_median,0.16002047955381923
+eggNOG,bacteria,d_var_share_species,0.9252892850069173
+eggNOG,bacteria,d_var_share_group,0.03600801668273903
+eggNOG,bacteria,d_var_share_residual,0.03870269831034361
+eggNOG,bacteria,e_extreme_min_species,3
+eggNOG,bacteria,e_n_groups_extreme_pool,443
+eggNOG,bacteria,e_ribosomal_n,0
+eggNOG,bacteria,e_ribosomal_median_slope,
+eggNOG,bacteria,e_other_median_slope,0.990260027192386
+eggNOG,bacteria,e_ribosomal_mannwhitney_p,
+eggNOG,bacteria,species_set,Bacillus subtilis;Escherichia coli;Thermus thermophilus
+eggNOG,bacteria,group_min_species,3

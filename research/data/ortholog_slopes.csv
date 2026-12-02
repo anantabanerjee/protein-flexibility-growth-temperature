@@ -1,0 +1,933 @@
+grouping,analysis,group,protein_name,n_species,slope,extreme,ribosomal
+KO,all,K00031,Isocitrate dehydrogenase [NADP] (EC 1.1.1.42) (Oxalosuccinate decarboxylase),5,0.7265,,False
+KO,all,K00058,D-3-phosphoglycerate dehydrogenase (PGDH) (EC 1.1.1.95) (2-oxoglutarate reductase) (EC 1.1.1.399),5,0.8248,,False
+KO,all,K00059,3-oxoacyl-[acyl-carrier protein] reductase,5,0.8447,,False
+KO,all,K00133,Aspartate-semialdehyde dehydrogenase (ASA dehydrogenase) (ASADH) (EC 1.2.1.11) (Aspartate-beta-semialdehyde dehydrogenase),5,0.8158,,False
+KO,all,K00164,2-oxoglutarate dehydrogenase E1 component (EC 1.2.4.2) (Alpha-ketoglutarate dehydrogenase),5,0.8707,,False
+KO,all,K00239,Succinate dehydrogenase flavoprotein subunit (EC 1.3.5.1),5,0.7565,,False
+KO,all,K00382,Dihydrolipoamide dehydrogenase,5,1.192,,False
+KO,all,K00600,Serine hydroxymethyltransferase (SHMT) (Serine methylase) (EC 2.1.2.1),5,0.5858,,False
+KO,all,K00602,Bifunctional purine biosynthesis protein PurH [Includes: Phosphoribosylaminoimidazolecarboxamide formyltransferase (EC 2.1.2.3) (AICAR transformylase); IMP cyclohydrolase (EC 3.5.4.10) (ATIC) (IMP synthase) (Inosinicase)],6,0.924,lowest15,False
+KO,all,K00605,Aminomethyltransferase (EC 2.1.2.10) (Glycine cleavage system T protein),5,1.006,,False
+KO,all,K00615,Transketolase (EC 2.2.1.1),6,0.8274,lowest15,False
+KO,all,K00632,3-ketoacyl-CoA thiolase (EC 2.3.1.16) (Acetyl-CoA acyltransferase) (Beta-ketothiolase),5,0.9139,,False
+KO,all,K00645,Malonyl CoA-acyl carrier protein transacylase (EC 2.3.1.39),5,0.9001,,False
+KO,all,K00761,Uracil phosphoribosyltransferase (EC 2.4.2.9) (UMP pyrophosphorylase) (UPRTase),5,0.8975,,False
+KO,all,K00764,Amidophosphoribosyltransferase (ATase) (EC 2.4.2.14) (Glutamine phosphoribosylpyrophosphate amidotransferase) (GPATase),5,0.735,,False
+KO,all,K00789,S-adenosylmethionine synthase (AdoMet synthase) (EC 2.5.1.6) (MAT) (Methionine adenosyltransferase),5,0.8901,,False
+KO,all,K00817,Histidinol-phosphate aminotransferase (EC 2.6.1.9) (Imidazole acetol-phosphate transaminase),5,0.9707,,False
+KO,all,K00820,Glutamine--fructose-6-phosphate aminotransferase [isomerizing] (EC 2.6.1.16) (D-fructose-6-phosphate amidotransferase) (GFAT) (Glucosamine-6-phosphate synthase) (Hexosephosphate aminotransferase) (L-glutamine--D-fructose-6-phosphate amidotransferase),5,0.7558,,False
+KO,all,K00826,Branched-chain-amino-acid aminotransferase (BCAT) (EC 2.6.1.42),5,0.8633,,False
+KO,all,K00927,Phosphoglycerate kinase (EC 2.7.2.3),6,0.9411,lowest15,False
+KO,all,K00928,Aspartokinase (EC 2.7.2.4),5,0.7815,,False
+KO,all,K00931,Glutamate 5-kinase (EC 2.7.2.11) (Gamma-glutamyl kinase) (GK),5,0.7693,,False
+KO,all,K00942,Guanylate kinase (EC 2.7.4.8) (GMP kinase),5,1.0134,,False
+KO,all,K00943,Thymidylate kinase (EC 2.7.4.9) (dTMP kinase),6,0.9244,lowest15,False
+KO,all,K00945,Cytidylate kinase (CK) (EC 2.7.4.25) (Cytidine monophosphate kinase) (CMP kinase),5,0.8378,,False
+KO,all,K00948,Ribose-phosphate pyrophosphokinase (RPPK) (EC 2.7.6.1) (5-phospho-D-ribosyl alpha-1-diphosphate synthase) (Phosphoribosyl diphosphate synthase) (Phosphoribosyl pyrophosphate synthase) (P-Rib-PP synthase) (PRPP synthase) (PRPPase),5,0.7935,,False
+KO,all,K01056,Peptidyl-tRNA hydrolase (Pth) (EC 3.1.1.29),5,0.9808,,False
+KO,all,K01265,Methionine aminopeptidase (MAP) (MetAP) (EC 3.4.11.18) (Peptidase M),5,0.7762,,False
+KO,all,K01491,Bifunctional protein FolD [Includes: Methylenetetrahydrofolate dehydrogenase (EC 1.5.1.5); Methenyltetrahydrofolate cyclohydrolase (EC 3.5.4.9)],5,0.9586,,False
+KO,all,K01519,dITP/XTP pyrophosphatase (EC 3.6.1.66) (Non-canonical purine NTP pyrophosphatase) (Non-standard purine NTP pyrophosphatase) (Nucleoside-triphosphate diphosphatase) (Nucleoside-triphosphate pyrophosphatase) (NTPase),6,0.7307,lowest15,False
+KO,all,K01599,Uroporphyrinogen decarboxylase (UPD) (URO-D) (EC 4.1.1.37),5,0.9546,,False
+KO,all,K01624,"Fructose-1,6-bisphosphate aldolase (FBP aldolase) (EC 4.1.2.13)",5,0.9526,,False
+KO,all,K01649,2-isopropylmalate synthase (EC 2.3.3.13) (Alpha-IPM synthase) (Alpha-isopropylmalate synthase),5,0.766,,False
+KO,all,K01687,Dihydroxy-acid dehydratase (DAD) (EC 4.2.1.9),5,1.0462,,False
+KO,all,K01689,Enolase (EC 4.2.1.11) (2-phospho-D-glycerate hydro-lyase) (2-phosphoglycerate dehydratase),6,0.8266,lowest15,False
+KO,all,K01719,Uroporphyrinogen-III synthase (EC 4.2.1.75),5,0.7291,,False
+KO,all,K01735,3-dehydroquinate synthase (DHQS) (EC 4.2.3.4),5,0.8047,,False
+KO,all,K01736,Chorismate synthase (CS) (EC 4.2.3.5) (5-enolpyruvylshikimate-3-phosphate phospholyase),5,1.2168,,False
+KO,all,K01755,Argininosuccinate lyase (ASAL) (EC 4.3.2.1) (Arginosuccinase),5,0.769,,False
+KO,all,K01756,Adenylosuccinate lyase (ASL) (EC 4.3.2.2) (Adenylosuccinase),5,0.8202,,False
+KO,all,K01807,Ribose-5-phosphate isomerase A (EC 5.3.1.6) (Phosphoriboisomerase A) (PRI),5,0.7226,,False
+KO,all,K01845,"Glutamate-1-semialdehyde 2,1-aminomutase (GSA) (EC 5.4.3.8) (Glutamate-1-semialdehyde aminotransferase) (GSA-AT)",5,1.0985,,False
+KO,all,K01866,Tyrosine--tRNA ligase (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS),6,1.0072,highest15,False
+KO,all,K01867,Tryptophan--tRNA ligase (EC 6.1.1.2) (Tryptophanyl-tRNA synthetase) (TrpRS),5,1.0103,,False
+KO,all,K01868,Threonine--tRNA ligase (EC 6.1.1.3) (Threonyl-tRNA synthetase) (ThrRS),5,0.9815,,False
+KO,all,K01869,Leucine--tRNA ligase (EC 6.1.1.4) (Leucyl-tRNA synthetase) (LeuRS),5,0.9895,,False
+KO,all,K01870,Isoleucine--tRNA ligase (EC 6.1.1.5) (Isoleucyl-tRNA synthetase) (IleRS),6,0.7954,lowest15,False
+KO,all,K01872,Alanine--tRNA ligase (EC 6.1.1.7) (Alanyl-tRNA synthetase) (AlaRS),6,0.7945,lowest15,False
+KO,all,K01873,Valine--tRNA ligase (EC 6.1.1.9) (Valyl-tRNA synthetase) (ValRS),6,0.8463,lowest15,False
+KO,all,K01874,Methionine--tRNA ligase (EC 6.1.1.10) (Methionyl-tRNA synthetase) (MetRS),5,1.1471,,False
+KO,all,K01875,Serine--tRNA ligase (EC 6.1.1.11) (Seryl-tRNA synthetase) (SerRS) (Seryl-tRNA(Ser/Sec) synthetase),6,0.977,highest15,False
+KO,all,K01881,Proline--tRNA ligase (EC 6.1.1.15) (Prolyl-tRNA synthetase) (ProRS),6,0.9233,lowest15,False
+KO,all,K01883,Cysteine--tRNA ligase (EC 6.1.1.16) (Cysteinyl-tRNA synthetase) (CysRS),5,0.8291,,False
+KO,all,K01885,Glutamate--tRNA ligase (EC 6.1.1.17) (Glutamyl-tRNA synthetase) (GluRS),5,1.093,,False
+KO,all,K01887,Arginine--tRNA ligase (EC 6.1.1.19) (Arginyl-tRNA synthetase) (ArgRS),5,1.0373,,False
+KO,all,K01889,Phenylalanine--tRNA ligase alpha subunit (EC 6.1.1.20) (Phenylalanyl-tRNA synthetase alpha subunit) (PheRS),5,0.9651,,False
+KO,all,K01890,Phenylalanine--tRNA ligase beta subunit (EC 6.1.1.20) (Phenylalanyl-tRNA synthetase beta subunit) (PheRS),5,0.8954,,False
+KO,all,K01892,Histidine--tRNA ligase (EC 6.1.1.21) (Histidyl-tRNA synthetase) (HisRS),6,0.9985,highest15,False
+KO,all,K01895,Acetyl-coenzyme A synthetase (AcCoA synthetase) (Acs) (EC 6.2.1.1) (Acetate--CoA ligase) (Acyl-activating enzyme),5,0.9491,,False
+KO,all,K01897,Long-chain-fatty-acid--CoA ligase (EC 6.2.1.3) (Long-chain acyl-CoA synthetase),5,0.8474,,False
+KO,all,K01918,Pantothenate synthetase (PS) (EC 6.3.2.1) (Pantoate--beta-alanine ligase) (Pantoate-activating enzyme),5,0.8142,,False
+KO,all,K01923,Phosphoribosylaminoimidazole-succinocarboxamide synthase (EC 6.3.2.6) (SAICAR synthetase),5,0.8861,,False
+KO,all,K01937,CTP synthase (EC 6.3.4.2) (Cytidine 5'-triphosphate synthase) (Cytidine triphosphate synthetase) (CTP synthetase) (CTPS) (UTP--ammonia ligase),6,0.7415,lowest15,False
+KO,all,K01939,Adenylosuccinate synthetase (AMPSase) (AdSS) (EC 6.3.4.4) (IMP--aspartate ligase),5,1.1729,,False
+KO,all,K01940,Argininosuccinate synthase (EC 6.3.4.5) (Citrulline--aspartate ligase),5,0.7345,,False
+KO,all,K01951,GMP synthase [glutamine-hydrolyzing] (EC 6.3.5.2) (GMP synthetase) (Glutamine amidotransferase),6,0.6886,lowest15,False
+KO,all,K01955,Carbamoyl phosphate synthase large chain (EC 6.3.4.16) (EC 6.3.5.5) (Carbamoyl phosphate synthetase ammonia chain),5,0.7232,,False
+KO,all,K01956,Carbamoyl phosphate synthase small chain (EC 6.3.5.5) (Carbamoyl phosphate synthetase glutamine chain),5,0.7451,,False
+KO,all,K02316,DNA primase (EC 2.7.7.101),5,0.8259,,False
+KO,all,K02355,Elongation factor G (EF-G),5,0.7174,,False
+KO,all,K02358,Elongation factor Tu (EF-Tu) (EC 3.6.5.3),5,0.691,,False
+KO,all,K02470,DNA gyrase subunit B (EC 5.6.2.2),5,0.7445,,False
+KO,all,K02863,Large ribosomal subunit protein uL1 (50S ribosomal protein L1),5,0.6804,,True
+KO,all,K02864,Large ribosomal subunit protein uL10 (50S ribosomal protein L10),5,1.0213,,True
+KO,all,K02867,Large ribosomal subunit protein uL11 (50S ribosomal protein L11),5,0.9491,,True
+KO,all,K02886,Large ribosomal subunit protein uL2 (50S ribosomal protein L2),5,0.8265,,True
+KO,all,K02892,Large ribosomal subunit protein uL23 (50S ribosomal protein L23),5,0.8999,,True
+KO,all,K02946,Small ribosomal subunit protein uS10 (30S ribosomal protein S10),5,0.8963,,True
+KO,all,K02950,Small ribosomal subunit protein uS12 (30S ribosomal protein S12),5,0.9227,,True
+KO,all,K02956,Small ribosomal subunit protein uS15 (30S ribosomal protein S15),5,0.8368,,True
+KO,all,K02967,Small ribosomal subunit protein uS2 (30S ribosomal protein S2),6,0.6285,lowest15,True
+KO,all,K02982,Small ribosomal subunit protein uS3 (30S ribosomal protein S3),5,0.613,,True
+KO,all,K02988,Small ribosomal subunit protein uS5 (30S ribosomal protein S5),6,0.6627,lowest15,True
+KO,all,K02992,Small ribosomal subunit protein uS7 (30S ribosomal protein S7),5,0.8698,,True
+KO,all,K02994,Small ribosomal subunit protein uS8 (30S ribosomal protein S8),5,0.8499,,True
+KO,all,K03076,Protein translocase subunit SecY,5,0.7835,,False
+KO,all,K03106,Signal recognition particle protein (EC 3.6.5.4) (Fifty-four homolog),5,0.6583,,False
+KO,all,K03168,DNA topoisomerase 1 (EC 5.6.2.1) (DNA topoisomerase I),5,0.6729,,False
+KO,all,K03177,tRNA pseudouridine synthase B (EC 5.4.99.25) (tRNA pseudouridine(55) synthase) (Psi55 synthase) (tRNA pseudouridylate synthase) (tRNA-uridine isomerase),6,0.8329,lowest15,False
+KO,all,K03522,Electron transfer flavoprotein alpha subunit apoprotein,5,1.0289,,False
+KO,all,K03564,Peroxiredoxin Bcp (EC 1.11.1.24) (Bacterioferritin comigratory protein) (Thioredoxin peroxidase) (Thioredoxin-dependent peroxiredoxin Bcp),6,0.9637,highest15,False
+KO,all,K03574,8-oxo-dGTP diphosphatase,5,1.0346,,False
+KO,all,K03686,Chaperone protein DnaJ,5,0.6452,,False
+KO,all,K04043,Chaperone protein DnaK (HSP70) (Heat shock 70 kDa protein) (Heat shock protein 70),5,0.8465,,False
+KO,all,K04567,Lysine--tRNA ligase (EC 6.1.1.6) (Lysyl-tRNA synthetase) (LysRS),5,0.9717,,False
+KO,all,K06176,tRNA pseudouridine synthase D (EC 5.4.99.27) (tRNA pseudouridine(13) synthase) (tRNA pseudouridylate synthase D) (tRNA-uridine isomerase D),5,0.763,,False
+KO,all,K07304,Peptide methionine sulfoxide reductase MsrA (Protein-methionine-S-oxide reductase) (EC 1.8.4.11) (Peptide-methionine (S)-S-oxide reductase) (Peptide Met(O) reductase),5,0.8943,,False
+KO,all,K07566,L-threonylcarbamoyladenylate synthase (EC 2.7.7.87) (L-threonylcarbamoyladenylate synthase),5,0.9136,,False
+KO,all,K09014,Iron-regulated ABC transporter membrane component SufB,5,0.676,,False
+KO,bacteria,K00024,,3,1.1819,,False
+KO,bacteria,K00027,,3,1.3707,highest15,False
+KO,bacteria,K00052,,3,0.9297,,False
+KO,bacteria,K00053,,3,0.8713,,False
+KO,bacteria,K00057,,4,0.9324,,False
+KO,bacteria,K00058,D-3-phosphoglycerate dehydrogenase (PGDH) (EC 1.1.1.95) (2-oxoglutarate reductase) (EC 1.1.1.399),4,0.8418,,False
+KO,bacteria,K00059,3-oxoacyl-[acyl-carrier protein] reductase,4,0.8798,,False
+KO,bacteria,K00060,,3,1.2156,highest15,False
+KO,bacteria,K00075,,4,0.7774,,False
+KO,bacteria,K00099,,4,0.8703,,False
+KO,bacteria,K00104,,3,0.9459,,False
+KO,bacteria,K00133,Aspartate-semialdehyde dehydrogenase (ASA dehydrogenase) (ASADH) (EC 1.2.1.11) (Aspartate-beta-semialdehyde dehydrogenase),4,0.8271,,False
+KO,bacteria,K00145,,3,1.3241,highest15,False
+KO,bacteria,K00164,2-oxoglutarate dehydrogenase E1 component (EC 1.2.4.2) (Alpha-ketoglutarate dehydrogenase),4,0.8825,,False
+KO,bacteria,K00208,,4,1.0122,,False
+KO,bacteria,K00239,Succinate dehydrogenase flavoprotein subunit (EC 1.3.5.1),4,0.7767,,False
+KO,bacteria,K00240,,4,0.8577,,False
+KO,bacteria,K00254,,3,0.7586,,False
+KO,bacteria,K00265,,4,0.656,,False
+KO,bacteria,K00286,,3,0.8861,,False
+KO,bacteria,K00325,,3,0.8384,,False
+KO,bacteria,K00382,Dihydrolipoamide dehydrogenase,3,1.334,highest15,False
+KO,bacteria,K00525,,4,0.6941,,False
+KO,bacteria,K00548,,3,0.6771,,False
+KO,bacteria,K00554,,4,0.8877,,False
+KO,bacteria,K00564,,3,0.8233,,False
+KO,bacteria,K00566,,4,0.7822,,False
+KO,bacteria,K00600,Serine hydroxymethyltransferase (SHMT) (Serine methylase) (EC 2.1.2.1),3,0.567,lowest15,False
+KO,bacteria,K00602,Bifunctional purine biosynthesis protein PurH [Includes: Phosphoribosylaminoimidazolecarboxamide formyltransferase (EC 2.1.2.3) (AICAR transformylase); IMP cyclohydrolase (EC 3.5.4.10) (ATIC) (IMP synthase) (Inosinicase)],4,0.9874,,False
+KO,bacteria,K00604,,4,0.7519,,False
+KO,bacteria,K00605,Aminomethyltransferase (EC 2.1.2.10) (Glycine cleavage system T protein),4,1.0303,,False
+KO,bacteria,K00606,,3,1.1553,,False
+KO,bacteria,K00609,,3,0.5877,lowest15,False
+KO,bacteria,K00615,Transketolase (EC 2.2.1.1),4,0.8768,,False
+KO,bacteria,K00620,,3,0.9755,,False
+KO,bacteria,K00632,3-ketoacyl-CoA thiolase (EC 2.3.1.16) (Acetyl-CoA acyltransferase) (Beta-ketothiolase),4,0.8508,,False
+KO,bacteria,K00639,,3,0.9609,,False
+KO,bacteria,K00645,Malonyl CoA-acyl carrier protein transacylase (EC 2.3.1.39),4,0.8845,,False
+KO,bacteria,K00648,,3,1.0937,,False
+KO,bacteria,K00655,,4,0.7944,,False
+KO,bacteria,K00658,,3,1.1866,highest15,False
+KO,bacteria,K00760,,4,0.8827,,False
+KO,bacteria,K00761,Uracil phosphoribosyltransferase (EC 2.4.2.9) (UMP pyrophosphorylase) (UPRTase),4,0.8794,,False
+KO,bacteria,K00764,Amidophosphoribosyltransferase (ATase) (EC 2.4.2.14) (Glutamine phosphoribosylpyrophosphate amidotransferase) (GPATase),4,0.7309,,False
+KO,bacteria,K00768,,3,0.7943,,False
+KO,bacteria,K00783,,4,0.7192,,False
+KO,bacteria,K00789,S-adenosylmethionine synthase (AdoMet synthase) (EC 2.5.1.6) (MAT) (Methionine adenosyltransferase),3,0.8703,,False
+KO,bacteria,K00790,,4,0.7861,,False
+KO,bacteria,K00791,,4,1.0095,,False
+KO,bacteria,K00793,,3,1.0266,,False
+KO,bacteria,K00796,,3,0.6352,,False
+KO,bacteria,K00800,,3,1.2361,highest15,False
+KO,bacteria,K00817,Histidinol-phosphate aminotransferase (EC 2.6.1.9) (Imidazole acetol-phosphate transaminase),4,0.9603,,False
+KO,bacteria,K00820,Glutamine--fructose-6-phosphate aminotransferase [isomerizing] (EC 2.6.1.16) (D-fructose-6-phosphate amidotransferase) (GFAT) (Glucosamine-6-phosphate synthase) (Hexosephosphate aminotransferase) (L-glutamine--D-fructose-6-phosphate amidotransferase),4,0.7291,,False
+KO,bacteria,K00826,Branched-chain-amino-acid aminotransferase (BCAT) (EC 2.6.1.42),4,0.8581,,False
+KO,bacteria,K00849,,3,1.0178,,False
+KO,bacteria,K00850,,3,1.1068,,False
+KO,bacteria,K00852,,3,1.0092,,False
+KO,bacteria,K00859,,4,0.7844,,False
+KO,bacteria,K00874,,3,1.0163,,False
+KO,bacteria,K00891,,4,0.8112,,False
+KO,bacteria,K00919,,4,0.7396,,False
+KO,bacteria,K00927,Phosphoglycerate kinase (EC 2.7.2.3),4,0.9852,,False
+KO,bacteria,K00928,Aspartokinase (EC 2.7.2.4),4,0.7985,,False
+KO,bacteria,K00930,,3,0.833,,False
+KO,bacteria,K00931,Glutamate 5-kinase (EC 2.7.2.11) (Gamma-glutamyl kinase) (GK),4,0.7724,,False
+KO,bacteria,K00937,,3,0.836,,False
+KO,bacteria,K00939,,3,0.7127,,False
+KO,bacteria,K00942,Guanylate kinase (EC 2.7.4.8) (GMP kinase),4,1.0144,,False
+KO,bacteria,K00943,Thymidylate kinase (EC 2.7.4.9) (dTMP kinase),4,0.8959,,False
+KO,bacteria,K00945,Cytidylate kinase (CK) (EC 2.7.4.25) (Cytidine monophosphate kinase) (CMP kinase),4,0.8463,,False
+KO,bacteria,K00946,,3,0.875,,False
+KO,bacteria,K00948,Ribose-phosphate pyrophosphokinase (RPPK) (EC 2.7.6.1) (5-phospho-D-ribosyl alpha-1-diphosphate synthase) (Phosphoribosyl diphosphate synthase) (Phosphoribosyl pyrophosphate synthase) (P-Rib-PP synthase) (PRPP synthase) (PRPPase),4,0.784,,False
+KO,bacteria,K00950,,3,1.155,,False
+KO,bacteria,K00954,,3,1.1646,,False
+KO,bacteria,K00962,,3,0.688,,False
+KO,bacteria,K00969,,3,0.8125,,False
+KO,bacteria,K00973,,3,0.9763,,False
+KO,bacteria,K00974,,3,0.7626,,False
+KO,bacteria,K00991,,4,0.5971,,False
+KO,bacteria,K01007,,3,0.8231,,False
+KO,bacteria,K01011,,3,0.8577,,False
+KO,bacteria,K01056,Peptidyl-tRNA hydrolase (Pth) (EC 3.1.1.29),4,0.9853,,False
+KO,bacteria,K01092,,3,0.8077,,False
+KO,bacteria,K01129,,3,0.6313,,False
+KO,bacteria,K01139,,4,0.7302,,False
+KO,bacteria,K01147,,3,0.8386,,False
+KO,bacteria,K01255,,3,0.5952,lowest15,False
+KO,bacteria,K01265,Methionine aminopeptidase (MAP) (MetAP) (EC 3.4.11.18) (Peptidase M),4,0.7684,,False
+KO,bacteria,K01338,,4,0.8032,,False
+KO,bacteria,K01358,,4,0.6294,,False
+KO,bacteria,K01433,,3,1.2632,highest15,False
+KO,bacteria,K01448,,3,1.0865,,False
+KO,bacteria,K01462,,3,1.0568,,False
+KO,bacteria,K01465,,3,0.979,,False
+KO,bacteria,K01491,Bifunctional protein FolD [Includes: Methylenetetrahydrofolate dehydrogenase (EC 1.5.1.5); Methenyltetrahydrofolate cyclohydrolase (EC 3.5.4.9)],4,1.0126,,False
+KO,bacteria,K01495,,3,0.8183,,False
+KO,bacteria,K01512,,3,0.294,lowest15,False
+KO,bacteria,K01515,,3,0.7869,,False
+KO,bacteria,K01519,dITP/XTP pyrophosphatase (EC 3.6.1.66) (Non-canonical purine NTP pyrophosphatase) (Non-standard purine NTP pyrophosphatase) (Nucleoside-triphosphate diphosphatase) (Nucleoside-triphosphate pyrophosphatase) (NTPase),4,0.7501,,False
+KO,bacteria,K01524,,3,1.005,,False
+KO,bacteria,K01534,,3,1.0835,,False
+KO,bacteria,K01585,,3,0.8721,,False
+KO,bacteria,K01589,,4,1.0534,,False
+KO,bacteria,K01591,,3,1.1518,,False
+KO,bacteria,K01595,,3,0.863,,False
+KO,bacteria,K01599,Uroporphyrinogen decarboxylase (UPD) (URO-D) (EC 4.1.1.37),3,0.9382,,False
+KO,bacteria,K01610,,4,0.9625,,False
+KO,bacteria,K01624,"Fructose-1,6-bisphosphate aldolase (FBP aldolase) (EC 4.1.2.13)",4,0.9398,,False
+KO,bacteria,K01637,,3,0.8978,,False
+KO,bacteria,K01638,,3,0.9413,,False
+KO,bacteria,K01649,2-isopropylmalate synthase (EC 2.3.3.13) (Alpha-IPM synthase) (Alpha-isopropylmalate synthase),4,0.7739,,False
+KO,bacteria,K01652,,3,0.8119,,False
+KO,bacteria,K01653,,3,0.7313,,False
+KO,bacteria,K01657,,3,0.6623,,False
+KO,bacteria,K01662,,4,0.6765,,False
+KO,bacteria,K01669,,3,0.9014,,False
+KO,bacteria,K01687,Dihydroxy-acid dehydratase (DAD) (EC 4.2.1.9),3,1.0742,,False
+KO,bacteria,K01689,Enolase (EC 4.2.1.11) (2-phospho-D-glycerate hydro-lyase) (2-phosphoglycerate dehydratase),4,0.831,,False
+KO,bacteria,K01695,,3,0.5792,lowest15,False
+KO,bacteria,K01703,,4,0.7051,,False
+KO,bacteria,K01704,,3,0.8741,,False
+KO,bacteria,K01719,Uroporphyrinogen-III synthase (EC 4.2.1.75),4,0.7296,,False
+KO,bacteria,K01735,3-dehydroquinate synthase (DHQS) (EC 4.2.3.4),4,0.766,,False
+KO,bacteria,K01736,Chorismate synthase (CS) (EC 4.2.3.5) (5-enolpyruvylshikimate-3-phosphate phospholyase),3,1.3434,highest15,False
+KO,bacteria,K01752,,3,1.026,,False
+KO,bacteria,K01754,,3,0.8661,,False
+KO,bacteria,K01755,Argininosuccinate lyase (ASAL) (EC 4.3.2.1) (Arginosuccinase),3,0.86,,False
+KO,bacteria,K01756,Adenylosuccinate lyase (ASL) (EC 4.3.2.2) (Adenylosuccinase),4,0.8333,,False
+KO,bacteria,K01775,,3,0.8048,,False
+KO,bacteria,K01784,,4,0.8973,,False
+KO,bacteria,K01791,,3,0.8177,,False
+KO,bacteria,K01807,Ribose-5-phosphate isomerase A (EC 5.3.1.6) (Phosphoriboisomerase A) (PRI),3,0.7271,,False
+KO,bacteria,K01810,,3,0.9692,,False
+KO,bacteria,K01835,,3,1.1973,highest15,False
+KO,bacteria,K01845,"Glutamate-1-semialdehyde 2,1-aminomutase (GSA) (EC 5.4.3.8) (Glutamate-1-semialdehyde aminotransferase) (GSA-AT)",4,1.0972,,False
+KO,bacteria,K01866,Tyrosine--tRNA ligase (EC 6.1.1.1) (Tyrosyl-tRNA synthetase) (TyrRS),4,0.9975,,False
+KO,bacteria,K01867,Tryptophan--tRNA ligase (EC 6.1.1.2) (Tryptophanyl-tRNA synthetase) (TrpRS),4,1.0102,,False
+KO,bacteria,K01868,Threonine--tRNA ligase (EC 6.1.1.3) (Threonyl-tRNA synthetase) (ThrRS),4,0.9816,,False
+KO,bacteria,K01869,Leucine--tRNA ligase (EC 6.1.1.4) (Leucyl-tRNA synthetase) (LeuRS),4,0.987,,False
+KO,bacteria,K01870,Isoleucine--tRNA ligase (EC 6.1.1.5) (Isoleucyl-tRNA synthetase) (IleRS),4,0.8258,,False
+KO,bacteria,K01872,Alanine--tRNA ligase (EC 6.1.1.7) (Alanyl-tRNA synthetase) (AlaRS),4,0.7912,,False
+KO,bacteria,K01873,Valine--tRNA ligase (EC 6.1.1.9) (Valyl-tRNA synthetase) (ValRS),4,0.8559,,False
+KO,bacteria,K01874,Methionine--tRNA ligase (EC 6.1.1.10) (Methionyl-tRNA synthetase) (MetRS),3,1.2169,highest15,False
+KO,bacteria,K01875,Serine--tRNA ligase (EC 6.1.1.11) (Seryl-tRNA synthetase) (SerRS) (Seryl-tRNA(Ser/Sec) synthetase),4,1.0445,,False
+KO,bacteria,K01876,,4,1.0164,,False
+KO,bacteria,K01881,Proline--tRNA ligase (EC 6.1.1.15) (Prolyl-tRNA synthetase) (ProRS),4,0.9476,,False
+KO,bacteria,K01883,Cysteine--tRNA ligase (EC 6.1.1.16) (Cysteinyl-tRNA synthetase) (CysRS),4,0.8198,,False
+KO,bacteria,K01885,Glutamate--tRNA ligase (EC 6.1.1.17) (Glutamyl-tRNA synthetase) (GluRS),3,1.0483,,False
+KO,bacteria,K01886,,3,0.8227,,False
+KO,bacteria,K01887,Arginine--tRNA ligase (EC 6.1.1.19) (Arginyl-tRNA synthetase) (ArgRS),4,1.033,,False
+KO,bacteria,K01889,Phenylalanine--tRNA ligase alpha subunit (EC 6.1.1.20) (Phenylalanyl-tRNA synthetase alpha subunit) (PheRS),4,0.9873,,False
+KO,bacteria,K01890,Phenylalanine--tRNA ligase beta subunit (EC 6.1.1.20) (Phenylalanyl-tRNA synthetase beta subunit) (PheRS),4,0.9164,,False
+KO,bacteria,K01892,Histidine--tRNA ligase (EC 6.1.1.21) (Histidyl-tRNA synthetase) (HisRS),4,0.9646,,False
+KO,bacteria,K01893,,3,1.2089,highest15,False
+KO,bacteria,K01895,Acetyl-coenzyme A synthetase (AcCoA synthetase) (Acs) (EC 6.2.1.1) (Acetate--CoA ligase) (Acyl-activating enzyme),4,0.9498,,False
+KO,bacteria,K01897,Long-chain-fatty-acid--CoA ligase (EC 6.2.1.3) (Long-chain acyl-CoA synthetase),4,0.8441,,False
+KO,bacteria,K01902,,4,0.8768,,False
+KO,bacteria,K01903,,4,0.8687,,False
+KO,bacteria,K01916,,3,1.2537,highest15,False
+KO,bacteria,K01918,Pantothenate synthetase (PS) (EC 6.3.2.1) (Pantoate--beta-alanine ligase) (Pantoate-activating enzyme),4,0.8327,,False
+KO,bacteria,K01921,,4,0.9372,,False
+KO,bacteria,K01923,Phosphoribosylaminoimidazole-succinocarboxamide synthase (EC 6.3.2.6) (SAICAR synthetase),4,0.9184,,False
+KO,bacteria,K01924,,4,0.7918,,False
+KO,bacteria,K01925,,4,0.7083,,False
+KO,bacteria,K01928,,4,0.6263,,False
+KO,bacteria,K01929,,4,0.6267,,False
+KO,bacteria,K01933,,4,0.5444,lowest15,False
+KO,bacteria,K01937,CTP synthase (EC 6.3.4.2) (Cytidine 5'-triphosphate synthase) (Cytidine triphosphate synthetase) (CTP synthetase) (CTPS) (UTP--ammonia ligase),4,0.7279,,False
+KO,bacteria,K01939,Adenylosuccinate synthetase (AMPSase) (AdSS) (EC 6.3.4.4) (IMP--aspartate ligase),3,1.3206,highest15,False
+KO,bacteria,K01940,Argininosuccinate synthase (EC 6.3.4.5) (Citrulline--aspartate ligase),4,0.734,,False
+KO,bacteria,K01945,,4,0.9411,,False
+KO,bacteria,K01951,GMP synthase [glutamine-hydrolyzing] (EC 6.3.5.2) (GMP synthetase) (Glutamine amidotransferase),4,0.6896,,False
+KO,bacteria,K01955,Carbamoyl phosphate synthase large chain (EC 6.3.4.16) (EC 6.3.5.5) (Carbamoyl phosphate synthetase ammonia chain),4,0.7208,,False
+KO,bacteria,K01956,Carbamoyl phosphate synthase small chain (EC 6.3.5.5) (Carbamoyl phosphate synthetase glutamine chain),4,0.7263,,False
+KO,bacteria,K01961,,3,1.2539,highest15,False
+KO,bacteria,K01962,,3,1.1834,,False
+KO,bacteria,K01963,,3,1.1617,,False
+KO,bacteria,K01972,,4,1.0927,,False
+KO,bacteria,K01975,,3,0.9213,,False
+KO,bacteria,K01990,,4,0.9143,,False
+KO,bacteria,K02003,,4,0.7997,,False
+KO,bacteria,K02004,,3,0.8371,,False
+KO,bacteria,K02038,,3,0.7738,,False
+KO,bacteria,K02313,,4,0.9721,,False
+KO,bacteria,K02314,,4,0.4707,lowest15,False
+KO,bacteria,K02316,DNA primase (EC 2.7.7.101),4,0.7718,,False
+KO,bacteria,K02335,,4,0.941,,False
+KO,bacteria,K02338,,3,0.9952,,False
+KO,bacteria,K02340,,4,0.8137,,False
+KO,bacteria,K02342,,3,0.9236,,False
+KO,bacteria,K02343,,4,0.6571,,False
+KO,bacteria,K02355,Elongation factor G (EF-G),4,0.716,,False
+KO,bacteria,K02357,,4,0.8102,,False
+KO,bacteria,K02358,Elongation factor Tu (EF-Tu) (EC 3.6.5.3),4,0.7046,,False
+KO,bacteria,K02433,,3,0.8723,,False
+KO,bacteria,K02434,,3,1.0078,,False
+KO,bacteria,K02446,,3,1.0889,,False
+KO,bacteria,K02469,,4,0.7658,,False
+KO,bacteria,K02470,DNA gyrase subunit B (EC 5.6.2.2),4,0.7678,,False
+KO,bacteria,K02493,,4,0.9062,,False
+KO,bacteria,K02519,,3,1.1644,,False
+KO,bacteria,K02523,,3,0.628,,False
+KO,bacteria,K02528,,3,0.9213,,False
+KO,bacteria,K02529,,3,0.9012,,False
+KO,bacteria,K02563,,4,0.761,,False
+KO,bacteria,K02601,,4,0.7518,,False
+KO,bacteria,K02687,,4,0.7854,,False
+KO,bacteria,K02825,,3,0.8154,,False
+KO,bacteria,K02835,,4,0.8246,,False
+KO,bacteria,K02836,,4,0.7729,,False
+KO,bacteria,K02838,,3,0.6458,,False
+KO,bacteria,K02860,,3,0.6574,,False
+KO,bacteria,K02863,Large ribosomal subunit protein uL1 (50S ribosomal protein L1),4,0.705,,True
+KO,bacteria,K02864,Large ribosomal subunit protein uL10 (50S ribosomal protein L10),3,1.063,,True
+KO,bacteria,K02867,Large ribosomal subunit protein uL11 (50S ribosomal protein L11),3,1.0457,,True
+KO,bacteria,K02874,,3,0.8685,,False
+KO,bacteria,K02881,,3,0.8867,,False
+KO,bacteria,K02884,,3,0.7148,,False
+KO,bacteria,K02886,Large ribosomal subunit protein uL2 (50S ribosomal protein L2),3,0.8661,,True
+KO,bacteria,K02887,,3,0.9014,,False
+KO,bacteria,K02892,Large ribosomal subunit protein uL23 (50S ribosomal protein L23),3,0.9476,,True
+KO,bacteria,K02897,,3,0.9007,,False
+KO,bacteria,K02906,,3,0.917,,False
+KO,bacteria,K02926,,3,1.0969,,False
+KO,bacteria,K02931,,3,0.7845,,False
+KO,bacteria,K02933,,3,0.9546,,False
+KO,bacteria,K02946,Small ribosomal subunit protein uS10 (30S ribosomal protein S10),3,0.8694,,True
+KO,bacteria,K02950,Small ribosomal subunit protein uS12 (30S ribosomal protein S12),3,0.9478,,True
+KO,bacteria,K02956,Small ribosomal subunit protein uS15 (30S ribosomal protein S15),3,0.7872,,True
+KO,bacteria,K02967,Small ribosomal subunit protein uS2 (30S ribosomal protein S2),4,0.5564,lowest15,True
+KO,bacteria,K02982,Small ribosomal subunit protein uS3 (30S ribosomal protein S3),4,0.5503,lowest15,True
+KO,bacteria,K02986,,3,0.5172,lowest15,False
+KO,bacteria,K02988,Small ribosomal subunit protein uS5 (30S ribosomal protein S5),4,0.5682,lowest15,True
+KO,bacteria,K02990,,3,1.2752,highest15,False
+KO,bacteria,K02992,Small ribosomal subunit protein uS7 (30S ribosomal protein S7),3,0.9534,,True
+KO,bacteria,K02994,Small ribosomal subunit protein uS8 (30S ribosomal protein S8),3,0.8653,,True
+KO,bacteria,K03040,,4,0.856,,False
+KO,bacteria,K03043,,4,0.8268,,False
+KO,bacteria,K03046,,4,0.8165,,False
+KO,bacteria,K03070,,4,0.7561,,False
+KO,bacteria,K03076,Protein translocase subunit SecY,4,0.7052,,False
+KO,bacteria,K03086,,4,0.8773,,False
+KO,bacteria,K03088,,3,1.141,,False
+KO,bacteria,K03100,,4,0.7005,,False
+KO,bacteria,K03106,Signal recognition particle protein (EC 3.6.5.4) (Fifty-four homolog),4,0.6438,,False
+KO,bacteria,K03110,,4,0.754,,False
+KO,bacteria,K03147,,3,0.77,,False
+KO,bacteria,K03151,,4,0.8633,,False
+KO,bacteria,K03168,DNA topoisomerase 1 (EC 5.6.2.1) (DNA topoisomerase I),4,0.6987,,False
+KO,bacteria,K03177,tRNA pseudouridine synthase B (EC 5.4.99.25) (tRNA pseudouridine(55) synthase) (Psi55 synthase) (tRNA pseudouridylate synthase) (tRNA-uridine isomerase),4,0.7924,,False
+KO,bacteria,K03183,,4,0.6932,,False
+KO,bacteria,K03215,,3,1.0957,,False
+KO,bacteria,K03216,,4,0.8764,,False
+KO,bacteria,K03217,,3,0.8669,,False
+KO,bacteria,K03218,,3,0.9799,,False
+KO,bacteria,K03431,,4,0.7668,,False
+KO,bacteria,K03438,,4,0.6759,,False
+KO,bacteria,K03466,,3,0.7583,,False
+KO,bacteria,K03469,,3,0.8638,,False
+KO,bacteria,K03495,,4,0.6826,,False
+KO,bacteria,K03496,,3,0.6344,,False
+KO,bacteria,K03497,,3,0.8584,,False
+KO,bacteria,K03499,,4,0.9959,,False
+KO,bacteria,K03500,,4,0.7212,,False
+KO,bacteria,K03501,,4,1.0955,,False
+KO,bacteria,K03522,Electron transfer flavoprotein alpha subunit apoprotein,3,1.0464,,False
+KO,bacteria,K03524,,4,0.8553,,False
+KO,bacteria,K03526,,3,0.9264,,False
+KO,bacteria,K03527,,4,0.7225,,False
+KO,bacteria,K03529,,3,0.6766,,False
+KO,bacteria,K03530,,3,0.6276,,False
+KO,bacteria,K03531,,4,0.6772,,False
+KO,bacteria,K03544,,4,0.6855,,False
+KO,bacteria,K03545,,3,0.7081,,False
+KO,bacteria,K03546,,4,0.6163,,False
+KO,bacteria,K03547,,3,0.688,,False
+KO,bacteria,K03551,,4,0.5857,lowest15,False
+KO,bacteria,K03553,,4,0.6715,,False
+KO,bacteria,K03555,,4,0.7166,,False
+KO,bacteria,K03561,,3,0.6033,,False
+KO,bacteria,K03564,Peroxiredoxin Bcp (EC 1.11.1.24) (Bacterioferritin comigratory protein) (Thioredoxin peroxidase) (Thioredoxin-dependent peroxiredoxin Bcp),4,0.8991,,False
+KO,bacteria,K03569,,4,0.6871,,False
+KO,bacteria,K03570,,3,0.8667,,False
+KO,bacteria,K03574,8-oxo-dGTP diphosphatase,4,1.001,,False
+KO,bacteria,K03590,,4,0.7261,,False
+KO,bacteria,K03593,,4,0.6976,,False
+KO,bacteria,K03596,,4,0.8137,,False
+KO,bacteria,K03609,,4,0.633,,False
+KO,bacteria,K03621,,3,0.9179,,False
+KO,bacteria,K03624,,4,0.8016,,False
+KO,bacteria,K03625,,3,0.955,,False
+KO,bacteria,K03628,,4,0.6516,,False
+KO,bacteria,K03631,,3,0.7504,,False
+KO,bacteria,K03650,,4,0.5354,lowest15,False
+KO,bacteria,K03654,,3,0.712,,False
+KO,bacteria,K03655,,4,0.6821,,False
+KO,bacteria,K03664,,4,0.8103,,False
+KO,bacteria,K03665,,4,0.6275,,False
+KO,bacteria,K03667,,4,0.7598,,False
+KO,bacteria,K03686,Chaperone protein DnaJ,4,0.5991,,False
+KO,bacteria,K03695,,3,0.8778,,False
+KO,bacteria,K03699,,4,0.8443,,False
+KO,bacteria,K03701,,4,0.7755,,False
+KO,bacteria,K03702,,4,0.7636,,False
+KO,bacteria,K03703,,4,1.0037,,False
+KO,bacteria,K03704,,3,0.7909,,False
+KO,bacteria,K03723,,4,0.6979,,False
+KO,bacteria,K03750,,4,0.8027,,False
+KO,bacteria,K03784,,3,1.0196,,False
+KO,bacteria,K03787,,3,0.7851,,False
+KO,bacteria,K03798,,4,0.7348,,False
+KO,bacteria,K03801,,3,0.979,,False
+KO,bacteria,K03924,,4,0.8123,,False
+KO,bacteria,K03977,,4,0.7367,,False
+KO,bacteria,K03979,,3,0.8893,,False
+KO,bacteria,K04042,,3,0.822,,False
+KO,bacteria,K04043,Chaperone protein DnaK (HSP70) (Heat shock 70 kDa protein) (Heat shock protein 70),3,0.8926,,False
+KO,bacteria,K04063,,3,0.5587,lowest15,False
+KO,bacteria,K04066,,4,0.8883,,False
+KO,bacteria,K04075,,3,1.0056,,False
+KO,bacteria,K04077,,3,0.947,,False
+KO,bacteria,K04083,,3,0.7547,,False
+KO,bacteria,K04485,,4,0.6566,,False
+KO,bacteria,K04567,Lysine--tRNA ligase (EC 6.1.1.6) (Lysyl-tRNA synthetase) (LysRS),4,0.9866,,False
+KO,bacteria,K04767,,3,0.8611,,False
+KO,bacteria,K05592,,4,0.6972,,False
+KO,bacteria,K05810,,4,0.7174,,False
+KO,bacteria,K05982,,3,0.9558,,False
+KO,bacteria,K06168,,4,0.6598,,False
+KO,bacteria,K06176,tRNA pseudouridine synthase D (EC 5.4.99.27) (tRNA pseudouridine(13) synthase) (tRNA pseudouridylate synthase D) (tRNA-uridine isomerase D),3,0.7522,,False
+KO,bacteria,K06206,,3,0.6837,,False
+KO,bacteria,K06217,,4,0.8163,,False
+KO,bacteria,K06287,,3,1.011,,False
+KO,bacteria,K06861,,3,1.0051,,False
+KO,bacteria,K06878,,3,0.7658,,False
+KO,bacteria,K06925,,4,0.7366,,False
+KO,bacteria,K06929,,3,0.8369,,False
+KO,bacteria,K06941,,4,0.5042,lowest15,False
+KO,bacteria,K06942,,4,0.7448,,False
+KO,bacteria,K06958,,4,0.7238,,False
+KO,bacteria,K06969,,4,0.9339,,False
+KO,bacteria,K06980,,3,0.7507,,False
+KO,bacteria,K06997,,3,0.9966,,False
+KO,bacteria,K07001,,3,0.9519,,False
+KO,bacteria,K07040,,4,0.5976,,False
+KO,bacteria,K07056,,3,0.7879,,False
+KO,bacteria,K07082,,4,0.8605,,False
+KO,bacteria,K07107,,4,0.8785,,False
+KO,bacteria,K07173,,3,1.0668,,False
+KO,bacteria,K07180,,3,0.9615,,False
+KO,bacteria,K07304,Peptide methionine sulfoxide reductase MsrA (Protein-methionine-S-oxide reductase) (EC 1.8.4.11) (Peptide-methionine (S)-S-oxide reductase) (Peptide Met(O) reductase),3,0.9525,,False
+KO,bacteria,K07462,,3,0.6693,,False
+KO,bacteria,K07478,,3,0.8342,,False
+KO,bacteria,K07566,L-threonylcarbamoyladenylate synthase (EC 2.7.7.87) (L-threonylcarbamoyladenylate synthase),4,0.8926,,False
+KO,bacteria,K07568,,4,0.8116,,False
+KO,bacteria,K07738,,3,0.8434,,False
+KO,bacteria,K08296,,3,0.898,,False
+KO,bacteria,K09013,,4,0.7896,,False
+KO,bacteria,K09014,Iron-regulated ABC transporter membrane component SufB,4,0.6684,,False
+KO,bacteria,K09015,,4,0.7227,,False
+KO,bacteria,K09458,,3,1.1299,,False
+KO,bacteria,K09710,,3,0.8471,,False
+KO,bacteria,K09761,,3,0.7927,,False
+KO,bacteria,K09808,,3,0.8886,,False
+KO,bacteria,K09812,,4,0.6313,,False
+KO,bacteria,K10773,,3,1.0072,,False
+KO,bacteria,K10914,,3,0.7322,,False
+KO,bacteria,K11175,,3,0.861,,False
+KO,bacteria,K11473,,3,0.8442,,False
+KO,bacteria,K11688,,3,0.8047,,False
+KO,bacteria,K11749,,4,0.8261,,False
+KO,bacteria,K11753,,4,0.6683,,False
+KO,bacteria,K11754,,4,0.7337,,False
+KO,bacteria,K11755,,3,0.7178,,False
+KO,bacteria,K12410,,3,1.042,,False
+KO,bacteria,K12573,,4,0.6675,,False
+KO,bacteria,K13038,,4,0.8515,,False
+KO,bacteria,K14155,,3,1.1044,,False
+KO,bacteria,K14441,,3,0.6168,,False
+KO,bacteria,K14652,,3,0.8096,,False
+KO,bacteria,K17686,,4,0.8615,,False
+KO,bacteria,K18889,,3,1.1316,,False
+KO,bacteria,K18928,,3,0.977,,False
+KO,bacteria,K19221,,3,0.7742,,False
+KO,bacteria,K19802,,3,0.9985,,False
+KO,bacteria,K22044,,3,0.6538,,False
+KO,bacteria,K23537,,3,0.8026,,False
+KO,bacteria,K25706,,4,0.8993,,False
+KO,bacteria,K27802,,4,0.6423,,False
+eggNOG,bacteria,COG0001,,3,1.3583,highest15,False
+eggNOG,bacteria,COG0002,,3,1.3241,highest15,False
+eggNOG,bacteria,COG0008,,3,1.1069,,False
+eggNOG,bacteria,COG0009,,3,1.0428,,False
+eggNOG,bacteria,COG0010,,3,0.7609,,False
+eggNOG,bacteria,COG0012,,3,0.9242,,False
+eggNOG,bacteria,COG0013,,3,0.8914,,False
+eggNOG,bacteria,COG0015,,3,0.9058,,False
+eggNOG,bacteria,COG0016,,3,1.1147,,False
+eggNOG,bacteria,COG0017,,3,1.0874,,False
+eggNOG,bacteria,COG0018,,3,1.1853,,False
+eggNOG,bacteria,COG0020,,3,0.8758,,False
+eggNOG,bacteria,COG0021,,3,1.0512,,False
+eggNOG,bacteria,COG0024,,3,0.9383,,False
+eggNOG,bacteria,COG0026,,3,1.1436,,False
+eggNOG,bacteria,COG0028,,3,0.7914,,False
+eggNOG,bacteria,COG0030,,3,0.9213,,False
+eggNOG,bacteria,COG0034,,3,0.8564,,False
+eggNOG,bacteria,COG0035,,3,1.1554,,False
+eggNOG,bacteria,COG0039,,3,1.1797,,False
+eggNOG,bacteria,COG0042,,3,0.8373,,False
+eggNOG,bacteria,COG0043,,3,0.8172,,False
+eggNOG,bacteria,COG0044,,3,1.069,,False
+eggNOG,bacteria,COG0045,,3,1.1465,,False
+eggNOG,bacteria,COG0046,,3,0.9832,,False
+eggNOG,bacteria,COG0047,,3,1.0984,,False
+eggNOG,bacteria,COG0048,,3,0.9478,,False
+eggNOG,bacteria,COG0049,,3,0.9534,,False
+eggNOG,bacteria,COG0050,,3,0.9116,,False
+eggNOG,bacteria,COG0051,,3,0.8694,,False
+eggNOG,bacteria,COG0052,,3,0.7789,,False
+eggNOG,bacteria,COG0060,,3,1.1732,,False
+eggNOG,bacteria,COG0065,,3,0.9412,,False
+eggNOG,bacteria,COG0067,,3,0.9682,,False
+eggNOG,bacteria,COG0069,,3,0.9682,,False
+eggNOG,bacteria,COG0070,,3,0.9682,,False
+eggNOG,bacteria,COG0072,,3,1.1668,,False
+eggNOG,bacteria,COG0073,,3,1.0347,,False
+eggNOG,bacteria,COG0074,,3,1.0845,,False
+eggNOG,bacteria,COG0079,,3,1.235,,False
+eggNOG,bacteria,COG0080,,3,1.0457,,False
+eggNOG,bacteria,COG0081,,3,0.9235,,False
+eggNOG,bacteria,COG0082,,3,1.3434,highest15,False
+eggNOG,bacteria,COG0085,,3,1.1945,,False
+eggNOG,bacteria,COG0086,,3,1.1673,,False
+eggNOG,bacteria,COG0087,,3,0.917,,False
+eggNOG,bacteria,COG0088,,3,1.0969,,False
+eggNOG,bacteria,COG0089,,3,0.9476,,False
+eggNOG,bacteria,COG0090,,3,0.8661,,False
+eggNOG,bacteria,COG0092,,3,0.7722,,False
+eggNOG,bacteria,COG0093,,3,0.8685,,False
+eggNOG,bacteria,COG0094,,3,0.7845,,False
+eggNOG,bacteria,COG0096,,3,0.8653,,False
+eggNOG,bacteria,COG0097,,3,0.9546,,False
+eggNOG,bacteria,COG0098,,3,0.9126,,False
+eggNOG,bacteria,COG0104,,3,1.3206,highest15,False
+eggNOG,bacteria,COG0108,,3,0.9024,,False
+eggNOG,bacteria,COG0111,,3,0.9584,,False
+eggNOG,bacteria,COG0112,,3,0.567,lowest15,False
+eggNOG,bacteria,COG0115,,3,1.2351,,False
+eggNOG,bacteria,COG0116,,3,1.0251,,False
+eggNOG,bacteria,COG0119,,3,1.0258,,False
+eggNOG,bacteria,COG0124,,3,1.1799,,False
+eggNOG,bacteria,COG0125,,3,1.1909,,False
+eggNOG,bacteria,COG0126,,3,1.1397,,False
+eggNOG,bacteria,COG0127,,3,0.8176,,False
+eggNOG,bacteria,COG0128,,3,1.2361,,False
+eggNOG,bacteria,COG0129,,3,1.0837,,False
+eggNOG,bacteria,COG0130,,3,0.9424,,False
+eggNOG,bacteria,COG0136,,3,1.0466,,False
+eggNOG,bacteria,COG0137,,3,1.0641,,False
+eggNOG,bacteria,COG0138,,3,1.1684,,False
+eggNOG,bacteria,COG0139,,3,0.7178,lowest15,False
+eggNOG,bacteria,COG0140,,3,0.7178,lowest15,False
+eggNOG,bacteria,COG0142,,3,0.8892,,False
+eggNOG,bacteria,COG0143,,3,1.2169,,False
+eggNOG,bacteria,COG0144,,3,1.0547,,False
+eggNOG,bacteria,COG0147,,3,0.9004,,False
+eggNOG,bacteria,COG0148,,3,1.1546,,False
+eggNOG,bacteria,COG0150,,3,0.891,,False
+eggNOG,bacteria,COG0151,,3,1.1633,,False
+eggNOG,bacteria,COG0152,,3,1.063,,False
+eggNOG,bacteria,COG0153,,3,1.0178,,False
+eggNOG,bacteria,COG0156,,3,0.9627,,False
+eggNOG,bacteria,COG0162,,3,1.1728,,False
+eggNOG,bacteria,COG0165,,3,0.86,,False
+eggNOG,bacteria,COG0167,,3,1.007,,False
+eggNOG,bacteria,COG0169,,3,1.0843,,False
+eggNOG,bacteria,COG0171,,3,1.2537,,False
+eggNOG,bacteria,COG0172,,3,1.2579,,False
+eggNOG,bacteria,COG0173,,3,1.2028,,False
+eggNOG,bacteria,COG0178,,3,0.904,,False
+eggNOG,bacteria,COG0180,,3,1.1839,,False
+eggNOG,bacteria,COG0183,,3,1.0973,,False
+eggNOG,bacteria,COG0184,,3,0.7872,,False
+eggNOG,bacteria,COG0187,,3,0.9387,,False
+eggNOG,bacteria,COG0188,,3,0.9223,,False
+eggNOG,bacteria,COG0190,,3,1.2108,,False
+eggNOG,bacteria,COG0191,,3,1.2996,highest15,False
+eggNOG,bacteria,COG0192,,3,0.8703,,False
+eggNOG,bacteria,COG0193,,3,1.1741,,False
+eggNOG,bacteria,COG0194,,3,1.2299,,False
+eggNOG,bacteria,COG0196,,3,0.7294,lowest15,False
+eggNOG,bacteria,COG0201,,3,0.9411,,False
+eggNOG,bacteria,COG0202,,3,1.1575,,False
+eggNOG,bacteria,COG0204,,3,0.9292,,False
+eggNOG,bacteria,COG0205,,3,1.1068,,False
+eggNOG,bacteria,COG0206,,3,0.752,,False
+eggNOG,bacteria,COG0209,,3,0.8614,,False
+eggNOG,bacteria,COG0210,,3,0.9084,,False
+eggNOG,bacteria,COG0213,,3,1.3019,highest15,False
+eggNOG,bacteria,COG0215,,3,0.9285,,False
+eggNOG,bacteria,COG0216,,3,1.0171,,False
+eggNOG,bacteria,COG0219,,3,1.0387,,False
+eggNOG,bacteria,COG0223,,3,0.8582,,False
+eggNOG,bacteria,COG0225,,3,0.9525,,False
+eggNOG,bacteria,COG0233,,3,0.6458,lowest15,False
+eggNOG,bacteria,COG0235,,3,0.7996,,False
+eggNOG,bacteria,COG0237,,3,0.8607,,False
+eggNOG,bacteria,COG0240,,3,1.1937,,False
+eggNOG,bacteria,COG0242,,3,1.0568,,False
+eggNOG,bacteria,COG0243,,3,0.5238,lowest15,False
+eggNOG,bacteria,COG0244,,3,1.063,,False
+eggNOG,bacteria,COG0247,,3,0.9472,,False
+eggNOG,bacteria,COG0249,,3,0.9261,,False
+eggNOG,bacteria,COG0250,,3,0.847,,False
+eggNOG,bacteria,COG0256,,3,0.8867,,False
+eggNOG,bacteria,COG0258,,3,1.2711,,False
+eggNOG,bacteria,COG0263,,3,0.9701,,False
+eggNOG,bacteria,COG0264,,3,0.7815,,False
+eggNOG,bacteria,COG0265,,3,1.1573,,False
+eggNOG,bacteria,COG0272,,3,1.2963,highest15,False
+eggNOG,bacteria,COG0275,,3,0.8227,,False
+eggNOG,bacteria,COG0277,,3,0.9535,,False
+eggNOG,bacteria,COG0281,,3,1.3039,highest15,False
+eggNOG,bacteria,COG0283,,3,0.9546,,False
+eggNOG,bacteria,COG0284,,3,1.1518,,False
+eggNOG,bacteria,COG0285,,3,0.8658,,False
+eggNOG,bacteria,COG0287,,3,0.8742,,False
+eggNOG,bacteria,COG0292,,3,0.9014,,False
+eggNOG,bacteria,COG0300,,3,1.0551,,False
+eggNOG,bacteria,COG0301,,3,1.0385,,False
+eggNOG,bacteria,COG0302,,3,0.8183,,False
+eggNOG,bacteria,COG0303,,3,1.017,,False
+eggNOG,bacteria,COG0304,,3,1.1722,,False
+eggNOG,bacteria,COG0305,,3,0.7707,,False
+eggNOG,bacteria,COG0307,,3,1.0266,,False
+eggNOG,bacteria,COG0317,,3,0.865,,False
+eggNOG,bacteria,COG0318,,3,1.1066,,False
+eggNOG,bacteria,COG0322,,3,1.1509,,False
+eggNOG,bacteria,COG0324,,3,1.2771,highest15,False
+eggNOG,bacteria,COG0325,,3,0.9966,,False
+eggNOG,bacteria,COG0331,,3,1.0354,,False
+eggNOG,bacteria,COG0332,,3,1.073,,False
+eggNOG,bacteria,COG0335,,3,0.7148,lowest15,False
+eggNOG,bacteria,COG0336,,3,1.2397,,False
+eggNOG,bacteria,COG0337,,3,0.8686,,False
+eggNOG,bacteria,COG0340,,3,1.0568,,False
+eggNOG,bacteria,COG0341,,3,1.2151,,False
+eggNOG,bacteria,COG0342,,3,1.2709,,False
+eggNOG,bacteria,COG0346,,3,0.9919,,False
+eggNOG,bacteria,COG0357,,3,1.1747,,False
+eggNOG,bacteria,COG0358,,3,0.9263,,False
+eggNOG,bacteria,COG0360,,3,1.2752,,False
+eggNOG,bacteria,COG0365,,3,1.1143,,False
+eggNOG,bacteria,COG0366,,3,1.1631,,False
+eggNOG,bacteria,COG0381,,3,0.761,,False
+eggNOG,bacteria,COG0384,,3,0.8173,,False
+eggNOG,bacteria,COG0388,,3,1.1062,,False
+eggNOG,bacteria,COG0391,,3,1.2292,,False
+eggNOG,bacteria,COG0396,,3,1.0323,,False
+eggNOG,bacteria,COG0403,,3,1.0177,,False
+eggNOG,bacteria,COG0404,,3,1.2047,,False
+eggNOG,bacteria,COG0406,,3,0.813,,False
+eggNOG,bacteria,COG0413,,3,1.1553,,False
+eggNOG,bacteria,COG0414,,3,1.0517,,False
+eggNOG,bacteria,COG0416,,3,0.9179,,False
+eggNOG,bacteria,COG0419,,3,0.8628,,False
+eggNOG,bacteria,COG0422,,3,0.77,,False
+eggNOG,bacteria,COG0436,,3,1.0979,,False
+eggNOG,bacteria,COG0438,,3,0.9837,,False
+eggNOG,bacteria,COG0439,,3,1.2539,,False
+eggNOG,bacteria,COG0440,,3,0.7313,lowest15,False
+eggNOG,bacteria,COG0441,,3,1.1323,,False
+eggNOG,bacteria,COG0442,,3,1.1844,,False
+eggNOG,bacteria,COG0443,,3,0.9215,,False
+eggNOG,bacteria,COG0444,,3,0.8952,,False
+eggNOG,bacteria,COG0445,,3,0.8869,,False
+eggNOG,bacteria,COG0449,,3,0.8961,,False
+eggNOG,bacteria,COG0452,,3,1.1419,,False
+eggNOG,bacteria,COG0456,,3,0.9903,,False
+eggNOG,bacteria,COG0457,,3,1.0304,,False
+eggNOG,bacteria,COG0458,,3,1.0912,,False
+eggNOG,bacteria,COG0459,,3,0.947,,False
+eggNOG,bacteria,COG0462,,3,1.0786,,False
+eggNOG,bacteria,COG0465,,3,0.8746,,False
+eggNOG,bacteria,COG0466,,3,0.9958,,False
+eggNOG,bacteria,COG0468,,3,0.8209,,False
+eggNOG,bacteria,COG0473,,3,1.0998,,False
+eggNOG,bacteria,COG0477,,3,1.3136,highest15,False
+eggNOG,bacteria,COG0479,,3,1.1387,,False
+eggNOG,bacteria,COG0480,,3,0.824,,False
+eggNOG,bacteria,COG0481,,3,0.9628,,False
+eggNOG,bacteria,COG0482,,3,0.8963,,False
+eggNOG,bacteria,COG0483,,3,0.8077,,False
+eggNOG,bacteria,COG0484,,3,0.7387,lowest15,False
+eggNOG,bacteria,COG0486,,3,0.703,lowest15,False
+eggNOG,bacteria,COG0489,,3,1.0013,,False
+eggNOG,bacteria,COG0491,,3,1.1432,,False
+eggNOG,bacteria,COG0492,,3,1.1343,,False
+eggNOG,bacteria,COG0494,,3,0.8926,,False
+eggNOG,bacteria,COG0495,,3,1.1735,,False
+eggNOG,bacteria,COG0503,,3,0.97,,False
+eggNOG,bacteria,COG0504,,3,0.8821,,False
+eggNOG,bacteria,COG0505,,3,1.0536,,False
+eggNOG,bacteria,COG0506,,3,1.1201,,False
+eggNOG,bacteria,COG0508,,3,1.0284,,False
+eggNOG,bacteria,COG0512,,3,0.8187,,False
+eggNOG,bacteria,COG0513,,3,0.8454,,False
+eggNOG,bacteria,COG0515,,3,0.9082,,False
+eggNOG,bacteria,COG0517,,3,1.0777,,False
+eggNOG,bacteria,COG0518,,3,0.7775,,False
+eggNOG,bacteria,COG0519,,3,0.7775,,False
+eggNOG,bacteria,COG0524,,3,0.9861,,False
+eggNOG,bacteria,COG0525,,3,0.8669,,False
+eggNOG,bacteria,COG0526,,3,1.1432,,False
+eggNOG,bacteria,COG0527,,3,1.0156,,False
+eggNOG,bacteria,COG0532,,3,1.1644,,False
+eggNOG,bacteria,COG0533,,3,1.0289,,False
+eggNOG,bacteria,COG0536,,3,0.8893,,False
+eggNOG,bacteria,COG0541,,3,0.9073,,False
+eggNOG,bacteria,COG0542,,3,0.965,,False
+eggNOG,bacteria,COG0544,,3,0.7081,lowest15,False
+eggNOG,bacteria,COG0550,,3,0.9067,,False
+eggNOG,bacteria,COG0551,,3,0.862,,False
+eggNOG,bacteria,COG0552,,3,0.827,,False
+eggNOG,bacteria,COG0556,,3,0.918,,False
+eggNOG,bacteria,COG0557,,3,0.8927,,False
+eggNOG,bacteria,COG0558,,3,0.9989,,False
+eggNOG,bacteria,COG0561,,3,0.8976,,False
+eggNOG,bacteria,COG0566,,3,0.9939,,False
+eggNOG,bacteria,COG0567,,3,1.2558,,False
+eggNOG,bacteria,COG0568,,3,1.1038,,False
+eggNOG,bacteria,COG0569,,3,1.1147,,False
+eggNOG,bacteria,COG0574,,3,1.0761,,False
+eggNOG,bacteria,COG0577,,3,1.1226,,False
+eggNOG,bacteria,COG0589,,3,1.029,,False
+eggNOG,bacteria,COG0591,,3,1.0056,,False
+eggNOG,bacteria,COG0592,,3,0.9952,,False
+eggNOG,bacteria,COG0593,,3,1.2693,,False
+eggNOG,bacteria,COG0596,,3,0.9747,,False
+eggNOG,bacteria,COG0601,,3,0.9628,,False
+eggNOG,bacteria,COG0604,,3,1.2896,highest15,False
+eggNOG,bacteria,COG0611,,3,0.875,,False
+eggNOG,bacteria,COG0614,,3,1.0092,,False
+eggNOG,bacteria,COG0621,,3,0.7934,,False
+eggNOG,bacteria,COG0623,,3,1.1801,,False
+eggNOG,bacteria,COG0624,,3,0.8023,,False
+eggNOG,bacteria,COG0634,,3,0.9884,,False
+eggNOG,bacteria,COG0637,,3,0.8935,,False
+eggNOG,bacteria,COG0653,,3,0.8908,,False
+eggNOG,bacteria,COG0655,,3,0.9474,,False
+eggNOG,bacteria,COG0667,,3,1.1558,,False
+eggNOG,bacteria,COG0668,,3,0.771,,False
+eggNOG,bacteria,COG0669,,3,1.1646,,False
+eggNOG,bacteria,COG0673,,3,0.9461,,False
+eggNOG,bacteria,COG0681,,3,0.7957,,False
+eggNOG,bacteria,COG0691,,3,1.0298,,False
+eggNOG,bacteria,COG0693,,3,1.0564,,False
+eggNOG,bacteria,COG0699,,3,1.1533,,False
+eggNOG,bacteria,COG0702,,3,0.9829,,False
+eggNOG,bacteria,COG0703,,3,0.8885,,False
+eggNOG,bacteria,COG0707,,3,0.9055,,False
+eggNOG,bacteria,COG0714,,3,1.0374,,False
+eggNOG,bacteria,COG0719,,3,0.7761,,False
+eggNOG,bacteria,COG0726,,3,1.0737,,False
+eggNOG,bacteria,COG0740,,3,0.7929,,False
+eggNOG,bacteria,COG0743,,3,1.0914,,False
+eggNOG,bacteria,COG0744,,3,1.1005,,False
+eggNOG,bacteria,COG0745,,3,0.9102,,False
+eggNOG,bacteria,COG0749,,3,1.2684,,False
+eggNOG,bacteria,COG0750,,3,0.8274,,False
+eggNOG,bacteria,COG0761,,3,0.8859,,False
+eggNOG,bacteria,COG0766,,3,0.9304,,False
+eggNOG,bacteria,COG0769,,3,0.7677,,False
+eggNOG,bacteria,COG0770,,3,0.7452,,False
+eggNOG,bacteria,COG0771,,3,0.7825,,False
+eggNOG,bacteria,COG0773,,3,0.9546,,False
+eggNOG,bacteria,COG0775,,3,1.1121,,False
+eggNOG,bacteria,COG0776,,3,0.6868,lowest15,False
+eggNOG,bacteria,COG0777,,3,1.1617,,False
+eggNOG,bacteria,COG0778,,3,1.0071,,False
+eggNOG,bacteria,COG0781,,3,0.9547,,False
+eggNOG,bacteria,COG0782,,3,1.2006,,False
+eggNOG,bacteria,COG0788,,3,1.2632,,False
+eggNOG,bacteria,COG0789,,3,0.9706,,False
+eggNOG,bacteria,COG0799,,3,0.8471,,False
+eggNOG,bacteria,COG0801,,3,1.155,,False
+eggNOG,bacteria,COG0802,,3,0.8803,,False
+eggNOG,bacteria,COG0807,,3,0.781,,False
+eggNOG,bacteria,COG0809,,3,0.9403,,False
+eggNOG,bacteria,COG0812,,3,0.8909,,False
+eggNOG,bacteria,COG0813,,3,1.0196,,False
+eggNOG,bacteria,COG0820,,3,0.6537,lowest15,False
+eggNOG,bacteria,COG0821,,3,0.9264,,False
+eggNOG,bacteria,COG0823,,3,0.9658,,False
+eggNOG,bacteria,COG0824,,3,1.0462,,False
+eggNOG,bacteria,COG0825,,3,1.1834,,False
+eggNOG,bacteria,COG0841,,3,1.0096,,False
+eggNOG,bacteria,COG0843,,3,1.1568,,False
+eggNOG,bacteria,COG0846,,3,1.042,,False
+eggNOG,bacteria,COG0847,,3,0.9776,,False
+eggNOG,bacteria,COG0849,,3,0.911,,False
+eggNOG,bacteria,COG0860,,3,1.1474,,False
+eggNOG,bacteria,COG1003,,3,0.944,,False
+eggNOG,bacteria,COG1009,,3,1.1058,,False
+eggNOG,bacteria,COG1011,,3,0.8598,,False
+eggNOG,bacteria,COG1012,,3,1.0185,,False
+eggNOG,bacteria,COG1024,,3,1.1127,,False
+eggNOG,bacteria,COG1028,,3,1.1668,,False
+eggNOG,bacteria,COG1048,,3,1.0268,,False
+eggNOG,bacteria,COG1052,,3,1.1281,,False
+eggNOG,bacteria,COG1053,,3,1.1027,,False
+eggNOG,bacteria,COG1058,,3,1.1019,,False
+eggNOG,bacteria,COG1063,,3,1.1902,,False
+eggNOG,bacteria,COG1066,,3,0.7686,,False
+eggNOG,bacteria,COG1074,,3,0.9779,,False
+eggNOG,bacteria,COG1077,,3,0.8163,,False
+eggNOG,bacteria,COG1080,,3,0.9202,,False
+eggNOG,bacteria,COG1087,,3,1.0174,,False
+eggNOG,bacteria,COG1092,,3,1.1724,,False
+eggNOG,bacteria,COG1109,,3,0.8192,,False
+eggNOG,bacteria,COG1126,,3,0.9366,,False
+eggNOG,bacteria,COG1131,,3,1.0778,,False
+eggNOG,bacteria,COG1132,,3,1.0729,,False
+eggNOG,bacteria,COG1136,,3,0.9515,,False
+eggNOG,bacteria,COG1154,,3,0.8747,,False
+eggNOG,bacteria,COG1158,,3,0.9563,,False
+eggNOG,bacteria,COG1160,,3,0.9181,,False
+eggNOG,bacteria,COG1167,,3,1.2463,,False
+eggNOG,bacteria,COG1168,,3,1.1044,,False
+eggNOG,bacteria,COG1171,,3,0.8575,,False
+eggNOG,bacteria,COG1173,,3,1.141,,False
+eggNOG,bacteria,COG1175,,3,1.1871,,False
+eggNOG,bacteria,COG1181,,3,1.2539,,False
+eggNOG,bacteria,COG1186,,3,0.8857,,False
+eggNOG,bacteria,COG1190,,3,1.177,,False
+eggNOG,bacteria,COG1196,,3,0.9274,,False
+eggNOG,bacteria,COG1197,,3,0.8372,,False
+eggNOG,bacteria,COG1198,,3,1.1482,,False
+eggNOG,bacteria,COG1199,,3,0.8828,,False
+eggNOG,bacteria,COG1200,,3,0.8101,,False
+eggNOG,bacteria,COG1211,,3,0.8161,,False
+eggNOG,bacteria,COG1215,,3,1.0012,,False
+eggNOG,bacteria,COG1219,,3,0.81,,False
+eggNOG,bacteria,COG1220,,3,1.0243,,False
+eggNOG,bacteria,COG1225,,3,1.1064,,False
+eggNOG,bacteria,COG1247,,3,1.0498,,False
+eggNOG,bacteria,COG1249,,3,1.3337,highest15,False
+eggNOG,bacteria,COG1250,,3,1.2195,,False
+eggNOG,bacteria,COG1253,,3,1.013,,False
+eggNOG,bacteria,COG1254,,3,0.294,lowest15,False
+eggNOG,bacteria,COG1278,,3,0.7909,,False
+eggNOG,bacteria,COG1309,,3,1.0632,,False
+eggNOG,bacteria,COG1321,,3,1.1042,,False
+eggNOG,bacteria,COG1327,,3,0.8434,,False
+eggNOG,bacteria,COG1385,,3,0.7927,,False
+eggNOG,bacteria,COG1387,,3,0.9538,,False
+eggNOG,bacteria,COG1388,,3,0.8244,,False
+eggNOG,bacteria,COG1399,,3,0.7441,lowest15,False
+eggNOG,bacteria,COG1409,,3,1.019,,False
+eggNOG,bacteria,COG1413,,3,0.9815,,False
+eggNOG,bacteria,COG1414,,3,0.7721,,False
+eggNOG,bacteria,COG1466,,3,1.0113,,False
+eggNOG,bacteria,COG1494,,3,1.0889,,False
+eggNOG,bacteria,COG1496,,3,0.7671,,False
+eggNOG,bacteria,COG1514,,3,0.8984,,False
+eggNOG,bacteria,COG1515,,3,0.9558,,False
+eggNOG,bacteria,COG1522,,3,0.8693,,False
+eggNOG,bacteria,COG1546,,3,0.98,,False
+eggNOG,bacteria,COG1559,,3,1.0893,,False
+eggNOG,bacteria,COG1576,,3,0.8491,,False
+eggNOG,bacteria,COG1587,,3,0.8788,,False
+eggNOG,bacteria,COG1595,,3,1.0732,,False
+eggNOG,bacteria,COG1597,,3,0.8754,,False
+eggNOG,bacteria,COG1605,,3,1.0746,,False
+eggNOG,bacteria,COG1609,,3,0.9062,,False
+eggNOG,bacteria,COG1611,,3,1.1967,,False
+eggNOG,bacteria,COG1622,,3,1.0267,,False
+eggNOG,bacteria,COG1653,,3,1.0876,,False
+eggNOG,bacteria,COG1654,,3,1.0568,,False
+eggNOG,bacteria,COG1660,,3,0.8232,,False
+eggNOG,bacteria,COG1670,,3,0.8194,,False
+eggNOG,bacteria,COG1674,,3,0.7583,,False
+eggNOG,bacteria,COG1702,,3,1.1097,,False
+eggNOG,bacteria,COG1739,,3,0.7783,,False
+eggNOG,bacteria,COG1760,,3,1.026,,False
+eggNOG,bacteria,COG1802,,3,0.8742,,False
+eggNOG,bacteria,COG1825,,3,0.9007,,False
+eggNOG,bacteria,COG1832,,3,0.8369,,False
+eggNOG,bacteria,COG1846,,3,0.9508,,False
+eggNOG,bacteria,COG1853,,3,1.1611,,False
+eggNOG,bacteria,COG1854,,3,1.0668,,False
+eggNOG,bacteria,COG1866,,3,1.088,,False
+eggNOG,bacteria,COG1917,,3,1.1418,,False
+eggNOG,bacteria,COG1922,,3,1.0296,,False
+eggNOG,bacteria,COG1940,,3,1.2895,highest15,False
+eggNOG,bacteria,COG1947,,3,0.9521,,False
+eggNOG,bacteria,COG1960,,3,1.0857,,False
+eggNOG,bacteria,COG2025,,3,1.1159,,False
+eggNOG,bacteria,COG2041,,3,1.0945,,False
+eggNOG,bacteria,COG2049,,3,1.2561,,False
+eggNOG,bacteria,COG2084,,3,1.2306,,False
+eggNOG,bacteria,COG2128,,3,0.9299,,False
+eggNOG,bacteria,COG2141,,3,1.1276,,False
+eggNOG,bacteria,COG2182,,3,1.1405,,False
+eggNOG,bacteria,COG2197,,3,0.971,,False
+eggNOG,bacteria,COG2199,,3,1.1409,,False
+eggNOG,bacteria,COG2202,,3,0.9051,,False
+eggNOG,bacteria,COG2205,,3,0.9915,,False
+eggNOG,bacteria,COG2217,,3,1.0799,,False
+eggNOG,bacteria,COG2226,,3,0.8377,,False
+eggNOG,bacteria,COG2255,,3,0.752,,False
+eggNOG,bacteria,COG2256,,3,0.8342,,False
+eggNOG,bacteria,COG2262,,3,0.8254,,False
+eggNOG,bacteria,COG2264,,3,0.9066,,False
+eggNOG,bacteria,COG2265,,3,1.0807,,False
+eggNOG,bacteria,COG2267,,3,1.1931,,False
+eggNOG,bacteria,COG2271,,3,1.3428,highest15,False
+eggNOG,bacteria,COG2519,,3,1.0861,,False
+eggNOG,bacteria,COG2606,,3,0.9763,,False
+eggNOG,bacteria,COG2766,,3,0.9615,,False
+eggNOG,bacteria,COG2812,,3,0.8235,,False
+eggNOG,bacteria,COG2814,,3,1.33,highest15,False
+eggNOG,bacteria,COG2884,,3,0.8396,,False
+eggNOG,bacteria,COG2890,,3,1.0013,,False
+eggNOG,bacteria,COG2894,,3,0.7909,,False
+eggNOG,bacteria,COG3842,,3,0.9959,,False
+eggNOG,bacteria,COG3956,,3,0.8254,,False
+eggNOG,bacteria,COG4608,,3,0.9023,,False
+eggNOG,bacteria,COG4948,,3,1.0886,,False
+eggNOG,bacteria,COG4992,,3,1.1532,,False
+eggNOG,bacteria,COG5002,,3,0.8663,,False

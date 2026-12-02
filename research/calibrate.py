@@ -286,6 +286,19 @@ def boot_gains(a, species_list, rng_seed=SEED):
     return np.array(gains2), np.array(gains3)
 
 
+def usable_species(res):
+    """A species is usable only if at most 30% of its sample lacks an AlphaFold model."""
+    out = []
+    for sp in SPECIES:
+        g = res[res.species == sp]
+        miss = 1 - g.status.isin(["cached", "downloaded"]).mean()
+        if miss <= 0.30:
+            out.append(sp)
+        else:
+            print(f"UNUSABLE {sp}: {miss:.0%} of sample has no model")
+    return out
+
+
 def step_analyze():
     res = pd.read_csv(CALIB_PATH)
     a, dropped_nonpos = prep(res)
@@ -297,15 +310,18 @@ def step_analyze():
                          p_value=p, n=n, note=note))
 
     print(f"analysed {len(a)} proteins; dropped for non-positive flexibility value: {dropped_nonpos}")
+    usable = usable_species(res)
     # ---- counts
     for sp in SPECIES:
         g = res[res.species == sp]
+        ok = sp in usable
         add("counts", sp, "sampled", len(g), n=len(g))
         add("counts", sp, "models_found", int(g.status.isin(["cached", "downloaded"]).sum()), n=len(g))
-        add("counts", sp, "analysed", int((a.species == sp).sum()), n=int((a.species == sp).sum()))
+        add("counts", sp, "analysed", int((a.species == sp).sum()), n=int((a.species == sp).sum()),
+            note="usable" if ok else "UNUSABLE: more than 30% of sample has no model")
 
     # ---- a) Spearman of Tm with each feature, per species and pooled (species-centred ranks)
-    for sp in SPECIES:
+    for sp in usable:
         g = a[a.species == sp]
         for f in SPEARMAN_FEATS:
             rho, p = stats.spearmanr(g.Tm, g[f])
@@ -322,7 +338,7 @@ def step_analyze():
         add("a_spearman", "POOLED", f, rho, n=len(a), note="within-species ranks, species intercept removed")
 
     # ---- b) partial Spearman, flexibility measures, controlling ln n and pLDDT
-    for sp in SPECIES:
+    for sp in usable:
         g = a[a.species == sp]
         for f, lab in FLEX:
             r, p, df = partial_spearman(g.Tm.values, g[f].values, [g.n.values, g.mean_plddt.values])
@@ -333,7 +349,7 @@ def step_analyze():
         add("b_partial", "POOLED", f, r, p=p, n=len(a), note=f"controls ln n, pLDDT, species intercepts; df {df}")
 
     # ---- c) linear models, adjusted R2
-    for sp in SPECIES:
+    for sp in usable:
         g = a[a.species == sp].reset_index(drop=True)
         for mname, cols in MODELS.items():
             X = design(g, cols, [sp])
@@ -362,14 +378,15 @@ def step_analyze():
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig, axes = plt.subplots(2, 4, figsize=(14, 7))
-    for ax, sp in zip(axes.flat, SPECIES):
+    for ax, sp in zip(axes.flat, usable):
         g = a[a.species == sp]
         ax.scatter(g.encom_entropy_per_mode, g.Tm, s=8, alpha=0.6)
         rho, p = stats.spearmanr(g.Tm, g.encom_entropy_per_mode)
         ax.set_title(f"{sp}\nrho {rho:+.2f} (n={len(g)})", fontsize=9)
         ax.set_xlabel("ENCoM entropy per mode", fontsize=8)
         ax.set_ylabel("Tm (C)", fontsize=8)
-    axes.flat[-1].axis("off")
+    for ax in list(axes.flat)[len(usable):]:
+        ax.axis("off")
     fig.suptitle("Measured Tm vs ENCoM vibrational entropy per mode (Meltome/TPP, 300 sampled per species)",
                  fontsize=10)
     fig.tight_layout()

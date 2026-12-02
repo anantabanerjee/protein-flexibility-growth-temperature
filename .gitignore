@@ -37,3 +37,10 @@ ROADMAP_PRIVATE.md
 
 # Copyrighted PDFs for private reading: never publish
 research/papers/
+
+# Re-creatable caches and tables that contain third-party measured values (licence not yet checked)
+research/data/uniprot_cache/
+research/data/calibrate.csv
+research/data/calibrate_fetch.csv
+research/data/calibrate_sample.csv
+research/data/ortholog_tm*.csv

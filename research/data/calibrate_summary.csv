@@ -1,0 +1,136 @@
+section,scope,item,estimate,ci_lo,ci_hi,p_value,n,note
+counts,Oleispira antarctica,sampled,300,,,,300,
+counts,Oleispira antarctica,models_found,300,,,,300,
+counts,Oleispira antarctica,analysed,212,,,,212,usable
+counts,Bacillus subtilis,sampled,300,,,,300,
+counts,Bacillus subtilis,models_found,300,,,,300,
+counts,Bacillus subtilis,analysed,260,,,,260,usable
+counts,Escherichia coli,sampled,300,,,,300,
+counts,Escherichia coli,models_found,300,,,,300,
+counts,Escherichia coli,analysed,247,,,,247,usable
+counts,Geobacillus stearothermophilus,sampled,300,,,,300,
+counts,Geobacillus stearothermophilus,models_found,0,,,,300,
+counts,Geobacillus stearothermophilus,analysed,0,,,,0,UNUSABLE: more than 30% of sample has no model
+counts,Picrophilus torridus,sampled,300,,,,300,
+counts,Picrophilus torridus,models_found,300,,,,300,
+counts,Picrophilus torridus,analysed,257,,,,257,usable
+counts,Thermus thermophilus,sampled,300,,,,300,
+counts,Thermus thermophilus,models_found,300,,,,300,
+counts,Thermus thermophilus,analysed,248,,,,248,usable
+counts,Saccharomyces cerevisiae,sampled,300,,,,300,
+counts,Saccharomyces cerevisiae,models_found,300,,,,300,
+counts,Saccharomyces cerevisiae,analysed,174,,,,174,usable
+a_spearman,Oleispira antarctica,n,-0.1542,,,0.02476,212,
+a_spearman,Oleispira antarctica,mean_plddt,0.1588,,,0.02074,212,
+a_spearman,Oleispira antarctica,gnm_compliance,-0.114,,,0.09782,212,
+a_spearman,Oleispira antarctica,encom_median_fluct,-0.09613,,,0.1631,212,
+a_spearman,Oleispira antarctica,encom_entropy_per_mode,-0.07966,,,0.2482,212,
+a_spearman,Oleispira antarctica,contacts_per_res,0.03985,,,0.5639,212,
+a_spearman,Oleispira antarctica,frac_charged,0.01742,,,0.8009,212,
+a_spearman,Oleispira antarctica,frac_pro,0.02982,,,0.666,212,
+a_spearman,Oleispira antarctica,frac_gly,0.007256,,,0.9164,212,
+a_spearman,Bacillus subtilis,n,-0.05907,,,0.3427,260,
+a_spearman,Bacillus subtilis,mean_plddt,0.2085,,,0.0007181,260,
+a_spearman,Bacillus subtilis,gnm_compliance,0.1141,,,0.06626,260,
+a_spearman,Bacillus subtilis,encom_median_fluct,-0.03722,,,0.5502,260,
+a_spearman,Bacillus subtilis,encom_entropy_per_mode,-0.02826,,,0.6501,260,
+a_spearman,Bacillus subtilis,contacts_per_res,-0.135,,,0.02952,260,
+a_spearman,Bacillus subtilis,frac_charged,0.08006,,,0.1982,260,
+a_spearman,Bacillus subtilis,frac_pro,0.0388,,,0.5333,260,
+a_spearman,Bacillus subtilis,frac_gly,-0.1729,,,0.005182,260,
+a_spearman,Escherichia coli,n,-0.1102,,,0.08378,247,
+a_spearman,Escherichia coli,mean_plddt,0.1306,,,0.04026,247,
+a_spearman,Escherichia coli,gnm_compliance,-0.08767,,,0.1696,247,
+a_spearman,Escherichia coli,encom_median_fluct,-0.07093,,,0.2668,247,
+a_spearman,Escherichia coli,encom_entropy_per_mode,-0.02692,,,0.6738,247,
+a_spearman,Escherichia coli,contacts_per_res,0.03464,,,0.588,247,
+a_spearman,Escherichia coli,frac_charged,-0.145,,,0.02261,247,
+a_spearman,Escherichia coli,frac_pro,-0.002348,,,0.9707,247,
+a_spearman,Escherichia coli,frac_gly,-0.02111,,,0.7413,247,
+a_spearman,Picrophilus torridus,n,-0.07979,,,0.2024,257,
+a_spearman,Picrophilus torridus,mean_plddt,0.1653,,,0.007906,257,
+a_spearman,Picrophilus torridus,gnm_compliance,-0.1842,,,0.003029,257,
+a_spearman,Picrophilus torridus,encom_median_fluct,-0.17,,,0.006306,257,
+a_spearman,Picrophilus torridus,encom_entropy_per_mode,-0.1353,,,0.03009,257,
+a_spearman,Picrophilus torridus,contacts_per_res,0.08133,,,0.1937,257,
+a_spearman,Picrophilus torridus,frac_charged,-0.08068,,,0.1974,257,
+a_spearman,Picrophilus torridus,frac_pro,0.01647,,,0.7928,257,
+a_spearman,Picrophilus torridus,frac_gly,-0.05207,,,0.4058,257,
+a_spearman,Thermus thermophilus,n,0.2158,,,0.0006227,248,
+a_spearman,Thermus thermophilus,mean_plddt,0.207,,,0.001043,248,
+a_spearman,Thermus thermophilus,gnm_compliance,-0.1569,,,0.01335,248,
+a_spearman,Thermus thermophilus,encom_median_fluct,-0.1302,,,0.04056,248,
+a_spearman,Thermus thermophilus,encom_entropy_per_mode,-0.1586,,,0.01241,248,
+a_spearman,Thermus thermophilus,contacts_per_res,0.2394,,,0.0001413,248,
+a_spearman,Thermus thermophilus,frac_charged,-0.1452,,,0.02217,248,
+a_spearman,Thermus thermophilus,frac_pro,-0.003094,,,0.9613,248,
+a_spearman,Thermus thermophilus,frac_gly,0.1132,,,0.07511,248,
+a_spearman,Saccharomyces cerevisiae,n,0.06506,,,0.3937,174,
+a_spearman,Saccharomyces cerevisiae,mean_plddt,0.2667,,,0.0003746,174,
+a_spearman,Saccharomyces cerevisiae,gnm_compliance,-0.3789,,,2.534e-07,174,
+a_spearman,Saccharomyces cerevisiae,encom_median_fluct,-0.3755,,,3.31e-07,174,
+a_spearman,Saccharomyces cerevisiae,encom_entropy_per_mode,-0.385,,,1.561e-07,174,
+a_spearman,Saccharomyces cerevisiae,contacts_per_res,0.3401,,,4.388e-06,174,
+a_spearman,Saccharomyces cerevisiae,frac_charged,-0.1986,,,0.008628,174,
+a_spearman,Saccharomyces cerevisiae,frac_pro,-0.006819,,,0.9288,174,
+a_spearman,Saccharomyces cerevisiae,frac_gly,0.06039,,,0.4286,174,
+a_spearman,POOLED,n,-0.02371,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,mean_plddt,0.1822,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,gnm_compliance,-0.0994,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,encom_median_fluct,-0.1191,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,encom_entropy_per_mode,-0.1055,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,contacts_per_res,0.06718,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,frac_charged,-0.06581,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,frac_pro,0.01415,,,,1398,"within-species ranks, species intercept removed"
+a_spearman,POOLED,frac_gly,-0.02669,,,,1398,"within-species ranks, species intercept removed"
+b_partial,Oleispira antarctica,gnm_compliance,0.01603,,,0.8174,212,"controls ln n, pLDDT; df 208"
+b_partial,Oleispira antarctica,encom_median_fluct,0.05715,,,0.41,212,"controls ln n, pLDDT; df 208"
+b_partial,Oleispira antarctica,encom_entropy_per_mode,0.0398,,,0.5663,212,"controls ln n, pLDDT; df 208"
+b_partial,Bacillus subtilis,gnm_compliance,0.2088,,,0.0007399,260,"controls ln n, pLDDT; df 256"
+b_partial,Bacillus subtilis,encom_median_fluct,0.06503,,,0.2981,260,"controls ln n, pLDDT; df 256"
+b_partial,Bacillus subtilis,encom_entropy_per_mode,0.07009,,,0.262,260,"controls ln n, pLDDT; df 256"
+b_partial,Escherichia coli,gnm_compliance,-0.01973,,,0.7586,247,"controls ln n, pLDDT; df 243"
+b_partial,Escherichia coli,encom_median_fluct,0.01921,,,0.7648,247,"controls ln n, pLDDT; df 243"
+b_partial,Escherichia coli,encom_entropy_per_mode,0.0483,,,0.4517,247,"controls ln n, pLDDT; df 243"
+b_partial,Picrophilus torridus,gnm_compliance,-0.1188,,,0.05807,257,"controls ln n, pLDDT; df 253"
+b_partial,Picrophilus torridus,encom_median_fluct,-0.09368,,,0.1357,257,"controls ln n, pLDDT; df 253"
+b_partial,Picrophilus torridus,encom_entropy_per_mode,-0.06327,,,0.3143,257,"controls ln n, pLDDT; df 253"
+b_partial,Thermus thermophilus,gnm_compliance,-0.112,,,0.07945,248,"controls ln n, pLDDT; df 244"
+b_partial,Thermus thermophilus,encom_median_fluct,-0.1275,,,0.04568,248,"controls ln n, pLDDT; df 244"
+b_partial,Thermus thermophilus,encom_entropy_per_mode,-0.07371,,,0.2494,248,"controls ln n, pLDDT; df 244"
+b_partial,Saccharomyces cerevisiae,gnm_compliance,-0.3086,,,3.809e-05,174,"controls ln n, pLDDT; df 170"
+b_partial,Saccharomyces cerevisiae,encom_median_fluct,-0.3194,,,1.945e-05,174,"controls ln n, pLDDT; df 170"
+b_partial,Saccharomyces cerevisiae,encom_entropy_per_mode,-0.308,,,3.942e-05,174,"controls ln n, pLDDT; df 170"
+b_partial,POOLED,gnm_compliance,-0.01622,,,0.5454,1398,"controls ln n, pLDDT, species intercepts; df 1389"
+b_partial,POOLED,encom_median_fluct,-0.04449,,,0.09719,1398,"controls ln n, pLDDT, species intercepts; df 1389"
+b_partial,POOLED,encom_entropy_per_mode,-0.01966,,,0.4637,1398,"controls ln n, pLDDT, species intercepts; df 1389"
+c_models,Oleispira antarctica,M0,0.03938,,,,212,R2 0.0485
+c_models,Oleispira antarctica,M1,0.02679,,,,212,R2 0.0499
+c_models,Oleispira antarctica,M2,0.0347,,,,212,R2 0.0622
+c_models,Oleispira antarctica,M3,0.04026,,,,212,R2 0.0721
+c_models,Bacillus subtilis,M0,0.03594,,,,260,R2 0.0434
+c_models,Bacillus subtilis,M1,0.08817,,,,260,R2 0.1058
+c_models,Bacillus subtilis,M2,0.09844,,,,260,R2 0.1193
+c_models,Bacillus subtilis,M3,0.08298,,,,260,R2 0.1078
+c_models,Escherichia coli,M0,0.01633,,,,247,R2 0.0243
+c_models,Escherichia coli,M1,0.05635,,,,247,R2 0.0755
+c_models,Escherichia coli,M2,0.05334,,,,247,R2 0.0764
+c_models,Escherichia coli,M3,0.05541,,,,247,R2 0.0823
+c_models,Picrophilus torridus,M0,0.0374,,,,257,R2 0.0449
+c_models,Picrophilus torridus,M1,0.04536,,,,257,R2 0.0640
+c_models,Picrophilus torridus,M2,0.04223,,,,257,R2 0.0647
+c_models,Picrophilus torridus,M3,0.03782,,,,257,R2 0.0641
+c_models,Thermus thermophilus,M0,0.08448,,,,248,R2 0.0919
+c_models,Thermus thermophilus,M1,0.08436,,,,248,R2 0.1029
+c_models,Thermus thermophilus,M2,0.08686,,,,248,R2 0.1090
+c_models,Thermus thermophilus,M3,0.09068,,,,248,R2 0.1164
+c_models,Saccharomyces cerevisiae,M0,0.02838,,,,174,R2 0.0396
+c_models,Saccharomyces cerevisiae,M1,0.08863,,,,174,R2 0.1150
+c_models,Saccharomyces cerevisiae,M2,0.2365,,,,174,R2 0.2630
+c_models,Saccharomyces cerevisiae,M3,0.2189,,,,174,R2 0.2505
+c_models,POOLED,M0,0.9166,,,,1398,"R2 0.9170, species intercepts"
+c_models,POOLED,M1,0.9171,,,,1398,"R2 0.9177, species intercepts"
+c_models,POOLED,M2,0.9171,,,,1398,"R2 0.9178, species intercepts"
+c_models,POOLED,M3,0.9171,,,,1398,"R2 0.9178, species intercepts"
+c_gain,POOLED,M2 minus M1,-2.139e-05,-6.083e-05,0.0005002,,1398,"bootstrap 1000 resamples, seed 0"
+c_gain,POOLED,M3 minus M1,-4.743e-05,-0.0001111,0.0006009,,1398,"bootstrap 1000 resamples, seed 0"

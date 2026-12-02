@@ -96,3 +96,19 @@ Stricter rule, replacing the last sentence of "Multiplicity" in section 5: a tes
 Also recorded: the feature table built by `confirm.py` leaves out the apolar-surface signature (slow to compute, secondary only). It will be added later as a secondary result. No confirmatory data had been analysed when this amendment was written.
 
 **Code check before the run (2026-12-02).** `confirm.py` was tested on the 11 exploratory families only. A bug was found and fixed in that test: saving the feature table rounded taxonomy ID numbers above one million, which merged a few unrelated taxonomic families. After the fix, two runs give identical output, and the 704 per-family estimates match the earlier audit to five decimal places. Per-family standard errors differ slightly from the earlier audit because the bootstrap depends on row order. Known quirk kept as is: a family with very few species at the within-family level can get an enormous standard error and so almost no weight.
+
+## Addendum A: tree-based and GC-controlled robustness analysis
+
+Written 2026-12-02 **after** the 12 primary results were seen and **before** any tree-based fit was run. It is therefore not confirmatory. Its purpose is to test whether the primary conclusions survive the two limitations named first in section 9. The species tree and genome GC content come from GTDB release 232 (bac120 tree and metadata; CC BY-SA 4.0).
+
+**In plain words.** Species are not independent data points: close relatives resemble each other because they share ancestors. The primary analysis handled this crudely, by comparing only within a phylum or taxonomic family. Here the actual tree is used. Two species that split recently are treated as nearly one observation; two that split long ago count as nearly two. How it can fail: the tree can be wrong, some of our species are missing from it, and the model assumes traits drift along branches in a simple way.
+
+**Data.** Both sets (11 exploratory and 57 confirmatory families), reported separately and together. Bacteria only, same length filter. A species is mapped to a tree tip through its NCBI species ID (`gtdb_map.py`); unmapped species are dropped and counted. Proteins that share a tip are averaged, so each tip appears once per family.
+
+**Model, per family and per quantity.** Generalised least squares of the quantity on growth temperature with ln(length) as covariate. The covariance between two tips is λ × (branch length they share from the root) plus (1 − λ) on the diagonal, scaled to unit mean diagonal. λ (Pagel's lambda, between 0 and 1) is chosen by maximum likelihood on a grid of 0.05. λ = 0 reproduces ordinary regression; λ = 1 is pure drift along the tree. No taxonomic fixed effects. Flexibility: ln(compliance) on ln(temperature in kelvin). Signatures: z-score within family, per 10 °C.
+
+**Two versions.** (A) as above. (B) with genome GC% added as a covariate.
+
+**Pooling.** DerSimonian-Laird mean with Hartung-Knapp interval across families, as in the secondary table.
+
+**What will be called "survives".** Using the pooled interval from version B on all families together: flexibility, 95% interval excludes −1 and 90% interval inside ±0.25; the four persisting signatures, 95% interval above 0; the three compactness measures, 90% interval inside ±0.05. For the three attenuated signatures (charged fraction, EK/QH, alanine) the tree-based slope is reported next to the naive one without a pass/fail rule. All 17 quantities are reported in both versions.

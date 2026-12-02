@@ -47,3 +47,11 @@ research/data/ortholog_tm*.csv
 
 research/data/uniprot_cache_scale/
 research/data/scale_bytes.txt
+
+# Private program documents (strategy, state, learning, charters)
+CHARTER.md
+STRATEGY.md
+program/
+research/AUDIT_*.md
+research/NOVELTY_*.md
+research/scale_order.txt

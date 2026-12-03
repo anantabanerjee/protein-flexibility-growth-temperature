@@ -63,7 +63,7 @@ Compiled by a literature worker under a written brief: homologous proteins from 
 
 ## Control B: inclusion decisions and verdict (2026-12-02; no compliance value was computed)
 
-A literature worker compiled nine candidate pairs (worker-reported; PDB entries checked against RCSB by the worker). Applying the inclusion rule above:
+A literature worker compiled nine candidate comparisons covering eight protein pairs (dihydrofolate reductase was measured by two methods) (worker-reported; PDB entries checked against RCSB by the worker). Applying the inclusion rule above:
 
 | Pair | Measured result at a common temperature | Source status | Decision |
 |---|---|---|---|

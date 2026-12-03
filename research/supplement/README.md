@@ -38,7 +38,7 @@ Pooled tree-model slopes with across-family (Hartung-Knapp) intervals; species_*
 Columns: set, quantity, version, k, est, lo95, hi95, lo90, hi90, I2, median_lambda, no_tree_est, no_tree_lo95, no_tree_hi95, median_tips, se_species, half_sample_mean, species_lo95, species_hi95, species_lo90, species_hi90
 
 ## S8_leave_one_phylum_out.csv (144 rows)
-dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met.
+144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met.
 
 Columns: dropped, phylum_name, proteins_removed, test, quantity, k, est, lo, hi, criterion
 

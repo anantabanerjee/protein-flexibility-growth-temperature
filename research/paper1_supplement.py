@@ -86,7 +86,7 @@ def main():
 
     s8 = rd("secondary_lopo")
     s8.insert(1, "phylum_name", s8.dropped.map(PHYLA).fillna(""))
-    notes["S8_leave_one_phylum_out"] = "dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met."
+    notes["S8_leave_one_phylum_out"] = "144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met."
 
     s9 = pd.concat([
         rd("secondary_sasa").query("gene == 'POOLED'").assign(check="apolar surface, levels L1-L4")

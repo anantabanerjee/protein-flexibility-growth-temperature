@@ -1,0 +1,39 @@
+check,set,model,k,est,lo95,hi95
+"apolar surface, levels L1-L4",exploratory,L1,11,0.004888,-0.070403,0.080179
+"apolar surface, levels L1-L4",exploratory,L2,11,-0.047716,-0.12866,0.033229
+"apolar surface, levels L1-L4",exploratory,L3,11,0.090817,-0.0021677,0.1838
+"apolar surface, levels L1-L4",exploratory,L4,11,0.13004,0.051588,0.2085
+"apolar surface, levels L1-L4",confirmatory,L1,57,-0.025732,-0.053832,0.0023682
+"apolar surface, levels L1-L4",confirmatory,L2,57,-0.024951,-0.050972,0.0010698
+"apolar surface, levels L1-L4",confirmatory,L3,57,0.11104,0.085883,0.1362
+"apolar surface, levels L1-L4",confirmatory,L4,57,0.055135,0.021273,0.088997
+"apolar surface, tree model",exploratory,tree A,11,0.068631,0.010215,0.12705
+"apolar surface, tree model",exploratory,tree B,11,0.063642,0.0059034,0.12138
+"apolar surface, tree model",confirmatory,tree A,57,0.046495,0.029322,0.063667
+"apolar surface, tree model",confirmatory,tree B,57,0.040199,0.022665,0.057732
+"apolar surface, tree model",all,tree A,68,0.04966,0.033271,0.066049
+"apolar surface, tree model",all,tree B,68,0.043542,0.026923,0.060162
+"salt bridges, with his",exploratory,L1,11,0.15642,0.089715,0.22313
+"salt bridges, with his",exploratory,L2,11,0.18029,0.10891,0.25168
+"salt bridges, with his",exploratory,L3,11,0.15498,0.09431,0.21565
+"salt bridges, with his",exploratory,L4,11,0.14866,0.064188,0.23314
+"salt bridges, with his",confirmatory,L1,57,0.21877,0.19523,0.24232
+"salt bridges, with his",confirmatory,L2,57,0.21484,0.18623,0.24346
+"salt bridges, with his",confirmatory,L3,57,0.16037,0.13266,0.18807
+"salt bridges, with his",confirmatory,L4,57,0.090396,0.047257,0.13353
+"salt bridges, no his",exploratory,L1,11,0.18369,0.1215,0.24588
+"salt bridges, no his",exploratory,L2,11,0.19351,0.13614,0.25087
+"salt bridges, no his",exploratory,L3,11,0.1484,0.098599,0.1982
+"salt bridges, no his",exploratory,L4,11,0.15371,0.070073,0.23734
+"salt bridges, no his",confirmatory,L1,57,0.23849,0.21455,0.26243
+"salt bridges, no his",confirmatory,L2,57,0.23288,0.2054,0.26035
+"salt bridges, no his",confirmatory,L3,57,0.1751,0.14832,0.20187
+"salt bridges, no his",confirmatory,L4,57,0.093035,0.047534,0.13854
+tree model with GC,confirmatory,salt_bridges_per100,57,0.13632,0.1118,0.16083
+tree model with GC,confirmatory,salt_bridges_per100 | charged fraction,57,0.064367,0.044374,0.08436
+tree model with GC,confirmatory,mean_plddt_all_residues,57,0.031348,0.011992,0.050705
+tree model with GC,confirmatory,fraction_residues_kept,57,0.020434,0.0010628,0.039805
+tree model with GC,all,salt_bridges_per100,68,0.13101,0.1089,0.15312
+tree model with GC,all,salt_bridges_per100 | charged fraction,68,0.063049,0.045348,0.080751
+tree model with GC,all,mean_plddt_all_residues,57,0.031348,0.011992,0.050705
+tree model with GC,all,fraction_residues_kept,57,0.020434,0.0010628,0.039805

@@ -192,7 +192,7 @@ def cluster_draws(fit_lists, weights, species, draws):
 def two_sided_p(d, null):
     d = d[np.isfinite(d)]
     p = 2 * min((d <= null).mean(), (d >= null).mean())
-    # smallest two-sided value B draws can support is 2/(B+1). Until 2026-12-03 this floor was
+    # smallest two-sided value B draws can support is 2/(B+1). Until 2026-12-02 this floor was
     # 1/(B+1), which halved the P values of tests at the floor (see fix_p_floor.py).
     return float(min(1.0, max(p, 2 / (len(d) + 1))))
 

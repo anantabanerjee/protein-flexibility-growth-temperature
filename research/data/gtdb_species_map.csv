@@ -16,7 +16,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 48,12,67.7373,2.05508,RS_GCF_001027285.1,0.166667,11,s__Archangium gephyra,p__Myxococcota,f__Myxococcaceae
 51,1,70.2899,,RS_GCF_000601485.1,1,1,s__Chondromyces apiculatus,p__Myxococcota_A,f__Polyangiaceae
 52,1,68.7091,,RS_GCF_001189295.1,1,1,s__Chondromyces crocatus,p__Myxococcota_A,f__Polyangiaceae
-54,11,65.101,7.50091,GB_GCA_947475525.1,0.181818,8,s__SYFR01 sp947475525,p__Actinomycetota,f__Nanopelagicaceae
+54,11,65.101,7.50091,GB_GCA_947475525.1,0.181818,8,s__SYFR01 sp947475525,p__Myxococcota_A,f__Polyangiaceae
 56,9,71.906,2.33696,RS_GCF_051519835.1,0.333333,6,s__Sorangium cellulosum_G,p__Myxococcota_A,f__Polyangiaceae
 57,4,62.6079,6.63632,GB_GCA_025450955.1,0.25,4,s__JANWLJ01 sp025450955,p__Myxococcota_A,f__Palsa-1104
 61,2,43.9621,0.0711145,RS_GCF_000382305.1,1,1,s__Vitreoscilla stercoraria,p__Pseudomonadota,f__Neisseriaceae
@@ -41,7 +41,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 114,4,67.3559,0.0910773,RS_GCF_008065095.1,1,1,s__Gemmata obscuriglobus,p__Planctomycetota,f__Gemmataceae
 119,2,56.5017,0.0750897,RS_GCF_000165715.2,1,1,s__Rubinisphaera brasiliensis,p__Planctomycetota,f__Planctomycetaceae
 120,1,53.6845,,RS_GCF_000092105.1,1,1,s__Planctopirus limnophila,p__Planctomycetota,f__Planctomycetaceae
-122,13,50.3914,0.163521,RS_GCF_008298035.1,0.923077,2,s__Gimesia maris,p__Planctomycetota,f__Anaerohalosphaeraceae
+122,13,50.3914,0.163521,RS_GCF_008298035.1,0.923077,2,s__Gimesia maris,p__Planctomycetota,f__Planctomycetaceae
 124,6,56.1952,6.54355,RS_GCF_002967765.1,0.166667,6,s__Bremerella marina_A,p__Planctomycetota,f__Pirellulaceae
 125,5,51.5655,2.66992,GB_GCA_945870455.1,0.4,4,s__JBKCUI01 sp945870455,p__Planctomycetota,f__Pirellulaceae
 128,1,62.4905,,RS_GCF_000186345.1,1,1,s__Isosphaera pallida,p__Planctomycetota,f__Isosphaeraceae
@@ -59,7 +59,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 163,7,38.078,3.90652,GB_GCA_015061465.1,0.285714,5,s__Treponema_D bryantii_D,p__Spirochaetota,f__Treponemataceae
 164,7,36.8804,0.118719,RS_GCF_050937575.1,1,1,s__Treponema_D pectinovorum,p__Spirochaetota,f__Treponemataceae
 165,3,53.1822,1.21306,RS_GCF_000255555.1,1,1,s__Treponema_D saccharophilum,p__Spirochaetota,f__Treponemataceae
-166,516,43.0565,6.95911,GB_GCA_002373205.1,0.0213178,360,s__Treponema_D sp002373205,p__Spirochaetota,f__Breznakiellaceae
+166,516,43.0565,6.95911,GB_GCA_002373205.1,0.0213178,360,s__Treponema_D sp002373205,p__Spirochaetota,f__Treponemataceae
 167,16,39.314,0.35766,RS_GCF_000195275.1,1,1,s__Treponema_D succinifaciens,p__Spirochaetota,f__Treponemataceae
 172,13,39.0655,4.83985,RS_GCF_000017685.1,0.538462,7,s__Leptospira_A biflexa,p__Spirochaetota,f__Leptospiraceae
 173,556,34.9853,1.07537,RS_GCF_900156205.1,0.994604,4,s__Leptospira interrogans,p__Spirochaetota,f__Leptospiraceae
@@ -95,7 +95,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 218,36,37.7307,5.69655,RS_GCF_002287135.1,0.138889,21,s__Helicobacter_F sp002287135,p__Campylobacterota,f__Helicobacteraceae
 227,13,39.3496,0.0709944,RS_GCF_900239935.1,0.923077,2,s__Pseudoalteromonas carrageenovora,p__Pseudomonadota,f__Alteromonadaceae
 228,4,40.491,0.415194,RS_GCF_000238355.1,0.5,3,s__Pseudoalteromonas haloplanktis,p__Pseudomonadota,f__Alteromonadaceae
-232,50,45.2645,3.63381,RS_GCF_000172635.2,0.18,20,s__Alteromonas macleodii,p__Pseudomonadota,f__Rhodobacteraceae
+232,50,45.2645,3.63381,RS_GCF_000172635.2,0.18,20,s__Alteromonas macleodii,p__Pseudomonadota,f__Alteromonadaceae
 235,378,57.2218,0.0344869,RS_GCF_000007125.1,1,1,s__Brucella melitensis,p__Pseudomonadota,f__Rhizobiaceae
 236,18,57.19,0.0162011,RS_GCF_000007125.1,1,1,s__Brucella melitensis,p__Pseudomonadota,f__Rhizobiaceae
 238,99,36.389,0.104593,RS_GCF_000367325.1,0.989899,2,s__Elizabethkingia meningoseptica,p__Bacteroidota,f__Weeksellaceae
@@ -105,7 +105,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 246,4,33.7097,0.0783567,RS_GCF_900168205.1,1,1,s__Chryseobacterium balustinum,p__Bacteroidota,f__Weeksellaceae
 247,16,32.5253,0.527038,RS_GCF_000382425.1,0.875,3,s__Empedobacter brevis,p__Bacteroidota,f__Weeksellaceae
 249,3,48.042,0.299713,RS_GCF_000425585.1,0.333333,3,s__Terrimonas ferruginea,p__Bacteroidota,f__Chitinophagaceae
-250,106,37.7818,7.84981,RS_GCF_900636535.1,0.103774,60,s__Chryseobacterium gleum,p__Bacteroidota,f__UBA2798
+250,106,37.7818,7.84981,RS_GCF_900636535.1,0.103774,60,s__Chryseobacterium gleum,p__Bacteroidota,f__Weeksellaceae
 251,2,35.7298,0.0289695,RS_GCF_000355905.1,1,1,s__Psychroflexus gondwanensis,p__Bacteroidota,f__Flavobacteriaceae
 252,1,63.7031,,RS_GCF_006540005.1,1,1,s__Halomonas halmophila,p__Pseudomonadota,f__Halomonadaceae
 253,104,37.1679,0.442591,GB_GCA_016025055.1,0.826923,11,s__Chryseobacterium indologenes,p__Bacteroidota,f__Weeksellaceae
@@ -139,7 +139,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 304,4,68.9171,0.307703,RS_GCF_004342485.1,0.75,2,s__Pelomonas saccharophila,p__Pseudomonadota,f__Burkholderiaceae_C
 305,480,66.7552,0.237369,RS_GCF_002251695.1,0.683333,5,s__Ralstonia solanacearum,p__Pseudomonadota,f__Burkholderiaceae
 306,424,61.6237,3.13787,GB_GCA_032074585.1,0.0306604,226,s__Stutzerimonas sp032074585,p__Pseudomonadota,f__Pseudomonadaceae
-316,730,63.9363,1.71064,RS_GCF_000219605.1,0.669863,51,s__Stutzerimonas stutzeri,p__Pseudomonadota,f__Rhodobacteraceae
+316,730,63.9363,1.71064,RS_GCF_000219605.1,0.669863,51,s__Stutzerimonas stutzeri,p__Pseudomonadota,f__Pseudomonadaceae
 317,797,58.9976,0.484579,RS_GCF_000444135.1,0.297365,27,s__Aquipseudomonas avellanae,p__Pseudomonadota,f__Pseudomonadaceae
 329,100,63.5833,0.423904,RS_GCF_016466415.2,0.62,10,s__Ralstonia pickettii,p__Pseudomonadota,f__Burkholderiaceae
 337,72,68.0475,0.238816,RS_GCF_000960995.1,1,1,s__Burkholderia glumae,p__Pseudomonadota,f__Burkholderiaceae
@@ -227,7 +227,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 511,81,56.6453,0.36131,RS_GCF_002443155.1,0.530864,7,s__Alcaligenes faecalis,p__Pseudomonadota,f__Burkholderiaceae_B
 512,11,57.1584,3.80826,RS_GCF_042649645.1,0.181818,8,s__Alcaligenes aquatilis,p__Pseudomonadota,f__Burkholderiaceae_B
 518,129,68.1928,0.210181,RS_GCF_000306945.1,0.945736,3,s__Bordetella pertussis,p__Pseudomonadota,f__Burkholderiaceae_B
-519,249,64.6447,8.10516,RS_GCF_000306945.1,0.39759,113,s__Bordetella pertussis,p__Pseudomonadota,f__SG8-39
+519,249,64.6447,8.10516,RS_GCF_000306945.1,0.39759,113,s__Bordetella pertussis,p__Pseudomonadota,f__Burkholderiaceae_B
 520,1160,67.7069,0.0809757,RS_GCF_000306945.1,1,1,s__Bordetella pertussis,p__Pseudomonadota,f__Burkholderiaceae_B
 521,51,61.6323,0.0655531,RS_GCF_034424645.1,1,1,s__Bordetella avium,p__Pseudomonadota,f__Burkholderiaceae_B
 523,1,63.6118,,RS_GCF_900156265.1,1,1,s__Acidiphilium rubrum,p__Pseudomonadota,f__Acetobacteraceae
@@ -413,7 +413,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 920,53,58.4376,0.7949,RS_GCF_000021485.1,0.603774,3,s__Acidithiobacillus ferrooxidans,p__Pseudomonadota,f__Acidithiobacillaceae
 921,3,67.8847,0.669525,GB_GCA_003241695.1,0.333333,3,s__Methylopila sp003241695,p__Pseudomonadota,f__Methylopilaceae
 923,2,65.8282,0.916791,RS_GCF_023555375.1,0.5,2,s__Guyparkeria hydrothermalis,p__Pseudomonadota,f__Halothiobacillaceae
-924,112,63.1519,3.42503,GB_GCA_021782795.1,0.0982143,74,s__Sulfuriferula sp021782795,p__Pseudomonadota,f__Thiobacillaceae
+924,112,63.1519,3.42503,GB_GCA_021782795.1,0.0982143,74,s__Sulfuriferula sp021782795,p__Pseudomonadota,f__Sulfuriferulaceae
 926,3,64.8736,0.462545,GB_GCA_020722545.1,0.333333,3,s__Thiomonas intermedia_B,p__Pseudomonadota,f__Burkholderiaceae_C
 927,8,55.318,5.21547,RS_GCF_000024765.1,0.375,5,s__Halothiobacillus neapolitanus,p__Pseudomonadota,f__Halothiobacillaceae
 929,2,66.8344,0.0142973,RS_GCF_048300925.1,1,1,s__Thermithiobacillus tepidarius,p__Pseudomonadota,f__Thermithiobacillaceae
@@ -460,7 +460,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1027,1,40.6382,,RS_GCF_000169175.1,1,1,s__Microscilla marina,p__Bacteroidota,f__Microscillaceae
 1028,2,39.0242,4.34367,RS_GCF_900177665.1,0.5,2,s__Marivirga sericea,p__Bacteroidota,f__Cyclobacteriaceae
 1031,2,52.893,2.79708,RS_GCF_000260135.1,0.5,2,s__Thiothrix nivea,p__Pseudomonadota,f__Thiotrichaceae
-1032,10,47.7153,11.3613,GB_GCA_038141665.1,0.2,9,s__GCA-2705445 sp038141665,p__Pseudomonadota,f__Thiotrichaceae
+1032,10,47.7153,11.3613,GB_GCA_038141665.1,0.2,9,s__GCA-2705445 sp038141665,p__Pseudomonadota,f__GCA-002705445
 1034,1,61.6813,,RS_GCF_000336555.1,1,1,s__Afipia clevelandensis,p__Pseudomonadota,f__Xanthobacteraceae
 1035,7,60.8833,3.51748,RS_GCF_000314735.2,0.571429,4,s__Afipia felis,p__Pseudomonadota,f__Xanthobacteraceae
 1044,1,57.3677,,RS_GCF_000715015.1,1,1,s__Erythrobacter longus,p__Pseudomonadota,f__Sphingomonadaceae
@@ -483,7 +483,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1075,2,66.4804,0.0712418,RS_GCF_003034965.1,1,1,s__Pseudogemmobacter blasticus,p__Pseudomonadota,f__Rhodobacteraceae
 1076,34,65.0329,0.569262,RS_GCF_013415845.1,0.323529,14,s__Rhodopseudomonas palustris_F,p__Pseudomonadota,f__Xanthobacteraceae
 1078,6,65.0746,0.950471,RS_GCF_013377015.1,0.166667,6,s__JARJEH01 sp013377015,p__Pseudomonadota,f__Xanthobacteraceae
-1079,4,67.9327,5.65853,RS_GCF_001402875.1,0.75,2,s__Blastochloris viridis,p__Pseudomonadota,f__UBA6156
+1079,4,67.9327,5.65853,RS_GCF_001402875.1,0.75,2,s__Blastochloris viridis,p__Pseudomonadota,f__Xanthobacteraceae
 1080,5,63.2396,0.00545755,RS_GCF_900102695.1,1,1,s__Afifella marina,p__Pseudomonadota,f__Afifellaceae
 1082,2,64.3463,0.57192,RS_GCF_000442515.1,0.5,2,s__Phaeospirillum fulvum_B,p__Pseudomonadota,f__Magnetospirillaceae
 1083,1,61.5083,,RS_GCF_000294655.1,1,1,s__Phaeospirillum molischianum,p__Pseudomonadota,f__Magnetospirillaceae
@@ -517,9 +517,9 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1184,7,47.0073,0.0599206,RS_GCF_000353285.1,1,1,s__Leptolyngbya boryana,p__Cyanobacteriota,f__Leptolyngbyaceae
 1191,3,42.1649,0.776528,GB_GCA_026419705.1,0.333333,3,s__PCC9605 sp026419705,p__Cyanobacteriota,f__Nostocaceae
 1197,1,40.7259,,RS_GCF_025860405.1,1,1,s__Aulosira diplosiphon,p__Cyanobacteriota,f__Nostocaceae
-1199,8,51.5064,5.26956,GB_GCA_001314905.1,0.375,5,s__Sodalinema sp001314905,p__Cyanobacteriota,f__Aerosakkonemataceae
+1199,8,51.5064,5.26956,GB_GCA_001314905.1,0.375,5,s__Sodalinema sp001314905,p__Cyanobacteriota,f__Geitlerinemataceae
 1202,1,49.3547,,RS_GCF_015207065.1,1,1,s__Leptothoe ectocarpi,p__Cyanobacteriota,f__Phormidesmidaceae
-1211,161,50.6656,13.0263,GB_GCA_903887375.1,0.068323,107,s__CAISPN01 sp903887375,p__Cyanobacteriota,f__Nostocaceae
+1211,161,50.6656,13.0263,GB_GCA_903887375.1,0.068323,107,s__CAISPN01 sp903887375,p__Cyanobacteriota,f__Microcystaceae
 1219,180,31.331,4.91257,RS_GCF_000012465.1,0.227778,55,s__Prochlorococcus_B marinus_B,p__Cyanobacteriota,f__Cyanobiaceae
 1229,5,50.309,0.240348,RS_GCF_000012805.1,1,1,s__Nitrosococcus oceani,p__Pseudomonadota,f__Nitrosococcaceae
 1231,11,53.378,6.39237,RS_GCF_000196355.1,0.272727,7,s__Nitrosospira multiformis,p__Pseudomonadota,f__Nitrosomonadaceae
@@ -615,7 +615,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1381,9,48.7329,0.125225,RS_GCF_900105895.1,1,1,s__Atopobium minutum,p__Actinomycetota,f__Atopobiaceae
 1382,20,45.8681,1.24025,RS_GCF_000024225.1,0.65,7,s__Lancefieldella parvula,p__Actinomycetota,f__Atopobiaceae
 1383,18,49.4933,0.281678,GB_GCA_024691995.1,0.555556,2,s__Lancefieldella sp024691995,p__Actinomycetota,f__Atopobiaceae
-1390,289,46.2867,0.663288,RS_GCF_001461825.1,0.698962,3,s__Bacillus velezensis,p__Pseudomonadota,f__Enterobacteriaceae
+1390,289,46.2867,0.663288,RS_GCF_001461825.1,0.698962,3,s__Bacillus velezensis,p__Bacillota,f__Bacillaceae
 1391,14,43.3671,0.124704,RS_GCF_000466385.1,1,1,s__Aneurinibacillus aneurinilyticus,p__Bacillota,f__Aneurinibacillaceae
 1392,538,35.1737,0.111216,RS_GCF_000742895.1,0.923792,7,s__Bacillus_A anthracis,p__Bacillota,f__Bacillaceae_G
 1393,27,47.3296,1.33112,RS_GCF_000010165.1,0.444444,7,s__Brevibacillus brevis_D,p__Bacillota,f__Brevibacillaceae
@@ -678,7 +678,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1503,1,28.8237,,RS_GCF_001190785.1,1,1,s__Gottschalkia_A purinilytica,p__Bacillota,f__Gottschalkiaceae
 1504,9,27.8471,0.195719,RS_GCF_003606265.1,1,1,s__Clostridium septicum,p__Bacillota,f__Clostridiaceae
 1505,88,27.3458,0.485761,RS_GCF_000953675.1,0.977273,2,s__Paraclostridium sordellii,p__Bacillota,f__Peptostreptococcaceae
-1506,659,36.06,10.0515,RS_GCF_900447045.1,0.0819423,238,s__Clostridium paraputrificum,p__Bacillota,f__Lachnospiraceae
+1506,659,36.06,10.0515,RS_GCF_900447045.1,0.0819423,238,s__Clostridium paraputrificum,p__Bacillota,f__Clostridiaceae
 1507,1,61.6538,,RS_GCF_001486165.1,1,1,s__Bittarella massiliensis,p__Bacillota,f__Ruminococcaceae
 1509,151,27.9015,0.30541,RS_GCF_001020205.1,0.622517,7,s__Clostridium_F sporogenes,p__Bacillota,f__Clostridiaceae
 1510,6,42.242,0.128825,RS_GCF_000331995.1,1,1,s__Thermoclostridium stercorarium,p__Bacillota,f__DSM-8532
@@ -723,7 +723,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1566,1,54.5624,,RS_GCF_900129285.1,1,1,s__Desulfofundulus australicus,p__Bacillota,f__Desulfovirgulaceae
 1570,4,41.8225,2.80741,RS_GCF_000284515.1,0.5,3,s__Halobacillus halophilus,p__Bacillota,f__Halobacillaceae
 1571,9,41.3751,0.131453,RS_GCF_000425545.1,0.444444,5,s__Sporosarcina ureae,p__Bacillota,f__Planococcaceae
-1575,9,69.3324,3.10899,RS_GCF_050632205.1,0.222222,7,s__Leifsonia xyli_D,p__Actinomycetota,f__Micrococcaceae
+1575,9,69.3324,3.10899,RS_GCF_050632205.1,0.222222,7,s__Leifsonia xyli_D,p__Actinomycetota,f__Microbacteriaceae
 1579,158,34.5893,0.229903,RS_GCF_034298135.1,0.993671,2,s__Lactobacillus acidophilus,p__Bacillota,f__Lactobacillaceae
 1580,228,45.764,0.504144,RS_GCF_001433855.1,0.991228,3,s__Levilactobacillus brevis,p__Bacillota,f__Lactobacillaceae
 1581,58,44.1994,1.20124,RS_GCF_018314255.1,0.931034,2,s__Lentilactobacillus buchneri,p__Bacillota,f__Lactobacillaceae
@@ -776,7 +776,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1650,7,36.8783,0.116136,RS_GCF_003143955.1,1,1,s__Kurthia zopfii,p__Bacillota,f__Planococcaceae
 1652,5,44.6016,0.0801643,RS_GCF_000315445.1,1,1,s__Alloiococcus otitis,p__Bacillota,f__Carnobacteriaceae_A
 1655,41,67.8387,0.249492,RS_GCF_001956585.1,0.97561,2,s__Actinomyces naeslundii,p__Actinomycetota,f__Actinomycetaceae
-1656,13,68.4653,14.8518,RS_GCF_900637975.1,0.307692,10,s__Actinomyces viscosus,p__Actinomycetota,f__S36-B12
+1656,13,68.4653,14.8518,RS_GCF_900637975.1,0.307692,10,s__Actinomyces viscosus,p__Actinomycetota,f__Actinomycetaceae
 1657,6,57.7635,0.0458696,RS_GCF_900102025.1,1,1,s__Actinobaculum suis,p__Actinomycetota,f__Actinomycetaceae
 1658,1,64.0775,,RS_GCF_900444995.1,1,1,s__Actinomyces bovis,p__Actinomycetota,f__Actinomycetaceae
 1659,5,71.4978,0.055112,RS_GCF_000711965.1,1,1,s__Actinomyces israelii,p__Actinomycetota,f__Actinomycetaceae
@@ -987,7 +987,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1992,1,71.8383,,RS_GCF_900108175.1,1,1,s__Thermomonospora echinospora,p__Actinomycetota,f__Streptosporangiaceae
 1993,10,72.1525,0.0672475,RS_GCF_047130825.1,1,1,s__Spirillospora madurae,p__Actinomycetota,f__Streptosporangiaceae
 1994,1,72.404,,RS_GCF_042656285.1,1,1,s__Spirillospora rugatobispora,p__Actinomycetota,f__Streptosporangiaceae
-1996,3,70.2101,1.99945,GB_GCA_001570385.1,0.666667,2,s__Microtetraspora glauca,p__Actinomycetota,f__Streptomycetaceae
+1996,3,70.2101,1.99945,GB_GCA_001570385.1,0.666667,2,s__Microtetraspora glauca,p__Actinomycetota,f__Streptosporangiaceae
 1997,2,70.855,0.102645,RS_GCF_001570365.1,1,1,s__Microtetraspora fusca,p__Actinomycetota,f__Streptosporangiaceae
 1999,3,72.4755,0.0315169,RS_GCF_014203605.1,1,1,s__Planomonospora_A venezuelensis,p__Actinomycetota,f__Streptosporangiaceae
 2001,6,70.7877,0.212753,RS_GCF_000024865.1,0.833333,2,s__Streptosporangium roseum,p__Actinomycetota,f__Streptosporangiaceae
@@ -1032,7 +1032,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 2105,9,23.7445,0.0536404,RS_GCF_000183365.1,1,1,s__Mycoplasma leachii,p__Bacillota_I,f__Mycoplasmataceae
 2106,1,29.3047,,RS_GCF_045276875.1,1,1,s__Mycoplasmopsis corogypsi,p__Bacillota_I,f__Metamycoplasmataceae
 2107,3,26.5497,0.0598648,RS_GCF_900660575.1,1,1,s__Mycoplasmopsis_B pulmonis,p__Bacillota_I,f__Metamycoplasmataceae
-2108,16,26.3729,1.91994,GB_GCA_000437315.1,0.1875,13,s__UBA6448 sp000437315,p__Bacillota_I,f__Mycoplasmoidaceae
+2108,16,26.3729,1.91994,GB_GCA_000437315.1,0.1875,13,s__UBA6448 sp000437315,p__Bacillota_I,f__UBA660
 2109,92,28.1464,0.187886,RS_GCF_000969765.1,1,1,s__Mycoplasmopsis synoviae,p__Bacillota_I,f__Metamycoplasmataceae
 2110,22,29.7073,0.0697426,RS_GCF_000063605.1,0.681818,3,s__Mycoplasmopsis agalactiae,p__Bacillota_I,f__Metamycoplasmataceae
 2111,2,30.7283,0.0265983,RS_GCF_900660715.1,1,1,s__Metamycoplasma arthritidis,p__Bacillota_I,f__Metamycoplasmataceae
@@ -1100,7 +1100,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 2718,35,59.4717,0.444312,RS_GCF_900637305.1,1,1,s__Cardiobacterium hominis,p__Pseudomonadota,f__Cardiobacteriaceae
 2724,1,45.1898,,RS_GCF_000023785.1,1,1,s__Hirschia baltica,p__Pseudomonadota,f__Hyphomonadaceae
 2734,6,68.9647,1.71066,RS_GCF_000009905.1,0.5,4,s__Symbiobacterium thermophilum,p__Bacillota,f__Symbiobacteriaceae
-2736,3,60.2463,2.73047,RS_GCF_000172155.1,0.666667,2,s__Verrucomicrobium spinosum,p__Verrucomicrobiota,f__JAIBCM01
+2736,3,60.2463,2.73047,RS_GCF_000172155.1,0.666667,2,s__Verrucomicrobium spinosum,p__Verrucomicrobiota,f__Verrucomicrobiaceae
 2738,82,32.423,0.198891,RS_GCF_003337315.1,0.963415,3,s__Vagococcus fluvialis,p__Bacillota,f__Vagococcaceae
 2739,17,37.6255,0.0669411,RS_GCF_003987495.1,1,1,s__Vagococcus_D salmoninarum,p__Bacillota,f__Vagococcaceae
 2741,6,50.6061,1.03181,RS_GCF_900101835.1,1,1,s__Peptococcus niger,p__Bacillota,f__Peptococcaceae
@@ -1193,7 +1193,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 28135,25,44.0199,0.258528,RS_GCF_900637655.1,1,1,s__Prevotella oris,p__Bacteroidota,f__Bacteroidaceae
 28136,19,47.6222,0.511455,RS_GCF_900167385.1,1,1,s__Prevotella oulorum,p__Bacteroidota,f__Bacteroidaceae
 28137,13,42.2222,0.342468,RS_GCF_000377625.1,1,1,s__Prevotella veroralis,p__Bacteroidota,f__Bacteroidaceae
-28139,15,56.8831,9.53106,RS_GCF_000427365.1,0.533333,7,s__Rikenella microfusus,p__Bacteroidota,f__VadinHA17
+28139,15,56.8831,9.53106,RS_GCF_000427365.1,0.533333,7,s__Rikenella microfusus,p__Bacteroidota,f__Rikenellaceae
 28141,622,56.8515,0.198114,RS_GCF_000982825.1,0.998392,2,s__Cronobacter sakazakii,p__Pseudomonadota,f__Enterobacteriaceae
 28151,73,55.0915,0.241566,RS_GCF_008830365.1,0.671233,6,s__Serratia proteamaculans,p__Pseudomonadota,f__Enterobacteriaceae
 28152,60,47.4615,0.170499,RS_GCF_900460525.1,0.916667,3,s__Yersinia kristensenii,p__Pseudomonadota,f__Enterobacteriaceae
@@ -1207,14 +1207,14 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 28182,29,35.6867,0.155914,RS_GCF_000306255.2,1,1,s__Leptospira noguchii,p__Spirochaetota,f__Leptospiraceae
 28183,66,41.8015,0.0985885,RS_GCF_000313175.2,1,1,s__Leptospira santarosai,p__Spirochaetota,f__Leptospiraceae
 28184,24,40.7509,0.41197,RS_GCF_006874765.1,0.958333,2,s__Leptospira weilii,p__Spirochaetota,f__Leptospiraceae
-28185,10,56.5421,5.39067,GB_GCA_007130865.1,0.2,9,s__Alkalispirochaeta sp007130865,p__Myxococcota_A,f__UBA4427
+28185,10,56.5421,5.39067,GB_GCA_007130865.1,0.2,9,s__Alkalispirochaeta sp007130865,p__Spirochaetota,f__Alkalispirochaetaceae
 28187,1,36.6313,,RS_GCF_000144695.1,1,1,s__Acetohalobium arabaticum,p__Bacillota,f__Acetohalobiaceae
 28188,49,36.1117,0.0857263,RS_GCF_002302565.1,1,1,s__Capnocytophaga canimorsus,p__Bacteroidota,f__Flavobacteriaceae
 28189,18,34.2523,0.12302,RS_GCF_000379185.1,1,1,s__Capnocytophaga cynodegmi,p__Bacteroidota,f__Flavobacteriaceae
 28195,1,46.9956,,RS_GCF_011761635.1,1,1,s__Thermonema lapsum,p__Bacteroidota,f__Thermonemataceae
 28197,339,26.8958,0.210675,RS_GCF_900187115.1,0.99705,2,s__Aliarcobacter butzleri,p__Campylobacterota,f__Arcobacteraceae
 28198,150,27.3462,0.271497,RS_GCF_014352935.1,0.92,4,s__Aliarcobacter cryaerophilus_A,p__Campylobacterota,f__Arcobacteraceae
-28199,12,35.1149,5.6771,GB_GCA_020719775.1,0.166667,10,s__CAIJNA01 sp020719775,p__Campylobacterota,f__Sulfurovaceae
+28199,12,35.1149,5.6771,GB_GCA_020719775.1,0.166667,10,s__CAIJNA01 sp020719775,p__Campylobacterota,f__Arcobacteraceae
 28200,39,27.7754,0.143164,RS_GCF_003544835.1,1,1,s__Aliarcobacter skirrowii,p__Campylobacterota,f__Arcobacteraceae
 28201,49,42.9929,4.76892,GB_GCA_020720425.1,0.0612245,42,s__DYOP01 sp020720425,p__Bdellovibrionota,f__Bdellovibrionaceae
 28202,1,42.6994,,RS_GCF_034259205.1,1,1,s__Peredibacter starrii,p__Bdellovibrionota,f__Bacteriovoracaceae
@@ -1257,7 +1257,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 28903,466,29.3242,0.182932,RS_GCF_000183385.1,0.997854,2,s__Mycoplasmopsis bovis,p__Bacillota_I,f__Metamycoplasmataceae
 29299,3,72.1038,0.188943,RS_GCF_006346395.1,1,1,s__Nocardioides plantarum,p__Actinomycetota,f__Nocardioidaceae
 29301,2,71.7165,0.520643,RS_GCF_001419745.1,0.5,2,s__Streptomyces silaceus,p__Actinomycetota,f__Streptomycetaceae
-29303,3,73.0135,9.88154,RS_GCF_000240165.1,0.666667,2,s__Streptantibioticus cattleyicolor,p__Actinomycetota,f__Actinomycetaceae
+29303,3,73.0135,9.88154,RS_GCF_000240165.1,0.666667,2,s__Streptantibioticus cattleyicolor,p__Actinomycetota,f__Streptomycetaceae
 29304,1,70.7139,,RS_GCF_042657965.1,1,1,s__Streptomyces coerulescens,p__Actinomycetota,f__Streptomycetaceae
 29305,69,72.3039,0.103571,GB_GCA_014649575.1,1,1,s__Streptomyces griseoincarnatus,p__Actinomycetota,f__Streptomycetaceae
 29306,31,71.8205,0.35219,RS_GCF_004784465.1,0.967742,2,s__Streptomyces griseoluteus,p__Actinomycetota,f__Streptomycetaceae
@@ -1306,7 +1306,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 29382,151,32.3522,0.170139,RS_GCF_002902365.1,0.748344,3,s__Staphylococcus cohnii,p__Bacillota,f__Staphylococcaceae
 29384,12,32.8499,0.108529,RS_GCF_003019255.1,0.916667,2,s__Staphylococcus kloosii,p__Bacillota,f__Staphylococcaceae
 29385,304,33.0185,0.268479,RS_GCF_000010125.1,0.986842,4,s__Staphylococcus saprophyticus,p__Bacillota,f__Staphylococcaceae
-29387,37,31.3967,3.59982,RS_GCF_002901845.1,0.540541,15,s__Staphylococcus hominis,p__Bacillota_I,f__CAG-313
+29387,37,31.3967,3.59982,RS_GCF_002901845.1,0.540541,15,s__Staphylococcus hominis,p__Bacillota,f__Staphylococcaceae
 29388,422,32.7908,0.191309,RS_GCF_040739495.1,1,1,s__Staphylococcus capitis,p__Bacillota,f__Staphylococcaceae
 29389,41,40.5768,0.280095,RS_GCF_042649785.1,1,1,s__Streptococcus alactolyticus,p__Bacillota,f__Streptococcaceae
 29391,20,30.4462,0.19799,RS_GCF_900476045.1,0.9,2,s__Gemella morbillorum,p__Bacillota,f__Gemellaceae
@@ -1331,7 +1331,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 29438,132,57.9541,0.175952,RS_GCF_002699855.1,0.984848,3,s__Aquipseudomonas amygdali,p__Pseudomonadota,f__Pseudomonadaceae
 29442,20,60.6555,0.181209,RS_GCF_002813445.1,1,1,s__Aquipseudomonas tolaasii,p__Pseudomonadota,f__Pseudomonadaceae
 29443,2,58.3688,0.76986,RS_GCF_004342585.1,0.5,2,s__Paucimonas lemoignei,p__Pseudomonadota,f__Burkholderiaceae_D
-29446,11,66.0473,7.95231,GB_GCA_020693165.1,0.272727,8,s__JADKFD01 sp020693165,p__Cyanobacteriota,f__Nostocaceae
+29446,11,66.0473,7.95231,GB_GCA_020693165.1,0.272727,8,s__JADKFD01 sp020693165,p__Pseudomonadota,f__SZUA-5
 29447,23,62.9763,0.116658,RS_GCF_002939705.1,1,1,s__Xanthomonas_A albilineans,p__Pseudomonadota,f__Xanthomonadaceae
 29448,92,63.6998,0.194058,RS_GCF_023278185.1,0.923913,7,s__Bradyrhizobium elkanii,p__Pseudomonadota,f__Xanthobacteraceae
 29449,16,61.2233,0.466136,RS_GCF_003939025.1,0.5,5,s__Rhizobium sophoriradicis,p__Pseudomonadota,f__Rhizobiaceae
@@ -1359,7 +1359,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 29511,1,39.1516,,RS_GCF_000332515.2,1,1,s__Leptospira_A wolbachii,p__Spirochaetota,f__Leptospiraceae
 29519,157,28.0097,1.58374,RS_GCF_001922545.1,0.993631,2,s__Borreliella garinii,p__Spirochaetota,f__Borreliaceae
 29522,26,28.1391,0.131319,RS_GCF_008016455.1,1,1,s__Brachyspira aalborgi,p__Spirochaetota,f__Brachyspiraceae
-29523,402,45.0146,4.55013,RS_GCF_025147485.1,0.0646766,186,s__Bacteroides uniformis,p__Bacteroidota,f__UBA932
+29523,402,45.0146,4.55013,RS_GCF_025147485.1,0.0646766,186,s__Bacteroides uniformis,p__Bacteroidota,f__Bacteroidaceae
 29524,3,43.0469,0.0891804,RS_GCF_900167105.1,1,1,s__Porphyromonas circumdentaria,p__Bacteroidota,f__Porphyromonadaceae
 29528,1,35.243,,RS_GCF_012844305.1,1,1,s__Flammeovirga aprica,p__Bacteroidota,f__Flammeovirgaceae
 29529,1,46.6233,,RS_GCF_900110835.1,1,1,s__Chitinophaga arvensicola,p__Bacteroidota,f__Chitinophagaceae
@@ -1390,7 +1390,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 29571,2,61.5034,1.03392,GB_GCA_030454225.1,0.5,2,s__Vreelandella subglaciescola_A,p__Pseudomonadota,f__Halomonadaceae
 29573,3,68.1292,0.520089,RS_GCF_030406665.1,1,1,s__Halomonas halophila,p__Pseudomonadota,f__Halomonadaceae
 29575,56,37.532,0.0701069,RS_GCF_000276685.1,1,1,s__Taylorella equigenitalis,p__Pseudomonadota,f__Burkholderiaceae_B
-29581,69,62.4565,9.26871,RS_GCF_034424625.1,0.231884,42,s__Janthinobacterium lividum,p__Bacteroidota,f__Hymenobacteraceae
+29581,69,62.4565,9.26871,RS_GCF_034424625.1,0.231884,42,s__Janthinobacterium lividum,p__Pseudomonadota,f__Burkholderiaceae_D
 31872,13,66.1499,2.44012,GB_GCA_021847015.1,0.0769231,13,s__JAJZVW01 sp021847015,p__Pseudomonadota,f__Magnetospirillaceae
 31899,18,35.192,0.0317347,RS_GCF_000022325.1,1,1,s__Caldicellulosiruptor bescii,p__Bacillota,f__Caldicellulosiruptoraceae
 31910,1,55.8057,,RS_GCF_007991175.1,1,1,s__Vreelandella variabilis,p__Pseudomonadota,f__Halomonadaceae
@@ -1521,7 +1521,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 34007,7,67.6256,0.159139,RS_GCF_000763885.1,1,1,s__Paracoccus versutus,p__Pseudomonadota,f__Rhodobacteraceae
 34010,1,70.7096,,RS_GCF_000429625.1,1,1,s__Azospirillum halopraeferens,p__Pseudomonadota,f__Azospirillaceae
 34011,1,62.9732,,RS_GCF_000429645.1,1,1,s__Niveispirillum irakense,p__Pseudomonadota,f__Azospirillaceae
-34012,19,64.0463,10.1049,GB_GCA_018713605.1,0.157895,15,s__Scatacola_A faecigallinarum,p__Pseudomonadota,f__CACIAM-22H2
+34012,19,64.0463,10.1049,GB_GCA_018713605.1,0.157895,15,s__Scatacola_A faecigallinarum,p__Pseudomonadota,f__CAG-239
 34013,1,61.4576,,RS_GCF_030814435.1,1,1,s__Allorhizobium aggregatum,p__Pseudomonadota,f__Rhizobiaceae
 34014,1,59.3448,,RS_GCF_030814475.1,1,1,s__Pararhizobium capsulatum,p__Pseudomonadota,f__Rhizobiaceae
 34015,1,63.3691,,RS_GCF_003201955.1,1,1,s__Blastomonas natatoria,p__Pseudomonadota,f__Sphingomonadaceae
@@ -1572,7 +1572,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 35761,167,71.2823,5.08813,GB_GCA_001627335.1,0.11976,130,s__Nocardioides sp001627335,p__Actinomycetota,f__Nocardioidaceae
 35762,3,71.4712,0.00423663,RS_GCF_014648175.1,1,1,s__Planobispora rosea,p__Actinomycetota,f__Streptosporangiaceae
 35763,2,69.3645,0.00507548,RS_GCF_009687845.1,1,1,s__Acrocarpospora corrugata,p__Actinomycetota,f__Streptosporangiaceae
-35764,3,72.4929,0.0248691,RS_GCF_039535295.1,0.666667,2,s__Streptosporangium nondiastaticum,p__Actinomycetota,f__Streptomycetaceae
+35764,3,72.4929,0.0248691,RS_GCF_039535295.1,0.666667,2,s__Streptosporangium nondiastaticum,p__Actinomycetota,f__Streptosporangiaceae
 35765,1,72.5875,,RS_GCF_014648055.1,1,1,s__Streptosporangium pseudovulgare,p__Actinomycetota,f__Streptosporangiaceae
 35768,2,28.2976,0.210549,RS_GCF_000687775.1,1,1,s__Mycoplasmopsis felifaucium,p__Bacillota_I,f__Metamycoplasmataceae
 35769,1,26.1026,,RS_GCF_036352135.1,1,1,s__Metamycoplasma gateae,p__Bacillota_I,f__Metamycoplasmataceae
@@ -1635,7 +1635,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 36861,10,64.7354,2.41858,GB_GCA_002403375.1,0.2,8,s__Thiobacillus denitrificans_E,p__Pseudomonadota,f__Thiobacillaceae
 36863,4,69.3543,0.150067,RS_GCF_021049305.1,1,1,s__Ideonella dechloratans,p__Pseudomonadota,f__Burkholderiaceae_C
 36873,5,62.6278,0.356058,RS_GCF_000013645.1,0.6,3,s__Paraburkholderia xenovorans,p__Pseudomonadota,f__Burkholderiaceae
-36874,8,47.6043,3.82515,RS_GCF_900638305.1,0.875,2,s__Porphyromonas_A cangingivalis,p__Bacteroidota,f__Paludibacteraceae
+36874,8,47.6043,3.82515,RS_GCF_900638305.1,0.875,2,s__Porphyromonas_A cangingivalis,p__Bacteroidota,f__Porphyromonadaceae
 37326,25,68.1692,0.276617,RS_GCF_000710915.1,0.48,5,s__Nocardia brasiliensis_A,p__Actinomycetota,f__Mycobacteriaceae
 37327,1,66.9778,,RS_GCF_000308495.1,1,1,s__Nocardia brevicatena,p__Actinomycetota,f__Mycobacteriaceae
 37328,11,67.4814,0.421699,RS_GCF_000308515.1,0.272727,5,s__Nocardia carnea,p__Actinomycetota,f__Mycobacteriaceae
@@ -1792,7 +1792,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 41899,7,68.6084,0.077944,RS_GCF_001411805.1,1,1,s__Burkholderia plantarii,p__Pseudomonadota,f__Burkholderiaceae
 41976,10,50.9983,0.140551,RS_GCF_000565015.1,1,1,s__Porphyromonas catoniae,p__Bacteroidota,f__Porphyromonadaceae
 41977,6,62.5933,0.308988,RS_GCF_003226565.1,0.666667,3,s__Parazoarcus communis,p__Pseudomonadota,f__Rhodocyclaceae
-41978,1273,43.013,4.68681,RS_GCF_040096305.1,0.195601,384,s__Ruminococcoides intestinale,p__Bacillota,f__Ruminococcaceae
+41978,1273,43.013,4.68681,RS_GCF_040096305.1,0.195601,384,s__Ruminococcoides intestinale,p__Bacillota,f__Acutalibacteraceae
 41985,1,70.0654,,RS_GCF_004134865.1,1,1,s__Agromyces fucosus,p__Actinomycetota,f__Microbacteriaceae
 41986,5,72.3935,0.418411,RS_GCF_014648575.1,0.6,3,s__Agromyces mediolanus,p__Actinomycetota,f__Microbacteriaceae
 41988,2,64.8703,0.036781,RS_GCF_004365915.1,1,1,s__Cryobacterium psychrophilum,p__Actinomycetota,f__Microbacteriaceae
@@ -1943,7 +1943,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 45622,1,40.8861,,RS_GCF_027925155.1,1,1,s__Propionigenium maris,p__Fusobacteriota,f__Fusobacteriaceae
 45634,55,42.437,0.554716,RS_GCF_000222765.1,0.181818,23,s__Streptococcus cristatus,p__Bacillota,f__Streptococcaceae
 45655,1,44.788,,RS_GCF_017377395.1,1,1,s__Desulfonema_C magnum,p__Desulfobacterota,f__4be13
-45656,7,45.1146,4.92373,GB_GCA_020718925.1,0.571429,4,s__DYRC01 sp020718925,p__Desulfobacterota,f__Desulfococcaceae
+45656,7,45.1146,4.92373,GB_GCA_020718925.1,0.571429,4,s__DYRC01 sp020718925,p__Desulfobacterota,f__DYRC01
 45657,1,53.5007,,RS_GCF_003851005.1,1,1,s__Desulfonema_B ishimotonii,p__Desulfobacterota,f__Desulfococcaceae
 45658,11,44.6609,1.84366,RS_GCF_000222585.1,0.818182,2,s__Vibrio scophthalmi,p__Pseudomonadota,f__Vibrionaceae
 45663,1,57.3308,,RS_GCF_000024325.1,1,1,s__Desulfohalobium retbaense,p__Desulfobacterota,f__Desulfohalobiaceae
@@ -1999,12 +1999,12 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 46429,3,64.2854,0.281632,RS_GCF_000722875.1,1,1,s__Sphingobium chlorophenolicum,p__Pseudomonadota,f__Sphingomonadaceae
 46431,3,54.2538,2.59724,GB_GCA_021779135.1,0.333333,3,s__CAIPTY01 sp021779135,p__Desulfobacterota,f__Pseudopelobacteraceae
 46469,2,30.6676,0.0291982,RS_GCF_000379025.1,1,1,s__Orenia marismortui,p__Bacillota,f__Halobacteroidaceae
-46503,410,45.4432,1.4386,RS_GCF_025151215.1,0.968293,14,s__Parabacteroides merdae,p__Bacillota,f__Lachnospiraceae
+46503,410,45.4432,1.4386,RS_GCF_025151215.1,0.968293,14,s__Parabacteroides merdae,p__Bacteroidota,f__Tannerellaceae
 46506,301,46.1141,1.48372,RS_GCF_025147325.1,0.903654,13,s__Bacteroides stercoris,p__Bacteroidota,f__Bacteroidaceae
 46507,6,35.9849,0.348027,RS_GCF_003096635.1,1,1,s__Ezakiella coagulans,p__Bacillota,f__Peptoniphilaceae
 46541,7,31.1683,0.109416,RS_GCF_000016905.1,1,1,s__Thermosipho melanesiensis,p__Thermotogota,f__Fervidobacteriaceae
 46609,1,31.2019,,RS_GCF_016908015.1,1,1,s__Clostridium_AK pascui,p__Bacillota,f__Clostridiaceae
-46610,42,57.5513,3.39518,GB_GCA_027346925.1,0.142857,31,s__JACPFJ01 sp027346925,p__Desulfobacterota,f__Geobacteraceae
+46610,42,57.5513,3.39518,GB_GCA_027346925.1,0.142857,31,s__JACPFJ01 sp027346925,p__Desulfobacterota,f__Pseudopelobacteraceae
 46677,5,59.017,0.042607,RS_GCF_900109755.1,1,1,s__Aquipseudomonas agarici,p__Pseudomonadota,f__Pseudomonadaceae
 46678,6,58.3229,1.11706,RS_GCF_001400735.1,0.833333,2,s__Aquipseudomonas caricapapayae,p__Pseudomonadota,f__Pseudomonadaceae
 46679,5,59.1254,0.31514,RS_GCF_900106045.1,1,1,s__Aquipseudomonas mucidolens,p__Pseudomonadota,f__Pseudomonadaceae
@@ -2020,7 +2020,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 47254,11,57.5711,5.6384,GB_GCA_040381765.1,0.0909091,11,s__Nodosilinea sp040381765,p__Cyanobacteriota,f__Phormidesmidaceae
 47312,6,70.8873,0.0658768,RS_GCF_900103175.1,1,1,s__Tsukamurella pulmonis,p__Actinomycetota,f__Mycobacteriaceae
 47421,3,67.2693,0.222975,RS_GCF_001592285.1,0.666667,2,s__Hydrogenophaga pseudoflava,p__Pseudomonadota,f__Burkholderiaceae_C
-47478,20,65.4839,3.24319,GB_GCA_023382135.1,0.1,19,s__JAMCQK01 sp023382135,p__Deinococcota,f__Deinococcaceae
+47478,20,65.4839,3.24319,GB_GCA_023382135.1,0.1,19,s__JAMCQK01 sp023382135,p__Deinococcota,f__Thermaceae
 47479,2,69.492,0.0886835,RS_GCF_014203795.1,1,1,s__Streptosporangium album,p__Actinomycetota,f__Streptosporangiaceae
 47480,1,71.2711,,RS_GCF_030811595.1,1,1,s__Streptosporangium brasiliense,p__Actinomycetota,f__Streptosporangiaceae
 47481,2,70.5708,0.0340736,RS_GCF_027922005.1,1,1,s__Streptosporangium carneum,p__Actinomycetota,f__Streptosporangiaceae
@@ -2128,7 +2128,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 51048,12,41.0347,0.143612,RS_GCF_901764995.1,1,1,s__Exercitatus porcinus,p__Pseudomonadota,f__Pasteurellaceae
 51049,2,40.0975,0.0373782,GB_GCA_901764975.1,0.5,2,s__Glaesserella indolica_B,p__Pseudomonadota,f__Pasteurellaceae
 51101,42,53.6936,0.436753,RS_GCF_004117055.1,0.928571,2,s__Brevibacillus agri,p__Bacillota,f__Brevibacillaceae
-51123,24,48.6786,4.6148,GB_GCA_000161975.1,0.291667,9,s__Eubacterium_N saphenum,p__Bacillota,f__Ruminococcaceae
+51123,24,48.6786,4.6148,GB_GCA_000161975.1,0.291667,9,s__Eubacterium_N saphenum,p__Bacillota,f__Anaerovoracaceae
 51160,4,47.8345,4.9989,RS_GCF_000413055.1,0.75,2,s__Treponema_C maltophilum,p__Spirochaetota,f__Treponemataceae
 51161,2,37.5239,0.135633,RS_GCF_900638385.1,1,1,s__Actinobacillus_C delphinicola,p__Pseudomonadota,f__Pasteurellaceae
 51173,6,35.8374,0.37727,RS_GCF_012396605.1,1,1,s__Ureibacillus thermosphaericus,p__Bacillota,f__Planococcaceae
@@ -2193,7 +2193,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 52774,3,70.0669,0.059259,RS_GCF_900637295.1,1,1,s__Actinomyces slackii,p__Actinomycetota,f__Actinomycetaceae
 53245,2,50.3451,0,RS_GCF_000686525.1,1,1,s__Desulfonatronovibrio hydrogenovorans,p__Desulfobacterota,f__Desulfonatronovibrionaceae
 53249,38,40.5848,4.01752,GB_GCA_052378035.1,0.210526,21,s__Pseudoalteromonas sp052378035,p__Pseudomonadota,f__Alteromonadaceae
-53254,17,67.3843,8.26691,RS_GCF_001713455.1,0.235294,12,s__Allobosea sp001713455,p__Cyanobacteriota,f__Cyanobiaceae
+53254,17,67.3843,8.26691,RS_GCF_001713455.1,0.235294,12,s__Allobosea sp001713455,p__Pseudomonadota,f__Beijerinckiaceae
 53317,4,67.2915,0.214491,RS_GCF_011927635.1,0.5,3,s__Sphingomonas trueperi,p__Pseudomonadota,f__Sphingomonadaceae
 53329,1,50.5793,,RS_GCF_000420085.1,1,1,s__Desulfospira joergensenii,p__Desulfobacterota,f__Desulfobacteraceae
 53332,1,61.7355,,RS_GCF_000621145.1,1,1,s__Desulfobulbus elongatus,p__Desulfobacterota,f__Desulfobulbaceae
@@ -2397,7 +2397,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 58137,1,48.682,,RS_GCF_008124625.1,1,1,s__Sporotomaculum thermosapovorans,p__Bacillota,f__Desulfallaceae
 58138,1,41.5548,,RS_GCF_000024205.1,1,1,s__Desulfofarcimen acetoxidans,p__Bacillota,f__Desulfofarciminaceae
 58169,38,53.0597,0.184026,RS_GCF_003263515.1,0.947368,3,s__Rahnella inusitata,p__Pseudomonadota,f__Enterobacteriaceae
-58172,32,48.5815,5.63553,RS_GCF_048976745.1,0.0625,31,s__Paenibacillus sp048976745,p__Bacillota,f__NBRC-103111
+58172,32,48.5815,5.63553,RS_GCF_048976745.1,0.0625,31,s__Paenibacillus sp048976745,p__Bacillota,f__Paenibacillaceae
 58180,5,57.9937,0.156311,RS_GCF_000482745.1,1,1,s__Oleidesulfovibrio alaskensis,p__Desulfobacterota,f__Desulfovibrionaceae
 58231,3,44.2561,0.00725688,RS_GCF_017161265.1,1,1,s__Treponema medium,p__Spirochaetota,f__Treponemataceae
 58314,2,67.4326,0.00129048,RS_GCF_009649175.1,1,1,s__Rhodovulum strictum,p__Pseudomonadota,f__Rhodobacteraceae
@@ -2530,7 +2530,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 65700,8,50.4992,0.144391,GB_GCA_042427805.1,1,1,s__Erwinia tracheiphila,p__Pseudomonadota,f__Enterobacteriaceae
 65735,1,67.3128,,RS_GCF_900108405.1,1,1,s__Paracoccus alkenifer,p__Pseudomonadota,f__Rhodobacteraceae
 65741,5,65.6108,2.49893,RS_GCF_000689415.1,0.8,2,s__Pseudomonas knackmussii,p__Pseudomonadota,f__Pseudomonadaceae
-65786,21,66.8658,2.50089,RS_GCF_000723405.1,0.142857,19,s__Hydrogenophaga intermedia,p__Pseudomonadota,f__Azospirillaceae
+65786,21,66.8658,2.50089,RS_GCF_000723405.1,0.142857,19,s__Hydrogenophaga intermedia,p__Pseudomonadota,f__Burkholderiaceae_C
 65958,11,61.6844,0.474344,RS_GCF_003207815.1,1,1,s__Komagataeibacter oboediens,p__Pseudomonadota,f__Acetobacteraceae
 65959,10,52.4235,0.32174,RS_GCF_001628715.1,0.8,2,s__Acetobacter oryzifermentans,p__Pseudomonadota,f__Acetobacteraceae
 66219,5,35.5945,0.137739,RS_GCF_000733755.1,0.6,3,s__Lachnoclostridium phytofermentans_A,p__Bacillota,f__Lachnospiraceae
@@ -2788,7 +2788,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 69710,12,45.5434,0.537253,RS_GCF_000412995.1,0.833333,3,s__Treponema vincentii,p__Spirochaetota,f__Treponemataceae
 69823,13,57.1743,1.16114,RS_GCF_000208405.1,0.615385,3,s__Selenomonas sputigena,p__Bacillota,f__Selenomonadaceae
 69824,132,28.4357,0.192387,RS_GCF_900102365.1,1,1,s__Thomasclavelia cocleata,p__Bacillota_I,f__Coprobacillaceae
-69825,6,45.5894,5.60128,RS_GCF_000526995.1,0.333333,5,s__Lacrimispora indolis,p__Bacillota,f__Eubacteriaceae
+69825,6,45.5894,5.60128,RS_GCF_000526995.1,0.333333,5,s__Lacrimispora indolis,p__Bacillota,f__Lachnospiraceae
 69895,1,39.5138,,RS_GCF_900113635.1,1,1,s__Tindallia magadiensis,p__Bacillota,f__Tindalliaceae
 69962,1,57.4082,,RS_GCF_014191985.1,1,1,s__Azomonas macrocytogenes,p__Pseudomonadota,f__Pseudomonadaceae
 69963,3,64.0212,0.0282308,RS_GCF_042434745.1,1,1,s__Azotobacter paspali,p__Pseudomonadota,f__Pseudomonadaceae
@@ -2826,7 +2826,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 71453,2,35.9334,0.0319935,RS_GCF_001544195.1,1,1,s__Tetragenococcus solitarius,p__Bacillota,f__Enterococcaceae
 71656,1,51.047,,RS_GCF_003666245.1,1,1,s__Brenneria alni,p__Pseudomonadota,f__Enterobacteriaceae
 71657,89,55.1432,0.241658,RS_GCF_000688655.1,0.595506,3,s__Lonsdalea quercina,p__Pseudomonadota,f__Enterobacteriaceae
-71667,4,43.7874,1.53655,RS_GCF_000092785.1,0.75,2,s__Waddlia chondrophila,p__Chlamydiota,f__CAMCWV01
+71667,4,43.7874,1.53655,RS_GCF_000092785.1,0.75,2,s__Waddlia chondrophila,p__Chlamydiota,f__Waddliaceae
 71864,2,50.1117,0.274727,GB_GCA_000018565.1,0.5,2,s__Herpetosiphon aurantiacus,p__Chloroflexota,f__Herpetosiphonaceae
 71999,33,70.4094,1.46061,RS_GCF_016907795.1,0.969697,2,s__Kocuria palustris,p__Actinomycetota,f__Micrococcaceae
 72000,67,70.7325,0.47449,RS_GCF_003667225.1,0.671642,4,s__Kocuria rhizophila,p__Actinomycetota,f__Micrococcaceae
@@ -2855,7 +2855,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 74316,24,67.4504,0.114828,RS_GCF_014199955.1,1,1,s__Brevundimonas aurantiaca,p__Pseudomonadota,f__Caulobacteraceae
 74318,7,62.8401,0.49342,RS_GCF_000014745.1,0.571429,4,s__Maricaulis maris_A,p__Pseudomonadota,f__Maricaulaceae
 74319,1,62.3402,,RS_GCF_000685315.1,1,1,s__Hyphomonas polymorpha,p__Pseudomonadota,f__Hyphomonadaceae
-74325,20,67.681,8.15422,RS_GCF_020524625.1,0.55,6,s__Brevundimonas poindexterae_A,p__Pseudomonadota,f__Halieaceae
+74325,20,67.681,8.15422,RS_GCF_020524625.1,0.55,6,s__Brevundimonas poindexterae_A,p__Pseudomonadota,f__Caulobacteraceae
 74326,2,67.952,0.0140078,RS_GCF_041893865.1,1,1,s__Brevundimonas staleyi,p__Pseudomonadota,f__Caulobacteraceae
 74329,6,67.3412,0.190365,RS_GCF_011064825.1,0.833333,2,s__Brevundimonas mediterranea_A,p__Pseudomonadota,f__Caulobacteraceae
 74348,2,58.5996,0.26401,RS_GCF_900112755.1,1,1,s__Sulfitobacter brevis,p__Pseudomonadota,f__Rhodobacteraceae
@@ -2936,7 +2936,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 77298,10,59.7646,0.414695,RS_GCF_002236115.1,0.6,5,s__Aquipseudomonas jessenii,p__Pseudomonadota,f__Pseudomonadaceae
 77523,2,40.0545,0.00881035,RS_GCF_030813115.1,1,1,s__Bacillus_CH horti,p__Bacillota,f__JCM-10596
 77585,1,73.0278,,RS_GCF_039523795.1,1,1,s__Craurococcus roseus,p__Pseudomonadota,f__Acetobacteraceae
-77608,32,39.1655,5.9981,RS_GCF_000814675.1,0.78125,8,s__Pseudoalteromonas distincta,p__Pseudomonadota,f__Pseudomonadaceae
+77608,32,39.1655,5.9981,RS_GCF_000814675.1,0.78125,8,s__Pseudoalteromonas distincta,p__Pseudomonadota,f__Alteromonadaceae
 77635,9,61.0462,0.144634,RS_GCF_000741775.1,1,1,s__Bifidobacterium subtile,p__Actinomycetota,f__Bifidobacteriaceae
 77675,2,72.7155,0.124377,RS_GCF_004353985.1,1,1,s__Paracraurococcus ruber,p__Pseudomonadota,f__Acetobacteraceae
 77768,2,41.2425,0.0245296,RS_GCF_000426565.1,1,1,s__Prevotella albensis,p__Bacteroidota,f__Bacteroidaceae
@@ -2969,7 +2969,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 79263,17,52.9075,0.379332,RS_GCF_000739915.1,0.823529,3,s__Paenibacillus_F chitinolyticus,p__Bacillota,f__NBRC-103111
 79264,6,54.1913,0.119992,RS_GCF_004000785.1,1,1,s__Paenibacillus_G ehimensis,p__Bacillota,f__NBRC-103111
 79269,2,31.9478,0.151448,GB_GCA_000517565.1,1,1,s__Desulfurella acetivorans,p__Campylobacterota_A,f__Desulfurellaceae
-79329,322,36.6164,10.359,GB_GCA_945887955.1,0.0403727,204,s__Aurantibacillus sp945887955,p__Bacteroidota,f__Chitinophagaceae
+79329,322,36.6164,10.359,GB_GCA_945887955.1,0.0403727,204,s__Aurantibacillus sp945887955,p__Bacteroidota,f__Aurantibacillaceae
 79604,3,59.3785,0.15683,RS_GCF_001643775.1,0.666667,2,s__Denitrobacterium detoxificans,p__Actinomycetota,f__Eggerthellaceae
 79681,1,30.6783,,RS_GCF_001940565.1,1,1,s__Tissierella_A creatinophila,p__Bacillota,f__Tissierellaceae
 79879,2,42.1082,0.0295569,RS_GCF_002019695.1,1,1,s__Evansella clarkii,p__Bacillota,f__Salisediminibacteriaceae
@@ -3327,10 +3327,10 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 96229,1,39.3315,,RS_GCF_900639985.1,1,1,s__Legionella rowbothamii,p__Pseudomonadota,f__Legionellaceae
 96230,1,38.3226,,RS_GCF_000953135.1,1,1,s__Legionella fallonii,p__Pseudomonadota,f__Legionellaceae
 96344,9,66.6564,0.441249,RS_GCF_016894385.1,0.777778,3,s__Cupriavidus oxalaticus,p__Pseudomonadota,f__Burkholderiaceae
-96345,372,32.5017,4.11291,RS_GCF_002217405.1,0.846774,38,s__Flavobacterium psychrophilum,p__Actinomycetota,f__Acidimicrobilacustridaceae
+96345,372,32.5017,4.11291,RS_GCF_002217405.1,0.846774,38,s__Flavobacterium psychrophilum,p__Bacteroidota,f__Flavobacteriaceae
 96468,5,65.4681,0.0957328,RS_GCF_000308835.1,0.6,2,s__Nocardia vinacea,p__Actinomycetota,f__Mycobacteriaceae
 96565,3,35.0769,0.00430371,RS_GCF_000615445.1,1,1,s__Lactobacillus hamsteri,p__Bacillota,f__Lactobacillaceae
-96773,4,67.2921,7.95026,RS_GCF_001922305.1,0.5,3,s__Thauera chlorobenzoica,p__Actinomycetota,f__Microbacteriaceae
+96773,4,67.2921,7.95026,RS_GCF_001922305.1,0.5,3,s__Thauera chlorobenzoica,p__Pseudomonadota,f__Rhodocyclaceae
 97084,5,36.6934,0.544021,RS_GCF_000210915.2,0.6,2,s__Halobacteriovorax marinus,p__Bdellovibrionota,f__Bacteriovoracaceae
 97398,8,72.2624,0.206065,RS_GCF_014648775.1,1,1,s__Streptomyces abikoensis,p__Actinomycetota,f__Streptomycetaceae
 97477,1,47.9681,,RS_GCF_900129645.1,1,1,s__Acetomicrobium flavidum,p__Synergistota,f__Acetomicrobiaceae
@@ -3487,7 +3487,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 111806,1,71.9085,,RS_GCF_003386555.1,1,1,s__Thermomonospora umbrina,p__Actinomycetota,f__Streptosporangiaceae
 111807,2,73.1737,0.0380901,RS_GCF_042661845.1,1,1,s__Spirillospora yumaensis,p__Actinomycetota,f__Streptosporangiaceae
 111831,1,63.5757,,RS_GCF_014672695.1,1,1,s__Defluviicoccus vanus,p__Pseudomonadota,f__Defluviicoccaceae
-112002,40,44.1968,9.1876,RS_GCF_900101915.1,0.6,8,s__Psychrobacter pacificensis,p__Actinomycetota,f__Aldehydirespiratoraceae
+112002,40,44.1968,9.1876,RS_GCF_900101915.1,0.6,8,s__Psychrobacter pacificensis,p__Pseudomonadota,f__Moraxellaceae
 112009,2,40.4623,0.0831946,RS_GCF_038500265.1,1,1,s__Ignatzschineria larvae,p__Pseudomonadota,f__Wohlfahrtiimonadaceae
 112140,2,67.3166,0.00278967,RS_GCF_025994435.1,1,1,s__Gluconacetobacter johannae,p__Pseudomonadota,f__Acetobacteraceae
 112234,4,35.4743,0.304153,RS_GCF_003815775.1,1,1,s__Chryseobacterium joostei,p__Bacteroidota,f__Weeksellaceae
@@ -3755,7 +3755,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 141693,2,69.5675,0.0393505,RS_GCF_000340965.1,1,1,s__Nocardiopsis kunsanensis,p__Actinomycetota,f__Streptosporangiaceae
 141949,4,70.03,0.19865,RS_GCF_004346265.1,1,1,s__Thermomonas haemolytica,p__Pseudomonadota,f__Xanthomonadaceae
 142461,1,44.4225,,RS_GCF_000222605.1,1,1,s__Vibrio ichthyoenteri,p__Pseudomonadota,f__Vibrionaceae
-142586,566,40.963,4.82982,GB_GCA_000436835.1,0.10424,243,s__Eubacterium_R sp000436835,p__Bacillota,f__Anaerovoracaceae
+142586,566,40.963,4.82982,GB_GCA_000436835.1,0.10424,243,s__Eubacterium_R sp000436835,p__Bacillota,f__Acutalibacteraceae
 142588,1,35.1777,,RS_GCF_900111355.1,1,1,s__Isobaculum melis,p__Bacillota,f__Carnobacteriaceae
 142649,1,24.9762,,RS_GCF_003383595.3,1,1,s__Metamycoplasma phocicerebrale,p__Bacillota_I,f__Metamycoplasmataceae
 142650,1,27.4689,,RS_GCF_004216495.1,1,1,s__Mycoplasmopsis phocirhinis,p__Bacillota_I,f__Metamycoplasmataceae
@@ -3770,7 +3770,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 143495,11,44.6139,0.103248,RS_GCF_900099925.1,1,1,s__Aneurinibacillus thermoaerophilus,p__Bacillota,f__Aneurinibacillaceae
 144022,1,65.1367,,RS_GCF_027922185.1,1,1,s__Maricaulis virginensis,p__Pseudomonadota,f__Maricaulaceae
 144023,1,62.9428,,RS_GCF_016817355.1,1,1,s__Maricaulis parjimensis,p__Pseudomonadota,f__Maricaulaceae
-144026,5,56.2334,3.77022,RS_GCF_900103475.1,0.4,4,s__Maricaulis salignorans,p__Pseudomonadota,f__Aquidulcibacteraceae
+144026,5,56.2334,3.77022,RS_GCF_900103475.1,0.4,4,s__Maricaulis salignorans,p__Pseudomonadota,f__Maricaulaceae
 144055,2,72.3075,0.199019,RS_GCF_030814415.1,0.5,2,s__Cellulomonas humilata_A,p__Actinomycetota,f__Cellulomonadaceae
 144185,8,70.4217,0.186761,RS_GCF_014190775.1,0.875,2,s__Leifsonia aquatica,p__Actinomycetota,f__Microbacteriaceae
 144191,3,68.0058,0.14711,RS_GCF_022179765.1,1,1,s__Methylobacterium suomiense,p__Pseudomonadota,f__Beijerinckiaceae
@@ -4040,7 +4040,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 167481,2,38.213,0.000658876,RS_GCF_001434275.1,1,1,s__Companilactobacillus mindensis,p__Bacillota,f__Lactobacillaceae
 167642,2,35.5707,1.70449,GB_GCA_003246855.1,0.5,2,s__Ilyobacter_A polytropus_A,p__Fusobacteriota,f__Fusobacteriaceae
 167645,1,60.3148,,RS_GCF_009469695.1,1,1,s__Propionivibrio limicola,p__Pseudomonadota,f__Rhodocyclaceae
-167964,11,53.8497,3.71857,GB_GCA_020721605.1,0.181818,10,s__Villigracilis sp020721605,p__Chloroflexota,f__DRKV01
+167964,11,53.8497,3.71857,GB_GCA_020721605.1,0.181818,10,s__Villigracilis sp020721605,p__Chloroflexota,f__Villigracilaceae
 168275,3,37.2294,0.751402,RS_GCF_000482725.1,0.333333,3,s__Psychromonas arctica,p__Pseudomonadota,f__Psychromonadaceae
 168276,2,69.8478,0.00459545,RS_GCF_001894985.1,1,1,s__Rhodococcus_G tukisamuensis,p__Actinomycetota,f__Mycobacteriaceae
 168379,2,72.3062,0.443074,RS_GCF_016584055.1,1,1,s__Halorhodospira neutriphila,p__Pseudomonadota,f__Halorhodospiraceae
@@ -4252,7 +4252,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 187101,9,28.4322,0.115698,RS_GCF_000973085.1,1,1,s__Sneathia vaginalis,p__Fusobacteriota,f__Leptotrichiaceae
 187102,1,67.2919,,RS_GCF_025821625.1,1,1,s__Mycobacterium pyrenivorans,p__Actinomycetota,f__Mycobacteriaceae
 187137,2,69.3429,0.667285,GB_GCA_011330655.1,0.5,2,s__Oceanithermus profundus_A,p__Deinococcota,f__Marinithermaceae
-187145,5,45.75,2.97095,RS_GCF_001886815.1,0.4,4,s__Caldithrix abyssi,p__Calditrichota,f__J004
+187145,5,45.75,2.97095,RS_GCF_001886815.1,0.4,4,s__Caldithrix abyssi,p__Calditrichota,f__Calditrichaceae
 187304,24,59.0462,7.49572,RS_GCF_001999245.1,0.75,5,s__Roseibium algicola,p__Pseudomonadota,f__Stappiaceae
 187326,48,45.6353,0.278707,RS_GCF_000165735.1,1,1,s__Megasphaera micronuciformis,p__Bacillota,f__Megasphaeraceae
 187327,119,50.2097,0.865992,RS_GCF_000425045.1,0.966387,5,s__Acidaminococcus intestini,p__Bacillota,f__Acidaminococcaceae
@@ -4317,7 +4317,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 191610,1,65.3587,,RS_GCF_000732945.1,1,1,s__Corynebacterium atypicum,p__Actinomycetota,f__Mycobacteriaceae
 191768,1,70.6572,,RS_GCF_000170895.1,1,1,s__Plesiocystis pacifica,p__Myxococcota_A,f__Nannocystaceae
 191770,22,34.86,0.0864317,RS_GCF_900101525.1,1,1,s__Marinilactibacillus psychrotolerans,p__Bacillota,f__Carnobacteriaceae_A
-191863,37,61.0619,6.36566,GB_GCA_002290555.1,0.135135,23,s__UBA967 sp002290555,p__Verrucomicrobiota,f__JACTMZ01
+191863,37,61.0619,6.36566,GB_GCA_002290555.1,0.135135,23,s__UBA967 sp002290555,p__Verrucomicrobiota,f__Terrimicrobiaceae
 191960,6,56.4162,3.37488,RS_GCF_000428045.1,0.666667,2,s__Sedimenticola selenatireducens,p__Pseudomonadota,f__Chromatiaceae
 192066,29,51.5038,3.42851,RS_GCF_003044445.1,0.103448,22,s__Neisseria mucosa_A,p__Pseudomonadota,f__Neisseriaceae
 192073,2,45.1289,0.0286415,RS_GCF_000013765.1,1,1,s__Shewanella denitrificans,p__Pseudomonadota,f__Shewanellaceae
@@ -4465,7 +4465,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 207340,26,70.3915,0.284436,RS_GCF_000622225.1,0.961538,2,s__Roseomonas mucosa,p__Pseudomonadota,f__Acetobacteraceae
 207949,2,43.9615,0.00206104,RS_GCF_012295615.1,1,1,s__Bermanella marisrubri,p__Pseudomonadota,f__Oceanobacteraceae
 207954,1,46.6352,,RS_GCF_000153345.1,1,1,s__Neptuniibacter caesariensis,p__Pseudomonadota,f__Balneatricaceae
-208199,19,39.966,1.68413,RS_GCF_015234585.1,0.315789,9,s__Guptibacillus hwajinpoensis_B,p__Bacillota,f__Bacillaceae_O
+208199,19,39.966,1.68413,RS_GCF_015234585.1,0.315789,9,s__Guptibacillus hwajinpoensis_B,p__Bacillota,f__Guptibacillaceae
 208216,1,60.6561,,RS_GCF_000152825.2,1,1,s__Parvularcula bermudensis,p__Pseudomonadota,f__Parvularculaceae
 208223,54,56.1739,0.207195,RS_GCF_001975225.1,0.981481,2,s__Kosakonia cowanii,p__Pseudomonadota,f__Enterobacteriaceae
 208224,511,54.8487,0.293587,RS_GCF_001729765.1,0.976517,5,s__Enterobacter kobei,p__Pseudomonadota,f__Enterobacteriaceae
@@ -4634,7 +4634,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 223788,1,41.1552,,RS_GCF_900182585.1,1,1,s__Balnearium lithotrophicum,p__Aquificota,f__Desulfurobacteriaceae
 223903,2,56.9704,0.788274,RS_GCF_017313265.1,0.5,2,s__Hymenobacter telluris,p__Bacteroidota,f__Hymenobacteraceae
 223919,6,29.7317,0.083737,RS_GCF_018223745.1,1,1,s__Clostridium beijerinckii,p__Bacillota,f__Clostridiaceae
-223958,7,47.2643,12.1322,RS_GCF_000702625.1,0.714286,2,s__Exiguobacterium_A oxidotolerans,p__Myxococcota_A,f__Sandaracinaceae
+223958,7,47.2643,12.1322,RS_GCF_000702625.1,0.714286,2,s__Exiguobacterium_A oxidotolerans,p__Bacillota,f__Exiguobacteriaceae
 224436,1,65.894,,RS_GCF_006503695.1,1,1,s__Tepidiphilus succinatimandens,p__Pseudomonadota,f__Rhodocyclaceae
 224999,8,38.4528,0.35965,RS_GCF_001485475.2,1,1,s__Tepidanaerobacter syntrophicus,p__Bacillota,f__Tepidanaerobacteraceae
 225051,2,67.6643,9.10896e-06,RS_GCF_001612665.1,1,1,s__Nocardia alba,p__Actinomycetota,f__Mycobacteriaceae
@@ -5386,7 +5386,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 301092,1,48.0425,,RS_GCF_000420725.1,1,1,s__Marinococcus halotolerans,p__Bacillota,f__Marinococcaceae
 301148,8,51.6699,0.376955,RS_GCF_000383875.1,1,1,s__Caldibacillus debilis,p__Bacillota,f__Caldibacillaceae
 301154,3,64.758,0.623608,RS_GCF_039522915.1,0.666667,2,s__Sphingomonas oligophenolica,p__Pseudomonadota,f__Sphingomonadaceae
-301301,115,49.5781,3.36057,RS_GCF_000225345.1,0.826087,18,s__Roseburia hominis,p__Actinomycetota,f__Bifidobacteriaceae
+301301,115,49.5781,3.36057,RS_GCF_000225345.1,0.826087,18,s__Roseburia hominis,p__Bacillota,f__Lachnospiraceae
 301302,277,43.7686,2.66769,RS_GCF_045061065.1,0.935018,19,s__Roseburia faecis,p__Bacillota,f__Lachnospiraceae
 301388,1,72.2342,,RS_GCF_000767165.1,1,1,s__Actinotalea bogoriensis,p__Actinomycetota,f__Cellulomonadaceae
 301541,1,42.9933,,RS_GCF_000243715.2,1,1,s__Leptospira_B broomii,p__Spirochaetota,f__Leptospiraceae
@@ -5450,12 +5450,12 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 309889,1,65.4195,,RS_GCF_003217515.1,1,1,s__Deinococcus_A yavapaiensis,p__Deinococcota,f__Deinococcaceae
 309891,2,68.9077,0.0806419,RS_GCF_040256395.1,1,1,s__Deinococcus sonorensis,p__Deinococcota,f__Deinococcaceae
 310297,170,44.5244,1.33739,RS_GCF_003437535.1,0.776471,8,s__Phocaeicola plebeius_A,p__Bacteroidota,f__Bacteroidaceae
-310298,72,40.7541,0.657516,RS_GCF_000154845.1,0.972222,3,s__Phocaeicola coprocola,p__Bacillota,f__Lachnospiraceae
+310298,72,40.7541,0.657516,RS_GCF_000154845.1,0.972222,3,s__Phocaeicola coprocola,p__Bacteroidota,f__Bacteroidaceae
 310300,40,45.9743,0.384327,RS_GCF_000428105.1,0.875,2,s__Bacteroides pyogenes,p__Bacteroidota,f__Bacteroidaceae
 310350,2,68.4682,3.91729,GB_GCA_019115445.1,0.5,2,s__Nocardiopsis merdipullorum,p__Actinomycetota,f__Streptosporangiaceae
 310353,3,71.4383,0.0155835,RS_GCF_003610235.1,1,1,s__Catellatospora citrea,p__Actinomycetota,f__Micromonosporaceae
 310354,3,71.691,0.282613,RS_GCF_016862635.1,1,1,s__Catellatospora coxensis,p__Actinomycetota,f__Micromonosporaceae
-310355,3,72.1396,1.21171,RS_GCF_016862575.1,0.666667,2,s__Catellatospora bangladeshensis,p__Actinomycetota,f__Pseudonocardiaceae
+310355,3,72.1396,1.21171,RS_GCF_016862575.1,0.666667,2,s__Catellatospora bangladeshensis,p__Actinomycetota,f__Micromonosporaceae
 310400,1,69.9351,,RS_GCF_019898765.1,1,1,s__Sphingomonas yunnanensis,p__Pseudomonadota,f__Sphingomonadaceae
 310514,3,48.3115,0.322393,RS_GCF_000218235.1,1,1,s__Prevotella multisaccharivorax,p__Bacteroidota,f__Bacteroidaceae
 310575,7,54.7763,1.3133,RS_GCF_000219915.2,0.285714,6,s__Advenella kashmirensis,p__Pseudomonadota,f__Burkholderiaceae_B
@@ -5509,7 +5509,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 315423,2,66.277,0.103112,RS_GCF_900172315.1,1,1,s__Palleronia marisminoris,p__Pseudomonadota,f__Rhodobacteraceae
 315478,3,71.0503,0.107816,RS_GCF_022179325.1,1,1,s__Methylobacterium isbiliense,p__Pseudomonadota,f__Beijerinckiaceae
 316068,4,44.6106,4.99278,RS_GCF_000166395.1,0.5,3,s__Leadbetterella byssophila,p__Bacteroidota,f__Spirosomataceae
-316277,5,51.8451,1.42031,RS_GCF_000013405.1,0.4,4,s__Syntrophus aciditrophicus,p__Desulfobacterota,f__UBA8958
+316277,5,51.8451,1.42031,RS_GCF_000013405.1,0.4,4,s__Syntrophus aciditrophicus,p__Desulfobacterota,f__Syntrophaceae
 316335,1,72.3327,,RS_GCF_039529775.1,1,1,s__Myceligenerans crystallogenes,p__Actinomycetota,f__Cellulomonadaceae
 316997,4,71.6029,0.0416829,RS_GCF_000190375.1,1,1,s__Rubrivivax benzoatilyticus,p__Pseudomonadota,f__Burkholderiaceae_C
 317010,7,36.2473,0.382023,RS_GCF_001885735.1,0.857143,2,s__Enterococcus_C canintestini,p__Bacillota,f__Enterococcaceae
@@ -5782,7 +5782,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 350814,1,36.0727,,RS_GCF_008124785.1,1,1,s__Aquimarina intermedia,p__Bacteroidota,f__Flavobacteriaceae
 350893,2,34.87,0.304546,RS_GCF_014596575.1,0.5,2,s__Flavobacterium pokkalii,p__Bacteroidota,f__Flavobacteriaceae
 350894,4,40.5371,3.24351,RS_GCF_000430025.1,0.75,2,s__Flavobacterium suncheonense,p__Bacteroidota,f__Flavobacteriaceae
-351052,6,66.6473,4.4233,RS_GCF_000014785.1,0.5,3,s__Alkalilimnicola ehrlichii,p__Pseudomonadota,f__AK92
+351052,6,66.6473,4.4233,RS_GCF_000014785.1,0.5,3,s__Alkalilimnicola ehrlichii,p__Pseudomonadota,f__Halorhodospiraceae
 351091,9,57.8967,3.13018,GB_GCA_019119105.1,0.222222,8,s__Oscillibacter avistercoris,p__Bacillota,f__Oscillospiraceae
 351095,2,36.1747,0.539711,RS_GCF_000482485.1,0.5,2,s__Ornithinibacillus globulus,p__Bacillota,f__Amphibacillaceae
 351187,4,69.722,0.157988,RS_GCF_000383575.1,0.5,2,s__Micromonospora oceanensis,p__Actinomycetota,f__Micromonosporaceae
@@ -5876,7 +5876,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 362837,1,25.0093,,RS_GCF_001281045.1,1,1,s__Spiroplasma_A cantharicola,p__Bacillota_I,f__Mycoplasmataceae
 363259,1,65.8956,,RS_GCF_000380505.1,1,1,s__Kaistia granuli,p__Pseudomonadota,f__Kaistiaceae
 363265,110,50.0288,3.09481,RS_GCF_000235885.1,0.827273,12,s__Prevotella stercorea,p__Bacteroidota,f__Bacteroidaceae
-363277,3,61.5553,4.52329,GB_GCA_020723545.1,0.666667,2,s__JACQYG01 sp020723545,p__Chloroflexota,f__Ktedonobacteraceae
+363277,3,61.5553,4.52329,GB_GCA_020723545.1,0.666667,2,s__JACQYG01 sp020723545,p__Chloroflexota,f__JACQYG01
 363331,1,34.3468,,RS_GCF_000813825.1,1,1,s__Chryseobacterium taiwanense,p__Bacteroidota,f__Weeksellaceae
 363630,3,72.523,0.0249737,RS_GCF_030811475.1,1,1,s__Nakamurella flavida,p__Actinomycetota,f__Nakamurellaceae
 363631,2,60.7761,0.00399179,RS_GCF_011761985.1,1,1,s__Brevundimonas terrae,p__Pseudomonadota,f__Caulobacteraceae
@@ -6020,7 +6020,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 375674,2,50.7771,0.0080435,RS_GCF_002282855.1,1,1,s__Paraferrimonas sedimenticola,p__Pseudomonadota,f__Shewanellaceae
 375757,3,70.6647,0.281503,RS_GCF_042652185.1,0.666667,2,s__Actinacidiphila fildesensis,p__Actinomycetota,f__Streptomycetaceae
 375760,1,59.8926,,RS_GCF_900115175.1,1,1,s__Marinobacter gudaonensis,p__Pseudomonadota,f__Oleiphilaceae
-375761,8,67.9319,14.156,RS_GCF_000688295.1,0.625,3,s__Pseudooceanicola nanhaiensis,p__Pseudomonadota,f__D2472
+375761,8,67.9319,14.156,RS_GCF_000688295.1,0.625,3,s__Pseudooceanicola nanhaiensis,p__Pseudomonadota,f__Rhodobacteraceae
 375929,2,36.3158,0.00971591,RS_GCF_000020005.1,1,1,s__Natranaerobius thermophilus,p__Bacillota,f__Natranaerobiaceae
 376165,2,62.8266,0.187565,RS_GCF_014863355.1,1,1,s__Aminobacter carboxidus,p__Pseudomonadota,f__Rhizobiaceae
 376351,1,69.3089,,RS_GCF_000423025.1,1,1,s__Gordonia shandongensis,p__Actinomycetota,f__Mycobacteriaceae
@@ -6090,7 +6090,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 386056,2,64.5009,0.446715,RS_GCF_001718195.1,0.5,2,s__Paraburkholderia nodosa_A,p__Pseudomonadota,f__Burkholderiaceae
 386300,2,33.3964,0.015446,RS_GCF_003350545.1,1,1,s__Flavobacterium glaciei,p__Bacteroidota,f__Flavobacteriaceae
 386301,2,68.2667,0.00209107,RS_GCF_900101115.1,1,1,s__Cryobacterium psychrotolerans,p__Actinomycetota,f__Microbacteriaceae
-386302,4,62.5458,1.64879,RS_GCF_014645015.1,0.5,3,s__Rhodoglobus xinjiangensis,p__Cyanobacteriota,f__Cyanobiaceae
+386302,4,62.5458,1.64879,RS_GCF_014645015.1,0.5,3,s__Rhodoglobus xinjiangensis,p__Actinomycetota,f__Microbacteriaceae
 386305,3,50.519,0.00939417,RS_GCF_030362795.1,1,1,s__Pseudochrobactrum kiredjianiae,p__Pseudomonadota,f__Rhizobiaceae
 386414,27,42.3783,0.197564,RS_GCF_000455445.1,0.555556,2,s__Prevotella timonensis,p__Bacteroidota,f__Bacteroidaceae
 386874,3,62.8879,2.46943,RS_GCF_049991885.1,0.666667,2,s__Sphingomicrobium sediminicola,p__Pseudomonadota,f__Sphingomonadaceae
@@ -6729,7 +6729,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 454155,15,48.5825,0.408545,RS_GCF_000205165.1,1,1,s__Paraprevotella xylaniphila,p__Bacteroidota,f__Bacteroidaceae
 454156,3,71.6618,0.338231,RS_GCF_041463665.1,0.666667,2,s__Spirillospora chokoriensis_A,p__Actinomycetota,f__Streptosporangiaceae
 454162,2,51.2921,0.177349,RS_GCF_027214005.1,0.5,2,s__Kiloniella laminariae_A,p__Pseudomonadota,f__Kiloniellaceae
-454171,10,55.5404,3.14322,RS_GCF_000427095.1,0.4,5,s__Chthonomonas calidirosea,p__Armatimonadota,f__Fimbriimonadaceae
+454171,10,55.5404,3.14322,RS_GCF_000427095.1,0.4,5,s__Chthonomonas calidirosea,p__Armatimonadota,f__Chthonomonadaceae
 454188,2,46.16,0.173472,RS_GCF_002797735.1,1,1,s__Thermoflavifilum aggregans,p__Bacteroidota,f__Chitinophagaceae
 454194,2,59.7033,0.477637,RS_GCF_000820845.2,1,1,s__Pyrinomonas methylaliphatogenes,p__Acidobacteriota,f__Pyrinomonadaceae
 454586,6,38.0332,0.577502,RS_GCF_000258495.1,0.666667,3,s__Pedobacter agri,p__Bacteroidota,f__Sphingobacteriaceae
@@ -6880,7 +6880,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 480035,18,69.2936,0.154085,RS_GCF_014466955.1,0.777778,3,s__Nocardia wallacei,p__Actinomycetota,f__Mycobacteriaceae
 480036,1,69.9594,,RS_GCF_015477355.1,1,1,s__Nocardia blacklockiae,p__Actinomycetota,f__Mycobacteriaceae
 480070,2,62.7817,0.000162199,RS_GCF_011762045.1,1,1,s__Rhizomicrobium electricum,p__Pseudomonadota,f__Micropepsaceae
-480284,3,36.1345,0.728665,RS_GCF_034006335.1,0.666667,2,s__Paracerasibacillus soli,p__Bacillota,f__Bacillaceae_C
+480284,3,36.1345,0.728665,RS_GCF_034006335.1,0.666667,2,s__Paracerasibacillus soli,p__Bacillota,f__Amphibacillaceae
 480391,4,36.7019,0.211089,RS_GCF_001437605.1,1,1,s__Pediococcus argentinicus,p__Bacillota,f__Lactobacillaceae
 480520,2,33.7975,0.068327,RS_GCF_000833025.1,1,1,s__Flavobacterium profundi_A,p__Bacteroidota,f__Flavobacteriaceae
 480813,1,51.2713,,RS_GCF_000439375.1,1,1,s__Tatumella saanichensis,p__Pseudomonadota,f__Enterobacteriaceae
@@ -7458,7 +7458,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 590609,3,66.4972,0.131583,RS_GCF_039523495.1,0.666667,2,s__Rhodanobacter soli,p__Pseudomonadota,f__Rhodanobacteraceae
 590652,3,67.8973,0.0115997,RS_GCF_010731655.1,1,1,s__Mycobacterium paraseoulense,p__Actinomycetota,f__Mycobacteriaceae
 590849,1,48.5826,,RS_GCF_000265075.1,1,1,s__Nitritalea halalkaliphila,p__Bacteroidota,f__Cyclobacteriaceae
-591197,14,34.231,5.19653,GB_GCA_020722045.1,0.214286,9,s__IGN3 sp020722045,p__Bacteroidota,f__Tepidaquicellaceae
+591197,14,34.231,5.19653,GB_GCA_020722045.1,0.214286,9,s__IGN3 sp020722045,p__Bacteroidota,f__Ignavibacteriaceae
 591202,1,35.1061,,RS_GCF_003148625.1,1,1,s__Arcicella aurantiaca,p__Bacteroidota,f__Spirosomataceae
 591204,4,32.7542,0.0268,RS_GCF_014486675.1,1,1,s__Flavobacterium macrobrachii,p__Bacteroidota,f__Flavobacteriaceae
 591205,1,65.8106,,RS_GCF_900101865.1,1,1,s__Paracoccus isoporae,p__Pseudomonadota,f__Rhodobacteraceae
@@ -7934,7 +7934,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 739143,1,34.0689,,RS_GCF_900112575.1,1,1,s__Flavobacterium phragmitis,p__Bacteroidota,f__Flavobacteriaceae
 741063,2,60.8172,0.00221286,RS_GCF_025685575.1,1,1,s__Granulicella cerasi,p__Acidobacteriota,f__Acidobacteriaceae
 742054,2,56.3534,0.00705551,RS_GCF_009909195.1,1,1,s__Paenibacillus_Z sacheonensis,p__Bacillota,f__Paenibacillaceae
-742169,10,39.3041,1.19674,RS_GCF_042432635.1,0.3,7,s__Fictibacillus phosphorivorans,p__Bacteroidota,f__Flavobacteriaceae
+742169,10,39.3041,1.19674,RS_GCF_042432635.1,0.3,7,s__Fictibacillus phosphorivorans,p__Bacillota,f__Fictibacillaceae
 743009,3,71.0975,0.254646,RS_GCF_009735645.1,0.666667,2,s__Microbacterium oryzae,p__Actinomycetota,f__Microbacteriaceae
 744406,1,70.031,,RS_GCF_003201595.1,1,1,s__Sphaerotilus hippei,p__Pseudomonadota,f__Burkholderiaceae_C
 745119,1,31.6946,,RS_GCF_050433385.1,1,1,s__Brassicibacter mesophilus,p__Bacillota,f__Proteiniboraceae
@@ -8021,7 +8021,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 797292,1,38.5952,,RS_GCF_004342685.1,1,1,s__Sphingobacterium alimentarium,p__Bacteroidota,f__Sphingobacteriaceae
 797419,7,36.5802,0.438959,RS_GCF_900106795.1,0.857143,2,s__Aequorivita viscosa,p__Bacteroidota,f__Flavobacteriaceae
 856736,1,68.6162,,RS_GCF_900109185.1,1,1,s__Deinococcus reticulitermitis,p__Deinococcota,f__Deinococcaceae
-857252,11,60.8092,4.85077,RS_GCF_002197985.1,0.909091,2,s__Halopseudomonas aestusnigri,p__Pseudomonadota,f__Kiloniellaceae
+857252,11,60.8092,4.85077,RS_GCF_002197985.1,0.909091,2,s__Halopseudomonas aestusnigri,p__Pseudomonadota,f__Pseudomonadaceae
 857265,1,60.089,,RS_GCF_001294205.1,1,1,s__Amantichitinum ursilacus,p__Pseudomonadota,f__Chitinibacteraceae
 857417,5,71.234,0.147586,RS_GCF_900176385.1,1,1,s__Janibacter indicus,p__Actinomycetota,f__Dermatophilaceae
 857427,2,70.8723,0.143856,RS_GCF_025960885.1,1,1,s__Microbacterium hydrothermale,p__Actinomycetota,f__Microbacteriaceae
@@ -8427,7 +8427,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1073196,2,65.755,0.00218864,RS_GCF_900215535.1,1,1,s__Pseudoxanthomonas_A wuyuanensis,p__Pseudomonadota,f__Xanthomonadaceae
 1073253,3,72.4895,0.0513924,RS_GCF_014202315.1,1,1,s__Thermocatellispora tengchongensis,p__Actinomycetota,f__Streptosporangiaceae
 1073325,1,37.1555,,RS_GCF_900129445.1,1,1,s__Salegentibacter echinorum,p__Bacteroidota,f__Flavobacteriaceae
-1073327,3,39.332,14.0944,RS_GCF_900148515.1,0.666667,2,s__Algoriphagus zhangzhouensis,p__Pseudomonadota,f__Rhizobiaceae
+1073327,3,39.332,14.0944,RS_GCF_900148515.1,0.666667,2,s__Algoriphagus zhangzhouensis,p__Bacteroidota,f__Cyclobacteriaceae
 1073328,2,39.8742,0.0012507,RS_GCF_900102925.1,1,1,s__Flagellimonas zhangzhouensis,p__Bacteroidota,f__Flavobacteriaceae
 1073415,2,48.723,0.00131904,RS_GCF_040544485.1,1,1,s__Lacicoccus halitifaciens,p__Bacillota,f__Salinicoccaceae
 1073423,2,34.1163,0.199458,RS_GCF_900177385.1,1,1,s__Carnobacterium_A iners,p__Bacillota,f__Carnobacteriaceae
@@ -8482,7 +8482,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1095026,1,62.7284,,RS_GCF_000975055.1,1,1,s__Demequina sediminicola,p__Actinomycetota,f__Demequinaceae
 1095777,1,40.3048,,RS_GCF_014202575.1,1,1,s__Texcoconibacillus texcoconensis,p__Bacillota,f__Salisediminibacteriaceae
 1095914,1,73.8043,,RS_GCF_039542425.1,1,1,s__Pseudonocardia yuanmonensis,p__Actinomycetota,f__Pseudonocardiaceae
-1096246,10,49.191,3.04836,RS_GCF_003201875.1,0.9,2,s__Hungatella effluvii,p__Bacillota,f__Oscillospiraceae
+1096246,10,49.191,3.04836,RS_GCF_003201875.1,0.9,2,s__Hungatella effluvii,p__Bacillota,f__Lachnospiraceae
 1096341,1,37.0124,,RS_GCF_004364155.1,1,1,s__Fonticella tunisiensis,p__Bacillota,f__Caloramatoraceae
 1096779,4,40.2317,0.07433,RS_GCF_039542245.1,1,1,s__Acinetobacter puyangensis,p__Pseudomonadota,f__Moraxellaceae
 1097667,1,74.0799,,RS_GCF_000240225.1,1,1,s__Patulibacter medicamentivorans,p__Actinomycetota,f__Solirubrobacteraceae
@@ -8574,7 +8574,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1133106,1,70.5572,,RS_GCF_004341245.1,1,1,s__Plasticicumulans_A lactativorans,p__Pseudomonadota,f__Competibacteraceae
 1133344,2,69.0109,0.570898,RS_GCF_014196425.1,0.5,2,s__Methylopila beijingensis,p__Pseudomonadota,f__Methylopilaceae
 1133364,3,49.0979,0.0016261,RS_GCF_039543185.1,1,1,s__Paenibacillus_S vulneris,p__Bacillota,f__NBRC-103111
-1134405,20,36.1489,9.57029,GB_GCA_903939735.1,0.1,17,s__UBA10438 sp903939735,p__Pseudomonadota,f__Rhizobiaceae
+1134405,20,36.1489,9.57029,GB_GCA_903939735.1,0.1,17,s__UBA10438 sp903939735,p__Bacteroidota,f__Kapaibacteriaceae
 1134406,1,55.0365,,RS_GCF_001306115.1,1,1,s__Ornatilinea apprima,p__Chloroflexota,f__Anaerolineaceae
 1134413,1,40.7747,,RS_GCF_000334155.1,1,1,s__Halalkalibacterium ligniniphilum,p__Bacillota,f__Bacillaceae_D
 1134435,3,65.9671,0.279251,RS_GCF_001051995.2,1,1,s__Thauera humireducens,p__Pseudomonadota,f__Rhodocyclaceae
@@ -8612,7 +8612,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1147159,1,36.7102,,RS_GCF_000190475.1,1,1,s__Ornithinibacillus scapharcae,p__Bacillota,f__Amphibacillaceae
 1150112,1,33.2822,,RS_GCF_900114085.1,1,1,s__Flavobacterium guanonis,p__Bacteroidota,f__Flavobacteriaceae
 1150157,3,35.4929,0.0213252,RS_GCF_000299035.1,1,1,s__Bacillus_A bingmayongensis,p__Bacillota,f__Bacillaceae_G
-1150298,412,48.6108,1.3185,RS_GCF_027667425.1,0.963592,16,s__Fusicatenibacter saccharivorans,p__Bacillota,f__CAG-138
+1150298,412,48.6108,1.3185,RS_GCF_027667425.1,0.963592,16,s__Fusicatenibacter saccharivorans,p__Bacillota,f__Lachnospiraceae
 1150368,2,44.6157,0.262087,RS_GCF_900119185.1,1,1,s__Sinomicrobium oceani,p__Bacteroidota,f__Flavobacteriaceae
 1150371,1,73.5123,,RS_GCF_040746085.1,1,1,s__Streptomyces phytohabitans,p__Actinomycetota,f__Streptomycetaceae
 1155073,3,43.4882,0.261599,RS_GCF_049384045.1,1,1,s__Enterococcus_C diestrammenae,p__Bacillota,f__Enterococcaceae
@@ -8641,7 +8641,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1166073,2,67.8259,0.0104717,RS_GCF_900104035.1,1,1,s__Aureimonas jatrophae,p__Pseudomonadota,f__Rhizobiaceae
 1166078,4,67.5451,0.0156765,RS_GCF_900113065.1,1,1,s__Aureimonas phyllosphaerae,p__Pseudomonadota,f__Rhizobiaceae
 1166257,2,65.0691,0.00281482,RS_GCF_002844595.1,1,1,s__Pleomorphomonas diazotrophica,p__Pseudomonadota,f__Pleomorphomonadaceae
-1168034,35,37.6329,4.50971,RS_GCF_900111425.1,0.142857,17,s__Draconibacterium orientale,p__Bacteroidota,f__JAADGE01
+1168034,35,37.6329,4.50971,RS_GCF_900111425.1,0.142857,17,s__Draconibacterium orientale,p__Bacteroidota,f__Prolixibacteraceae
 1168035,3,41.8353,2.64362,GB_GCA_026391295.1,0.333333,3,s__JAAFHB01 sp026391295,p__Bacteroidota,f__Prolixibacteraceae
 1168171,1,36.6727,,RS_GCF_016908325.1,1,1,s__Aquibacillus_A albus,p__Bacillota,f__Amphibacillaceae
 1169913,3,71.2832,0.0255322,RS_GCF_007923255.1,1,1,s__Lysobacter_F thermophilum,p__Pseudomonadota,f__Xanthomonadaceae
@@ -8975,7 +8975,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1341696,3,70.1176,0.172226,RS_GCF_014202935.1,1,1,s__Rehaibacterium terrae,p__Pseudomonadota,f__Xanthomonadaceae
 1342794,2,48.0071,0.147419,RS_GCF_003026495.1,1,1,s__Photobacterium sanctipauli,p__Pseudomonadota,f__Vibrionaceae
 1342818,1,44.4823,,GB_GCA_000695745.1,1,1,s__Vibrio madracius,p__Pseudomonadota,f__Vibrionaceae
-1343159,7,66.7651,11.6006,RS_GCF_900172345.1,0.857143,2,s__Limimaricola soesokkakensis,p__Bacteroidota,f__Flavobacteriaceae
+1343159,7,66.7651,11.6006,RS_GCF_900172345.1,0.857143,2,s__Limimaricola soesokkakensis,p__Pseudomonadota,f__Rhodobacteraceae
 1344003,1,67.2398,,RS_GCF_900156495.1,1,1,s__Williamsia_B sterculiae,p__Actinomycetota,f__Mycobacteriaceae
 1344585,3,33.4848,0.458284,RS_GCF_039538385.1,0.333333,3,s__Winogradskyella damuponensis,p__Bacteroidota,f__Flavobacteriaceae
 1344948,1,65.1054,,RS_GCF_014199305.1,1,1,s__Sphingomonas aerophila,p__Pseudomonadota,f__Sphingomonadaceae
@@ -9143,7 +9143,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1450204,2,46.8666,0.0355202,RS_GCF_011761355.1,1,1,s__Pristimantibacillus lupini,p__Bacillota,f__Paenibacillaceae
 1450224,1,68.7041,,RS_GCF_042647925.1,1,1,s__Amycolatopsis speibonae,p__Actinomycetota,f__Pseudonocardiaceae
 1450648,1,33.0977,,RS_GCF_002029235.1,1,1,s__Clostridium_AE oryzae,p__Bacillota,f__Clostridiaceae
-1450649,5,48.6021,4.50326,RS_GCF_001293735.1,0.4,4,s__Limosilactobacillus gorillae,p__Bacteroidota,f__Muribaculaceae
+1450649,5,48.6021,4.50326,RS_GCF_001293735.1,0.4,4,s__Limosilactobacillus gorillae,p__Bacillota,f__Lactobacillaceae
 1452487,2,68.3173,0.0407224,RS_GCF_004345725.1,1,1,s__Crenobacter luteus,p__Pseudomonadota,f__Chromobacteriaceae
 1452508,1,67.6824,,RS_GCF_002930615.1,1,1,s__Caldimonas caldifontis,p__Pseudomonadota,f__Burkholderiaceae_C
 1453492,2,36.6778,0.0226141,RS_GCF_000708615.2,1,1,s__Chryseobacterium hispalense,p__Bacteroidota,f__Weeksellaceae
@@ -9162,7 +9162,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1462575,1,38.6225,,RS_GCF_003946325.1,1,1,s__Companilactobacillus furfuricola,p__Bacillota,f__Lactobacillaceae
 1462919,1,36.5435,,RS_GCF_015999265.1,1,1,s__Mobilitalea sibirica,p__Bacillota,f__Lachnospiraceae
 1463165,1822,57.6793,0.388067,RS_GCF_020525925.1,0.999451,2,s__Klebsiella quasipneumoniae,p__Pseudomonadota,f__Enterobacteriaceae
-1463404,3,43.1775,1.63313,RS_GCF_016908565.1,0.666667,2,s__Sutcliffiella_A tianshenii,p__Bacillota,f__Bacillaceae_N
+1463404,3,43.1775,1.63313,RS_GCF_016908565.1,0.666667,2,s__Sutcliffiella_A tianshenii,p__Bacillota,f__Bacillaceae_I
 1464011,110,71.1062,0.105517,RS_GCF_000717245.1,1,1,s__Streptomyces papulosus,p__Actinomycetota,f__Streptomycetaceae
 1464038,1,36.8753,,RS_GCF_900215725.1,1,1,s__Ezakiella peruensis,p__Bacillota,f__Peptoniphilaceae
 1464048,15,71.3858,0.0696034,RS_GCF_040649675.1,1,1,s__Micromonospora parva,p__Actinomycetota,f__Micromonosporaceae
@@ -9195,7 +9195,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1472724,3,37.7017,0.0954389,RS_GCF_022549675.1,1,1,s__Belliella kenyensis,p__Bacteroidota,f__Cyclobacteriaceae
 1472761,20,62.0846,0.162443,RS_GCF_000311845.1,1,1,s__Enorma massiliensis,p__Actinomycetota,f__Coriobacteriaceae
 1472765,2,30.1458,0,RS_GCF_000311865.1,1,1,s__Peptoniphilus_E obesi,p__Bacillota,f__Peptoniphilaceae
-1473216,49,62.4897,2.14555,RS_GCF_000236865.1,0.857143,3,s__Senegalimassilia anaerobia,p__Bacteroidota,f__Muribaculaceae
+1473216,49,62.4897,2.14555,RS_GCF_000236865.1,0.857143,3,s__Senegalimassilia anaerobia,p__Actinomycetota,f__Eggerthellaceae
 1473586,1,68.2448,,RS_GCF_003315135.1,1,1,s__Roseiarcus fermentans,p__Pseudomonadota,f__Beijerinckiaceae
 1473598,2,62.7124,0.472398,RS_GCF_051172195.1,0.5,2,s__Paludibaculum fermentans_A,p__Acidobacteriota,f__Bryobacteraceae
 1475481,1,71.3489,,RS_GCF_000953855.2,1,1,s__Mizugakiibacter sediminis,p__Pseudomonadota,f__Rhodanobacteraceae
@@ -9446,7 +9446,7 @@ taxid,n_genomes,gc,gc_sd,tip,tip_share,n_gtdb_species,gtdb_species,gtdb_phylum,g
 1755582,2,58.4064,0.00542938,RS_GCF_014643175.1,1,1,s__Lolliginicoccus rhizosphaerae,p__Actinomycetota,f__Mycobacteriaceae
 1758466,1,59.8948,,RS_GCF_030408735.1,1,1,s__Corynebacterium faecale,p__Actinomycetota,f__Mycobacteriaceae
 1759536,1,72.7804,,RS_GCF_014137855.1,1,1,s__Microlunatus kandeliicorticis,p__Actinomycetota,f__Propionibacteriaceae
-1760988,13,40.1275,8.66568,GB_GCA_903953455.1,0.538462,6,s__UBA10906 sp903953455,p__Pseudomonadota,f__Methylococcaceae
+1760988,13,40.1275,8.66568,GB_GCA_903953455.1,0.538462,6,s__UBA10906 sp903953455,p__Pseudomonadota,f__Methylomonadaceae
 1763509,2,34.6424,0.00378726,RS_GCF_003201285.1,1,1,s__Lachnotalea glycerini,p__Bacillota,f__Lachnospiraceae
 1763541,1,72.65,,RS_GCF_042652125.1,1,1,s__Spirillospora gamaensis,p__Actinomycetota,f__Streptosporangiaceae
 1765219,2,62.2107,0.0149468,RS_GCF_014898155.1,1,1,s__Bifidobacterium eulemuris,p__Actinomycetota,f__Bifidobacteriaceae

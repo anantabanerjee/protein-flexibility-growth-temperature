@@ -1,0 +1,25 @@
+set,test,quantity,claim,est,lo,hi,interval,p,criterion,L1,L4,p_holm,fam_lo,fam_hi,family_criterion,confirmed,k_families
+exploratory,T1a,flex_slope,slope differs from -1,0.055344,0.0095887,0.10565,95%,0.0099502,True,,,0.10945,-0.043622,0.15431,True,False,11
+exploratory,T1b,flex_slope,slope within +/-0.25 of 0,0.055344,0.017539,0.099125,90%,0.0049751,True,,,0.059701,-0.025159,0.13585,True,False,11
+exploratory,T2,frac_charged,naive minus within-family effect > 0,0.22705,0.15015,0.30374,95%,0.0099502,True,0.24623,0.019183,0.10945,0.11348,0.32774,True,False,11
+exploratory,T2,ek_qh,naive minus within-family effect > 0,0.27859,0.19061,0.36342,95%,0.0099502,True,0.25662,-0.021967,0.10945,0.13763,0.40342,True,False,11
+exploratory,T2,frac_ala,naive minus within-family effect > 0,0.24627,0.17048,0.32207,95%,0.0099502,True,-0.20094,0.045331,0.10945,0.15209,0.51367,True,False,11
+exploratory,T3,ivywrel,within-family slope > 0,0.14324,0.072075,0.20115,95%,0.0099502,True,,,0.10945,0.082438,0.20404,True,False,11
+exploratory,T3,cvp_bias,within-family slope > 0,0.15083,0.070695,0.21862,95%,0.01,True,,,0.10945,0.067714,0.23395,True,False,11
+exploratory,T3,frac_pro,within-family slope > 0,0.16979,0.11239,0.22389,95%,0.0099502,True,,,0.10945,0.10969,0.22988,True,False,11
+exploratory,T3,salt_bridges_per100,within-family slope > 0,0.14866,0.082713,0.21419,95%,0.0099502,True,,,0.10945,0.064188,0.23314,True,False,11
+exploratory,T4,contacts_per_res,within-family slope within +/-0.05 of 0,0.0087652,-0.0256,0.044883,90%,0.03,True,,,0.10945,-0.021857,0.039388,True,False,11
+exploratory,T4,rg_over_n13,within-family slope within +/-0.05 of 0,-0.050951,-0.072316,-0.024947,90%,0.525,False,,,0.525,-0.095389,-0.0065132,False,False,11
+exploratory,T4,rel_contact_order,within-family slope within +/-0.05 of 0,-0.020882,-0.054493,0.00063221,90%,0.08,False,,,0.16,-0.050868,0.0091048,False,False,11
+confirmatory,T1a,flex_slope,slope differs from -1,-0.039522,-0.076129,-0.00042052,95%,0.00039992,True,,,0.0039992,-0.07233,-0.006714,True,True,57
+confirmatory,T1b,flex_slope,slope within +/-0.25 of 0,-0.039522,-0.069977,-0.0061154,90%,0.00019996,True,,,0.0023995,-0.066913,-0.01213,True,True,57
+confirmatory,T2,frac_charged,naive minus within-family effect > 0,0.28525,0.19515,0.35373,95%,0.0004,True,0.30795,0.022702,0.0039992,0.24104,0.32765,True,True,57
+confirmatory,T2,ek_qh,naive minus within-family effect > 0,0.3315,0.23418,0.41298,95%,0.00039992,True,0.32323,-0.0082742,0.0039992,0.25473,0.41664,True,True,57
+confirmatory,T2,frac_ala,naive minus within-family effect > 0,0.2725,0.16179,0.35736,95%,0.0008,True,-0.19282,0.079675,0.004,0.16406,0.31237,True,True,57
+confirmatory,T3,ivywrel,within-family slope > 0,0.12691,0.076284,0.17653,95%,0.00039992,True,,,0.0039992,0.099102,0.15472,True,True,57
+confirmatory,T3,cvp_bias,within-family slope > 0,0.11478,0.049471,0.18799,95%,0.0028,True,,,0.0084,0.084945,0.14461,True,True,57
+confirmatory,T3,frac_pro,within-family slope > 0,0.097848,0.0082068,0.15021,95%,0.0376,True,,,0.0376,0.058911,0.13679,True,True,57
+confirmatory,T3,salt_bridges_per100,within-family slope > 0,0.090395,0.041239,0.15193,95%,0.0012,True,,,0.0048,0.047257,0.13353,True,True,57
+confirmatory,T4,contacts_per_res,within-family slope within +/-0.05 of 0,0.0062411,-0.024071,0.031358,90%,0.0056,True,,,0.0112,-0.012799,0.025281,True,True,57
+confirmatory,T4,rg_over_n13,within-family slope within +/-0.05 of 0,-0.0033157,-0.0089496,0.0037421,90%,0.0002,True,,,0.0023995,-0.012447,0.0058156,True,True,57
+confirmatory,T4,rel_contact_order,within-family slope within +/-0.05 of 0,0.01087,-0.003551,0.02279,90%,0.0006,True,,,0.0039992,-0.0062769,0.028017,True,True,57

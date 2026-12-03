@@ -44,7 +44,7 @@ def shared_path_matrix(tips_needed):
     need = set(tips_needed)
     tree = None
     # The cache is valid only if it was pruned for a set of tips that covers this request.
-    # (Before 2026-12-03 any existing cache was reused, which silently dropped tips.)
+    # (Before 2026-12-02 (evening) any existing cache was reused, which silently dropped tips.)
     if os.path.exists(pruned) and os.path.exists(asked_file) and need <= set(open(asked_file).read().split("\n")):
         tree = dendropy.Tree.get(path=pruned, schema="newick", preserve_underscores=True)
     if tree is None:

@@ -56,3 +56,6 @@ research/AUDIT_*.md
 research/NOVELTY_*.md
 research/scale_order.txt
 research/data/gtdb/
+
+# third-party code archive (licence: AGPL; never redistribute from here)
+research/data/kontopoulos/

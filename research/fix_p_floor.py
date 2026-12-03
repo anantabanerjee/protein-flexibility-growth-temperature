@@ -1,4 +1,4 @@
-"""One-off correction of the two-sided P floor in the primary result tables (2026-12-03).
+"""One-off correction of the two-sided P floor in the primary result tables (2026-12-02).
 
 Usage:  ../.venv/bin/python fix_p_floor.py
 

@@ -1,0 +1,29 @@
+set,quantity,value
+exploratory,families,11
+exploratory,proteins,3317
+exploratory,bacterial proteins,3104
+exploratory,species,516
+exploratory,bacterial species,457
+exploratory,bacterial species mapped to tree,437
+exploratory,tree tips,424
+exploratory,hot bacterial species,35
+exploratory,GTDB phyla with a hot species,10
+exploratory,GTDB families with a hot species,24
+exploratory,GTDB families with hot and non-hot species,2
+exploratory,hot species in the largest hot GTDB family,4
+confirmatory,families,57
+confirmatory,proteins,10049
+confirmatory,bacterial proteins,9601
+confirmatory,species,563
+confirmatory,bacterial species,507
+confirmatory,bacterial species mapped to tree,483
+confirmatory,tree tips,468
+confirmatory,hot bacterial species,48
+confirmatory,GTDB phyla with a hot species,11
+confirmatory,GTDB families with a hot species,30
+confirmatory,GTDB families with hot and non-hot species,2
+confirmatory,hot species in the largest hot GTDB family,6
+both,species in both sets,495
+confirmatory,species not in the exploratory set,68
+confirmatory,hot species not in the exploratory set,17
+both,proteins in both sets,0

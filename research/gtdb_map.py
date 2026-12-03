@@ -27,12 +27,12 @@ rows = []
 for taxid, x in g.groupby("taxid"):
     reps = x.gtdb_genome_representative.value_counts()
     tip = reps.index[0]
-    sp = x[x.gtdb_genome_representative == tip].gtdb_taxonomy.iloc[0].split(";")[-1]
+    lineage = x[x.gtdb_genome_representative == tip].gtdb_taxonomy.iloc[0].split(";")
+    sp = lineage[-1]
     rows.append(dict(taxid=int(taxid), n_genomes=len(x), gc=x.gc_percentage.median(),
                      gc_sd=x.gc_percentage.std(), tip=tip, tip_share=reps.iloc[0] / len(x),
                      n_gtdb_species=len(reps), gtdb_species=sp,
-                     gtdb_phylum=x.gtdb_taxonomy.iloc[0].split(";")[1],
-                     gtdb_family=x.gtdb_taxonomy.iloc[0].split(";")[4]))
+                     gtdb_phylum=lineage[1], gtdb_family=lineage[4]))   # labels of the tip genome
 out = pd.DataFrame(rows)
 out.to_csv(os.path.join(D, "gtdb_species_map.csv"), index=False, float_format="%.6g")
 print(f"bacterial species in temperature table: {len(ours)}; mapped to GTDB: {len(out)} "

@@ -30,6 +30,8 @@ Python 3.9.6; install with `pip install -r requirements.txt`. The result tables 
 | 10 | `python paper1_supplement.py`, `python paper1_figures.py` | supplementary tables S1 to S9, figures |
 | Tests | `python tests/test_stats.py` | 14 unit tests of the statistics and the tree cache |
 
+**Checked from a clean clone (3 December 2026):** with only the growth-temperature table added (step 1), steps 4 and 7 (`confirm.py confirmatory`, about 5 minutes, and `tree.py`, under a minute) rewrote their tables byte-for-byte identical to the committed ones. They start from the committed feature tables and the committed pruned tree; steps 2 and 3 (downloads and feature extraction) were not rerun.
+
 Two errors were found after the confirmatory run and fixed in commit e795070 (a P-value floor, and a tree cache that dropped 56 of 480 tips). No conclusion changed; details are in the paper.
 
 The rest of this page describes the earlier flexibility pilot.

@@ -194,6 +194,8 @@ def run():
                                          species_before=n_before, species_mapped=n_mapped,
                                          est=est, se=se, lam=lam, ols_est=o_est, ols_se=o_se))
             print(f"{g}: done", flush=True)
+    if not rows:   # e.g. data/temperature_data.tsv missing: do not overwrite the shipped table
+        raise SystemExit("No family could be fitted (is data/temperature_data.tsv present? run fetch_data.py). Nothing written.")
     fam = pd.DataFrame(rows)
     fam.to_csv(os.path.join(DATA, "tree_families.csv"), index=False, float_format="%.6g")
 

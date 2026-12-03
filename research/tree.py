@@ -254,6 +254,11 @@ def selftest():
     print(f"tpiA tree, {n} tips, {sims} simulations with NO true effect:")
     print(f"  false alarms at the 5% level: tree-based {hits_p / sims:.3f}; ordinary regression {hits_o / sims:.3f}")
     print(f"  median fitted lambda {np.median(lams):.2f} (true value 1)")
+    rows = []
+    for name, h in (("tree-based", int(hits_p)), ("ordinary regression", int(hits_o))):
+        lo, hi = stats.beta.ppf([0.025, 0.975], [h, h + 1], [sims - h + 1, sims - h])   # exact binomial interval
+        rows.append(dict(method=name, tips=n, simulations=sims, false_alarms=h, rate=h / sims, lo95=lo, hi95=hi))
+    pd.DataFrame(rows).to_csv(os.path.join(DATA, "tree_selftest.csv"), index=False, float_format="%.4g")
 
 
 if __name__ == "__main__":

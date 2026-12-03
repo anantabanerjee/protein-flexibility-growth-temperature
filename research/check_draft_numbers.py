@@ -25,7 +25,7 @@ TABLES = ("confirm_confirmatory_primary", "confirm_confirmatory_secondary",
           "confirm_exploratory_primary", "confirm_exploratory_secondary", "signatures_summary",
           "tree_summary", "tree_cluster", "secondary_lopo", "secondary_sasa", "pooled_summary",
           "calibrate_summary", "encom_all_summary", "short_summary",
-          "secondary_sasa_tree", "referee_tree", "salt_bridge_his")
+          "secondary_sasa_tree", "referee_tree", "salt_bridge_his", "tree_selftest")
 NUM = re.compile(r"(?<![\w.])[+\-−]?\d+\.\d{3,}(?!\d)")
 
 

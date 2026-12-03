@@ -1,0 +1,3 @@
+method,tips,simulations,false_alarms,rate,lo95,hi95
+tree-based,260,300,11,0.03667,0.01844,0.06466
+ordinary regression,260,300,165,0.55,0.4918,0.6072

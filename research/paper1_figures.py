@@ -32,9 +32,9 @@ def fig1():
     ax.set_xlim(0, 100); ax.set_ylim(0, 56); ax.axis("off")
 
     stages = [
-        ("Exploratory", "11 families", "analysis choices made\nwhile looking", LIGHT, MID),
-        ("Preregistered", "57 held-out families", "12 tests fixed in advance", LIGHT, MID),
-        ("Tree-based check", "all 68 families", "species tree + genome GC", ACCENT, ACCENT),
+        ("Exploratory", "11 families, 3,317 proteins", "analysis choices made\nwhile looking", LIGHT, MID),
+        ("Pre-specified", "57 held-out families,\n10,049 proteins", "12 tests fixed in advance", LIGHT, MID),
+        ("Tree-based check", "all 68 families, 480 tips", "species tree + genome GC", ACCENT, ACCENT),
     ]
     w, h, y0 = 28, 17, 36
     xs = [2, 36, 70]
@@ -88,7 +88,7 @@ LABELS = {"ivywrel": "IVYWREL fraction", "cvp_bias": "charged minus polar",
 PANEL_A = ["ivywrel", "cvp_bias", "frac_pro", "salt_bridges_per100"]
 PANEL_B = ["contacts_per_res", "rg_over_n13", "rel_contact_order"]
 PANEL_C = ["frac_charged", "ek_qh", "frac_ala"]
-XLAB = "slope (family SD per 10 °C)"
+XLAB = "slope (within-family SD per 10 °C)"
 
 
 def fig2():
@@ -97,6 +97,7 @@ def fig2():
     co = pd.read_csv(os.path.join(data, "confirm_confirmatory_primary.csv")).set_index("quantity")
     tr = pd.read_csv(os.path.join(data, "tree_summary.csv"))
     tr = tr[(tr.set == "all") & (tr.version == "B")].set_index("quantity")
+    sp = pd.read_csv(os.path.join(data, "tree_cluster.csv")).set_index("quantity")   # species-level intervals
     table = []  # (quantity, stage, est, lo, hi)
 
     def rec(q, stage, est, lo=None, hi=None):
@@ -119,7 +120,11 @@ def fig2():
                 rec(q, stage, est, lo, hi)
             r = tr.loc[q]
             lo, hi = (r.lo95, r.hi95) if ivl == 95 else (r.lo90, r.hi90)
-            ax.plot([lo, hi], [y + off["tree"]] * 2, color=col["tree"], lw=1.8, solid_capstyle="butt")
+            s_ = sp.loc[q]
+            slo, shi = (s_.lo95, s_.hi95) if ivl == 95 else (s_.lo90, s_.hi90)
+            ax.plot([slo, shi], [y + off["tree"]] * 2, color=col["tree"], lw=0.8, solid_capstyle="butt")
+            ax.plot([lo, hi], [y + off["tree"]] * 2, color=col["tree"], lw=2.6, solid_capstyle="butt")
+            rec(q, "tree, species-level", r.est, slo, shi)
             ax.plot(r.est, y + off["tree"], mk["tree"], color=col["tree"], ms=5, mec="white", mew=0.5)
             rec(q, "tree", r.est, lo, hi)
         n = len(quants)
@@ -137,7 +142,7 @@ def fig2():
     axA, axB, axC = axes
     interval_panel(axA, PANEL_A, 95, "A  Persist under control (T3; 95% intervals)")
     axA.set_xlim(-0.02, 0.30)
-    interval_panel(axB, PANEL_B, 90, "B  No change in compactness (T4; 90% intervals)")
+    interval_panel(axB, PANEL_B, 90, "B  Compactness: equivalence test (T4; 90% intervals)")
     axB.axvspan(-0.05, 0.05, color="#CCCCCC", alpha=0.55, zorder=0, lw=0)
     axB.text(0.0, 2.52, "equivalence band ±0.05", ha="center", va="bottom", fontsize=7, color=MID)
     axB.set_xlim(-0.11, 0.11); axB.set_ylim(-0.6, 2.95)
@@ -158,7 +163,7 @@ def fig2():
     axC.set_yticks(range(3)); axC.set_yticklabels([LABELS[q] for q in PANEL_C][::-1])
     axC.set_ylim(-0.6, 2.6); axC.set_xlim(-0.26, 0.38)
     axC.axvline(0, color=DARK, lw=0.8, ls="--", zorder=0)
-    axC.set_title("C  Mostly ancestry (T2; naive vs within-family, no intervals)", loc="left",
+    axC.set_title("C  Shrink under ancestry control (T2; naive vs within-family, no intervals)", loc="left",
                   fontsize=9, fontweight="bold")
     axC.set_xlabel(XLAB); axC.tick_params(axis="y", length=0)
     for s in ("top", "right"):
@@ -167,7 +172,7 @@ def fig2():
 
     h1 = [Line2D([], [], color=col[s], marker=mk[s], lw=1.8, ms=5.5, label=lab) for s, lab in
           (("exploratory", "Exploratory (11 families)"), ("confirmatory", "Confirmatory (57 families)"),
-           ("tree", "Tree-based, with GC (68 families)"))]
+           ("tree", "Tree-based, with GC (68 families); thin line = species-level interval"))]
     h2 = [Line2D([], [], color="white", marker="o", mec=DARK, mew=1.4, lw=0, ms=6, label="Panel C: naive slope (L1)"),
           Line2D([], [], color=DARK, marker="o", lw=0, ms=6, label="Panel C: within family (L4)")]
     fig.legend(handles=h1 + h2, loc="lower center", ncol=2, frameon=False, fontsize=7.5,
@@ -180,17 +185,21 @@ def fig2():
 def fig3():
     # Values from `tree.py --selftest`: 300 simulated traits drifting along the real tree
     # (260 tips), no temperature effect; false-alarm rate at the 5% level.
-    rates = {"Ordinary\nregression": 0.55, "Tree-based\nmodel": 0.037}
+    st = pd.read_csv(os.path.join(HERE, "data", "tree_selftest.csv")).set_index("method")
+    names = {"ordinary regression": "Ordinary\nregression", "tree-based": "Tree-based\nmodel"}
+    rates = {names[m]: st.loc[m, "rate"] for m in names}
+    err = [[st.loc[m, "rate"] - st.loc[m, "lo95"] for m in names], [st.loc[m, "hi95"] - st.loc[m, "rate"] for m in names]]
     fig, ax = plt.subplots(figsize=(90 * MM, 80 * MM))
-    bars = ax.bar(list(rates), list(rates.values()), width=0.55, color=[MID, ACCENT])
+    bars = ax.bar(list(rates), list(rates.values()), width=0.55, color=[MID, ACCENT], yerr=err,
+                  error_kw=dict(ecolor=DARK, lw=1, capsize=3))
     ax.axhline(0.05, color=DARK, ls="--", lw=1.1)
     ax.text(0.5, 0.06, "nominal 0.05", ha="center", va="bottom", fontsize=7.5, color=DARK)
     for b, v in zip(bars, rates.values()):
-        ax.text(b.get_x() + b.get_width() / 2, v + 0.015, f"{v:.3g}", ha="center", va="bottom",
+        ax.text(b.get_x() + b.get_width() / 2, v + 0.075, f"{v:.2g}", ha="center", va="bottom",
                 fontsize=9, fontweight="bold")
-    ax.set_ylim(0, 0.68)
+    ax.set_ylim(0, 0.72)
     ax.set_ylabel("false-alarm rate at the 5% level")
-    ax.set_title("No true temperature effect\n(300 simulations, 260 tips)", fontsize=8.5)
+    ax.set_title(f"No true temperature effect\n({int(st.simulations.iloc[0])} simulations, {int(st.tips.iloc[0])} tips; bars: exact 95% intervals)", fontsize=8)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     save(fig, "paper1_fig3_selftest")

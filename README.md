@@ -1,10 +1,38 @@
-# Protein flexibility and growth temperature across bacteria
+# Which protein signatures of thermal adaptation survive control for shared ancestry?
 
-**Question.** Does the backbone flexibility of a protein family track the growth temperature of the organism it comes from, across bacteria? The corresponding-states hypothesis predicts that thermal motion at each organism's own growth temperature is roughly constant, so a flexibility measure should fall as 1/T on a log-log plot (slope -1). If the protein's stiffness does not adapt at all, the slope is 0. The analysis fits that slope, using structure-based elastic network models on AlphaFold models, and checks it against phylogeny-controlled comparisons.
+Code and result tables for a three-stage study of bacterial proteins (AlphaFold models, growth temperatures from Engqvist 2018):
+
+1. **Exploratory:** 11 protein families, 17 signatures, four levels of ancestry control.
+2. **Preregistered confirmatory:** 12 tests on 57 held-out families. Plan: `research/PREREGISTRATION.md` (commit 7ad7aee; amendment 717be73; results 877bc23).
+3. **Tree-based sensitivity analysis:** generalised least squares with Pagel's lambda on the GTDB tree, with and without genome GC content, 68 families (plan: Addendum A, commit 74f1a11).
+
+The project began as a test of protein flexibility against growth temperature. That measure failed its positive control (`research/POSITIVE_CONTROL.md`), so no conclusion about flexibility is drawn; the older flexibility scripts are kept and described below.
 
 **Status: work in progress, not peer reviewed.**
 
 Analysis code was written with the assistance of Claude (Anthropic) under the author's direction.
+
+## Paper 1 pipeline (run from `research/`, in this order)
+
+Python 3.9.6; install with `pip install -r requirements.txt`. The result tables in `research/data/` and `research/supplement/` are committed, so steps 1 to 3 (downloads, several GB) are only needed to rebuild from nothing.
+
+| Step | Command | Output |
+|---|---|---|
+| 1 | `python fetch_data.py` | growth-temperature table |
+| 2 | `python pilot.py GENE` (once per family) then `python signatures.py` | exploratory families and signatures |
+| 3 | `python scale.py GENE ...` | held-out families (order in `data/scale_order.txt`) |
+| 4 | `python confirm.py exploratory` (code test), `python confirm.py confirmatory` | `data/confirm_*` tables: the 12 primary tests |
+| 5 | `python fix_p_floor.py` | applies the corrected P floor to tables written before the fix (not needed after a fresh step 4) |
+| 6 | `python secondary.py lopo`, `python secondary.py sasa` | leave-one-phylum-out, apolar surface |
+| 7 | `python gtdb_map.py`, `python tree.py --selftest`, `python tree.py` | species-to-tip map, self-test, tree results (needs GTDB release 232 files in `data/gtdb/`) |
+| 8 | `python tree_cluster.py` | species-level intervals |
+| 9 | `python referee_checks.py`, `python salt_bridge_his.py` | post hoc checks |
+| 10 | `python paper1_supplement.py`, `python paper1_figures.py` | supplementary tables S1 to S9, figures |
+| Tests | `python tests/test_stats.py` | 14 unit tests of the statistics and the tree cache |
+
+Two errors were found after the confirmatory run and fixed in commit e795070 (a P-value floor, and a tree cache that dropped 56 of 480 tips). No conclusion changed; details are in the paper.
+
+The rest of this page describes the earlier flexibility pilot.
 
 ## Before you start
 

@@ -36,12 +36,20 @@ SETS = {"exploratory": CF.EXPLORATORY,
 
 
 # ------------------------------------------------------------------ tree
+def _check_tips(tree, need):
+    """Stop if any requested tip (a text label) is absent from the tree: never drop tips silently."""
+    have = {lf.taxon.label for lf in tree.leaf_nodes()}
+    missing = sorted(t for t in need if isinstance(t, str) and t not in have)
+    if missing:
+        raise ValueError(f"{len(missing)} requested tips are not in the tree, e.g. {missing[:5]}")
+
+
 def shared_path_matrix(tips_needed):
     """Return (labels, C): C[i, j] = branch length shared by tips i and j from the root."""
     import dendropy
     pruned = os.path.join(DATA, "gtdb_pruned.tree")
     asked_file = os.path.join(DATA, "gtdb_pruned_requested.txt")
-    need = set(tips_needed)
+    need = {t for t in tips_needed if isinstance(t, str)}
     tree = None
     # The cache is valid only if it was pruned for a set of tips that covers this request.
     # (Before 2026-12-02 (evening) any existing cache was reused, which silently dropped tips.)
@@ -51,8 +59,10 @@ def shared_path_matrix(tips_needed):
         with gzip.open(os.path.join(DATA, "gtdb", "bac120.tree.gz"), "rt") as fh:
             tree = dendropy.Tree.get(file=fh, schema="newick", preserve_underscores=True)
         tree.retain_taxa_with_labels(need)
+        _check_tips(tree, need)   # before the cache is written, so a bad request cannot poison it
         tree.write(path=pruned, schema="newick", unquoted_underscores=True)
         open(asked_file, "w").write("\n".join(sorted(need)))
+    _check_tips(tree, need)
     leaves = tree.leaf_nodes()
     labels = [lf.taxon.label for lf in leaves]
     idx = {lab: i for i, lab in enumerate(labels)}

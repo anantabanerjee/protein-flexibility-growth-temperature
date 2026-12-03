@@ -212,6 +212,39 @@ def test_fit_pooled_cluster_draws():
     assert np.all(np.isfinite(D2))
 
 
+
+# ------------------------------------------------------------------ pruned-tree cache
+def test_tree_cache_never_drops_tips():
+    """Regression for the 2026-12-02 bug: a cache pruned for few tips was reused for more."""
+    import gzip
+    import tempfile
+    old = TR.DATA
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "gtdb"))
+        with gzip.open(os.path.join(d, "gtdb", "bac120.tree.gz"), "wt") as fh:
+            fh.write("((a_1:1,b_1:1):1,((c_1:1,d_1:1):1,e_1:2):1);")
+        TR.DATA = d
+        try:
+            lab, C = TR.shared_path_matrix({"a_1", "b_1"})
+            assert sorted(lab) == ["a_1", "b_1"]
+            lab, C = TR.shared_path_matrix({"a_1", "b_1", "c_1", "d_1"})   # larger request: must rebuild
+            assert sorted(lab) == ["a_1", "b_1", "c_1", "d_1"]
+            i = {x: k for k, x in enumerate(lab)}
+            assert close(C[i["c_1"], i["d_1"]], 2.0) and close(C[i["a_1"], i["c_1"]], 0.0)
+            assert close(C[i["a_1"], i["a_1"]], 2.0) and close(C[i["c_1"], i["c_1"]], 3.0)
+            lab, C = TR.shared_path_matrix({"a_1", "c_1"})                 # subset: cache reused, tips present
+            assert {"a_1", "c_1"} <= set(lab)
+            before = open(os.path.join(d, "gtdb_pruned.tree")).read()
+            try:
+                TR.shared_path_matrix({"a_1", "zz_9"})                     # unknown tip: must stop
+                raise AssertionError("missing tip was not reported")
+            except ValueError:
+                pass
+            assert open(os.path.join(d, "gtdb_pruned.tree")).read() == before   # cache not poisoned
+        finally:
+            TR.DATA = old
+
+
 ALL = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 
 if __name__ == "__main__":

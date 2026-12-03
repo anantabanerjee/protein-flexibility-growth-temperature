@@ -1,0 +1,9 @@
+set,model,k,est,lo95,hi95,I2,median_lambda
+confirmatory,salt_bridges_per100,57,0.13632,0.1118,0.16083,30.578,0.85
+confirmatory,salt_bridges_per100 | charged fraction,57,0.064367,0.044374,0.08436,27.313,0.75
+confirmatory,mean_plddt_all_residues,57,0.031348,0.011992,0.050705,22.981,0.95
+confirmatory,fraction_residues_kept,57,0.020434,0.0010628,0.039805,28.778,1
+all,salt_bridges_per100,68,0.13101,0.1089,0.15312,30.141,0.85
+all,salt_bridges_per100 | charged fraction,68,0.063049,0.045348,0.080751,23.156,0.75
+all,mean_plddt_all_residues,57,0.031348,0.011992,0.050705,22.981,0.95
+all,fraction_residues_kept,57,0.020434,0.0010628,0.039805,28.778,1

@@ -11,6 +11,9 @@ lopo: every phylum present in at least 40 confirmatory families is removed in tu
 sasa: apolar fraction of solvent-accessible surface (signatures.apolar_sasa_fraction) for
   every protein in the two feature tables, then the four ancestry levels.
   Outputs: data/secondary_sasa_proteins.csv, data/secondary_sasa.csv
+sasa_tree: the same signature under the tree model of tree.py (Pagel's lambda; version A
+  without and B with genome GC). Added after the sasa result was seen, so it is post hoc.
+  Outputs: data/secondary_sasa_tree_families.csv, data/secondary_sasa_tree.csv
 """
 import os
 import sys
@@ -182,5 +185,57 @@ def sasa():
     print(out[out.gene == "POOLED"].round(4).to_string(index=False))
 
 
+def sasa_tree():
+    import tree as T
+    s = "apolar_sasa_frac"
+    val = pd.read_csv(os.path.join(DATA, "secondary_sasa_proteins.csv")).set_index("acc")[s]
+    smap = pd.read_csv(os.path.join(DATA, "gtdb_species_map.csv"))
+    need = set()
+    for k in T.SETS:
+        t = pd.read_csv(os.path.join(DATA, f"confirm_{k}_signatures.csv"))
+        need |= set(smap[smap.taxid.isin(t[t.domain == "Bacteria"].taxid)].tip)
+    labels, C = T.shared_path_matrix(need)
+    pos = {lab: i for i, lab in enumerate(labels)}
+    rows = []
+    for setname, genes in T.SETS.items():
+        table = pd.read_csv(os.path.join(DATA, f"confirm_{setname}_signatures.csv"))
+        table = table.assign(**{s: table.acc.map(val)})
+        for g in genes:
+            if not os.path.exists(os.path.join(DATA, f"pilot_{g}.csv")):
+                continue
+            pil, _ = A.load(g, DATA)
+            ref_n = pil[pil.domain == "Bacteria"].n.median()
+            fam = zscore(table[table.gene == g].reset_index(drop=True).copy(), [s])
+            fam = fam[(fam.domain == "Bacteria") & ((fam.n - ref_n).abs() / ref_n <= S.LEN_TOL)]
+            fam = fam.assign(x=fam.ogt / 10.0, lnN=np.log(fam.n))
+            fam = fam.merge(smap[["taxid", "tip", "gc"]], on="taxid", how="inner")
+            df = fam.groupby("tip")[["z_" + s, "x", "lnN", "gc"]].mean().reset_index()
+            df = df[df.tip.isin(pos) & np.isfinite(df["z_" + s]) & np.isfinite(df.gc)].reset_index(drop=True)
+            if len(df) < T.MIN_TIPS:
+                continue
+            ii = [pos[t] for t in df.tip]
+            Cq = T.to_correlation(C[np.ix_(ii, ii)])
+            base = [np.ones(len(df)), df.x.values, df.lnN.values]
+            for version, X in (("A", np.column_stack(base)), ("B", np.column_stack(base + [df.gc.values]))):
+                est, se, lam = T.pgls(df["z_" + s].values, X, Cq)
+                o_est, o_se, _ = T.pgls(df["z_" + s].values, X, Cq, lambdas=[0.0])
+                rows.append(dict(set=setname, gene=g, version=version, n_tips=len(df), est=est, se=se,
+                                 lam=lam, ols_est=o_est, ols_se=o_se))
+    fam = pd.DataFrame(rows)
+    fam.to_csv(os.path.join(DATA, "secondary_sasa_tree_families.csv"), index=False, float_format="%.6g")
+    out = []
+    for setname in ("exploratory", "confirmatory", "all"):
+        sub = fam if setname == "all" else fam[fam.set == setname]
+        for v, d in sub.groupby("version"):
+            d = d[np.isfinite(d.est) & np.isfinite(d.se) & (d.se > 0)]
+            p, po = PL.pool(d.est.values, d.se.values), PL.pool(d.ols_est.values, d.ols_se.values)
+            out.append(dict(set=setname, version=v, k=p["k"], est=p["mu"], lo95=p["lo_hk"], hi95=p["hi_hk"],
+                            I2=p["I2"], median_lambda=d.lam.median(), no_tree_est=po["mu"],
+                            no_tree_lo95=po["lo_hk"], no_tree_hi95=po["hi_hk"]))
+    out = pd.DataFrame(out)
+    out.to_csv(os.path.join(DATA, "secondary_sasa_tree.csv"), index=False, float_format="%.5g")
+    print(out.round(4).to_string(index=False))
+
+
 if __name__ == "__main__":
-    {"lopo": lopo, "sasa": sasa}[sys.argv[1]]()
+    {"lopo": lopo, "sasa": sasa, "sasa_tree": sasa_tree}[sys.argv[1]]()

@@ -60,10 +60,10 @@ def test_two_sided_p():
     d = np.arange(1.0, 11.0)
     assert close(CF.two_sided_p(d, 5.5), 1.0)
     assert close(CF.two_sided_p(d, 3.5), 0.6)         # min(.3, .7) * 2
-    assert close(CF.two_sided_p(d, 0.0), 1 / 11)      # floor 1/(len+1)
-    assert close(CF.two_sided_p(d, 100.0), 1 / 11)
+    assert close(CF.two_sided_p(d, 0.0), 2 / 11)      # floor 2/(len+1)
+    assert close(CF.two_sided_p(d, 100.0), 2 / 11)
     dn = np.concatenate([d, [np.nan, np.nan]])
-    assert close(CF.two_sided_p(dn, 0.0), 1 / 11)     # NaN dropped before the floor
+    assert close(CF.two_sided_p(dn, 0.0), 2 / 11)     # NaN dropped before the floor
 
 
 def test_tost_p():

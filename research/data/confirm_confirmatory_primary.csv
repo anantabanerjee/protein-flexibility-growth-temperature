@@ -1,13 +1,13 @@
 test,quantity,claim,est,lo,hi,interval,p,criterion,L1,L4,p_holm,fam_lo,fam_hi,family_criterion,confirmed,k_families
-T1a,flex_slope,slope differs from -1,-0.039522,-0.076129,-0.00042052,95%,0.00019996,True,,,0.0023995,-0.07233,-0.006714,True,True,57
+T1a,flex_slope,slope differs from -1,-0.039522,-0.076129,-0.00042052,95%,0.00039992,True,,,0.0039992,-0.07233,-0.006714,True,True,57
 T1b,flex_slope,slope within +/-0.25 of 0,-0.039522,-0.069977,-0.0061154,90%,0.00019996,True,,,0.0023995,-0.066913,-0.01213,True,True,57
-T2,frac_charged,naive minus within-family effect > 0,0.28525,0.19515,0.35373,95%,0.0004,True,0.30795,0.022702,0.0028,0.24104,0.32765,True,True,57
-T2,ek_qh,naive minus within-family effect > 0,0.3315,0.23418,0.41298,95%,0.00019996,True,0.32323,-0.0082742,0.0023995,0.25473,0.41664,True,True,57
+T2,frac_charged,naive minus within-family effect > 0,0.28525,0.19515,0.35373,95%,0.0004,True,0.30795,0.022702,0.0039992,0.24104,0.32765,True,True,57
+T2,ek_qh,naive minus within-family effect > 0,0.3315,0.23418,0.41298,95%,0.00039992,True,0.32323,-0.0082742,0.0039992,0.25473,0.41664,True,True,57
 T2,frac_ala,naive minus within-family effect > 0,0.2725,0.16179,0.35736,95%,0.0008,True,-0.19282,0.079675,0.004,0.16406,0.31237,True,True,57
-T3,ivywrel,within-family slope > 0,0.12691,0.076284,0.17653,95%,0.00019996,True,,,0.0023995,0.099102,0.15472,True,True,57
+T3,ivywrel,within-family slope > 0,0.12691,0.076284,0.17653,95%,0.00039992,True,,,0.0039992,0.099102,0.15472,True,True,57
 T3,cvp_bias,within-family slope > 0,0.11478,0.049471,0.18799,95%,0.0028,True,,,0.0084,0.084945,0.14461,True,True,57
 T3,frac_pro,within-family slope > 0,0.097848,0.0082068,0.15021,95%,0.0376,True,,,0.0376,0.058911,0.13679,True,True,57
 T3,salt_bridges_per100,within-family slope > 0,0.090395,0.041239,0.15193,95%,0.0012,True,,,0.0048,0.047257,0.13353,True,True,57
 T4,contacts_per_res,within-family slope within +/-0.05 of 0,0.0062411,-0.024071,0.031358,90%,0.0056,True,,,0.0112,-0.012799,0.025281,True,True,57
 T4,rg_over_n13,within-family slope within +/-0.05 of 0,-0.0033157,-0.0089496,0.0037421,90%,0.0002,True,,,0.0023995,-0.012447,0.0058156,True,True,57
-T4,rel_contact_order,within-family slope within +/-0.05 of 0,0.01087,-0.003551,0.02279,90%,0.0006,True,,,0.0036,-0.0062769,0.028017,True,True,57
+T4,rel_contact_order,within-family slope within +/-0.05 of 0,0.01087,-0.003551,0.02279,90%,0.0006,True,,,0.0039992,-0.0062769,0.028017,True,True,57

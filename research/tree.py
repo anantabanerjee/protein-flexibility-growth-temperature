@@ -40,13 +40,19 @@ def shared_path_matrix(tips_needed):
     """Return (labels, C): C[i, j] = branch length shared by tips i and j from the root."""
     import dendropy
     pruned = os.path.join(DATA, "gtdb_pruned.tree")
-    if os.path.exists(pruned):
+    asked_file = os.path.join(DATA, "gtdb_pruned_requested.txt")
+    need = set(tips_needed)
+    tree = None
+    # The cache is valid only if it was pruned for a set of tips that covers this request.
+    # (Before 2026-12-03 any existing cache was reused, which silently dropped tips.)
+    if os.path.exists(pruned) and os.path.exists(asked_file) and need <= set(open(asked_file).read().split("\n")):
         tree = dendropy.Tree.get(path=pruned, schema="newick", preserve_underscores=True)
-    else:
+    if tree is None:
         with gzip.open(os.path.join(DATA, "gtdb", "bac120.tree.gz"), "rt") as fh:
             tree = dendropy.Tree.get(file=fh, schema="newick", preserve_underscores=True)
-        tree.retain_taxa_with_labels(set(tips_needed))
+        tree.retain_taxa_with_labels(need)
         tree.write(path=pruned, schema="newick", unquoted_underscores=True)
+        open(asked_file, "w").write("\n".join(sorted(need)))
     leaves = tree.leaf_nodes()
     labels = [lf.taxon.label for lf in leaves]
     idx = {lab: i for i, lab in enumerate(labels)}

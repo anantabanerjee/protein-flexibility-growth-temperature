@@ -31,3 +31,32 @@ The same code as the paper (`pilot.gnm`, C-alpha, 7.3 Å, pLDDT filter) applied 
 - Detects: the flexibility result stays in the paper, with this correlation quoted as the measure's demonstrated sensitivity.
 - Fails to detect: the flexibility result is reported as uninformative with this instrument, the section is cut to a short paragraph, and the title and abstract rest on the signature results only.
 - Inconclusive: said so in the paper; a second control is sought (thermophile and mesophile pairs with experimentally measured rigidity differences and crystal structures in the PDB).
+
+---
+
+# Control B: pairs with experimentally measured rigidity differences
+
+Added 2026-12-02. The control above (Kontopoulos simulations) could not be run: Figshare refused automated download and the PI chose to use a different control. It remains the better test and can still be run if the two files are obtained. Control B was planned before the list of pairs was compiled and before any structure was analysed.
+
+## In plain words
+For a small number of protein pairs, one from a heat-loving organism and its relative from a moderate one, experimenters have measured directly which of the two is stiffer at the same temperature (for example by watching how fast hydrogen atoms swap with the surrounding water, or by neutron scattering). These are real measurements, not simulations. For each pair we ask our measure which protein it thinks is stiffer and count how often it agrees with the experiment.
+
+How this can fail as a test: there are only a handful of such pairs; experiments measure flexibility on different time scales and sometimes disagree with each other; crystal structures may contain ligands or differ in assembly state; and our measure sees one chain only.
+
+## Pairs
+Compiled by a literature worker under a written brief: homologous proteins from organisms of different growth temperature, flexibility measured experimentally at a common temperature (hydrogen exchange, neutron scattering, NMR relaxation, quenching, proteolysis), experimental structures of both in the PDB. A pair enters the test only if (i) the direction of the measured difference is stated in a paper read in full, or quoted from its abstract, (ii) the direction is unambiguous (pairs reported as "no clear difference" or "region-dependent" are listed but not scored), and (iii) both PDB entries are verified against the RCSB record. The inclusion decisions are made and written down before any compliance value is computed.
+
+## Our measure
+`pilot.gnm` (C-alpha, 7.3 Å cutoff), compliance = mean diagonal of the pseudo-inverse, on one chain of each crystal structure (the first protein chain; all modelled residues, no pLDDT filter since these are experimental structures). Because compliance depends on chain length, the prediction for a pair is made on the length-adjusted value: ln(compliance) minus b × ln(length), with b taken from the pooled within-family regression of ln(compliance) on ln(length) in our 68 families (estimated before the pairs are scored). Our measure "calls" the protein with the higher adjusted compliance the more flexible one.
+
+## Test, fixed in advance
+- Statistic: the number of scored pairs where our call matches the experiment.
+- One-sided exact binomial test against 50% (chance).
+- **Detects** if p ≤ 0.05.
+- **Fails to detect** if agreement is 50% or lower with at least 8 scored pairs.
+- Otherwise **inconclusive**. With fewer than 5 scored pairs the control is declared uninformative, whatever the count.
+- Reported alongside, without a rule: the same count on AlphaFold models of the same proteins, and the raw (not length-adjusted) call.
+
+## Consequences, fixed in advance
+- Detects: the flexibility result stays, with this agreement quoted as the evidence of sensitivity and its small sample size stated.
+- Fails to detect, inconclusive or uninformative: the flexibility result is reported as uninterpretable for lack of a demonstrated instrument, the section is cut to a short paragraph, and the title and abstract rest on the signature results. (Stricter than for the first control, because a small test that does not clearly pass gives no positive evidence.)

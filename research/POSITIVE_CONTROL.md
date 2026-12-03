@@ -60,3 +60,24 @@ Compiled by a literature worker under a written brief: homologous proteins from 
 ## Consequences, fixed in advance
 - Detects: the flexibility result stays, with this agreement quoted as the evidence of sensitivity and its small sample size stated.
 - Fails to detect, inconclusive or uninformative: the flexibility result is reported as uninterpretable for lack of a demonstrated instrument, the section is cut to a short paragraph, and the title and abstract rest on the signature results. (Stricter than for the first control, because a small test that does not clearly pass gives no positive evidence.)
+
+## Control B: inclusion decisions and verdict (2026-12-02; no compliance value was computed)
+
+A literature worker compiled nine candidate pairs (worker-reported; PDB entries checked against RCSB by the worker). Applying the inclusion rule above:
+
+| Pair | Measured result at a common temperature | Source status | Decision |
+|---|---|---|---|
+| 3-isopropylmalate dehydrogenase, *T. thermophilus* vs *E. coli* (H/D exchange, 25 °C; Závodszky 1998) | Thermophile more rigid | Full text | **Scored** |
+| Dihydrofolate reductase, *G. stearothermophilus* vs *E. coli* (neutron scattering; Meinhold 2008) | Thermophile slightly more flexible | Full text | Not scored: the same pair shows no clear global difference by hydrogen exchange (Oyeyemi 2011, full text), so the direction is not unambiguous |
+| Rubredoxin, *P. furiosus* vs *P. glacialis* (iron-site motion; Jenney 2024) | No difference | Full text | Not scored: null result; method outside the accepted list |
+| Rubredoxin, *P. furiosus* vs *C. pasteurianum* (amide exchange; Hernández 2001) | Region-dependent | Abstract only | Not scored |
+| Alpha-amylase, *B. licheniformis* vs *B. amyloliquefaciens* (neutron, H/D; Fitter 2001) | Thermostable enzyme more flexible | Abstract only | Not scored: both organisms are mesophiles |
+| Alcohol dehydrogenase, *Moraxella* vs *G. stearothermophilus* (H/D exchange; Liang 2004) | Region-dependent | Abstract only | Not scored |
+| Ribonuclease H, *T. thermophilus* vs *E. coli* (NMR relaxation; Butterwick 2004) | Mixed | Abstract only | Not scored: measured at different temperatures |
+| Adenylate kinase, *A. aeolicus* vs *E. coli* (NMR; Wolf-Watz 2004) | Slower lid opening in the hyperthermophile | Abstract only | Not scored: a rate, not a flexibility measure |
+
+**Scored pairs: 1. The rule requires at least 5, so Control B is uninformative.** No structure was analysed, because no count from one pair could change the verdict.
+
+**Consequence, as fixed in advance:** the flexibility result is reported as uninterpretable for lack of a demonstrated instrument; the section is cut to a short paragraph; title and abstract rest on the signature results. This can be revisited if the simulation-based control (top of this file) is run.
+
+**A finding in its own right (interpretation, from worker-reported reading).** The experimental literature does not show a consistent "the thermophile is stiffer at a common temperature" pattern. Of the pairs with a stated global direction, one supports it (isopropylmalate dehydrogenase), two point the other way (dihydrofolate reductase by neutron scattering; alpha-amylase), and the rest are mixed, null or region-dependent. The textbook example is one enzyme pair measured by one method. This belongs in the paper's introduction and discussion, with each paper's reading status marked.

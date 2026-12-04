@@ -344,14 +344,14 @@ def step_analyze():
     add("s8_compression", "Spearman dg with mean pLDDT, within species", partial_within(d, "dg_raw", "mean_plddt", ["Length"]))
     gt = pd.read_csv(os.path.join(DATA, "meltome_species.csv"))
     gt = gt[gt.condition == "Meltome/TPP"].set_index("species").growth_temp_C.to_dict()
-    d["gt"] = d.species.map(gt).astype(float)
+    d["growth_t"] = d.species.map(gt).astype(float)
     pairs = []
     for cl, x in d.groupby("cluster"):
         x = x.reset_index(drop=True)
         for i in range(len(x)):
             for j in range(i + 1, len(x)):
-                lo_, hi_ = (x.iloc[i], x.iloc[j]) if x.gt[i] < x.gt[j] else (x.iloc[j], x.iloc[i])
-                if hi_.gt - lo_.gt >= 10:
+                lo_, hi_ = (x.iloc[i], x.iloc[j]) if x.growth_t[i] < x.growth_t[j] else (x.iloc[j], x.iloc[i])
+                if hi_.growth_t - lo_.growth_t >= 10:
                     pairs.append(dict(cluster=cl, pred=hi_.dg_raw > lo_.dg_raw, comp=hi_.ivywrel > lo_.ivywrel))
     pr = pd.DataFrame(pairs)
     ncl = pr.cluster.nunique() if len(pr) else 0

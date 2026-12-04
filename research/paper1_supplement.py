@@ -28,7 +28,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 OUT = os.path.join(HERE, "supplement")
 HOT = 50.0
-PHYLA = {1239: "Firmicutes", 200918: "Thermotogae", 1224: "Proteobacteria"}
+# NCBI phylum names, checked against lineage_text in temperature_data.tsv (2026-12-04).
+PHYLA = {1090: "Chlorobi", 1117: "Cyanobacteria", 1224: "Proteobacteria", 1239: "Firmicutes",
+         1297: "Deinococcus-Thermus", 200795: "Chloroflexi", 200918: "Thermotogae", 201174: "Actinobacteria",
+         203691: "Spirochaetes", 544448: "Tenericutes", 976: "Bacteroidetes"}
 
 
 def rd(name):
@@ -47,11 +50,18 @@ def main():
     for k, t in tabs.items():
         for g, d in t.groupby("gene"):
             sp = d.drop_duplicates("taxid")
+            b = d[d.domain == "Bacteria"]
+            ref = b.n.median()
+            b = b[(b.n - ref).abs() <= 0.15 * ref]  # the length filter of levels L2 to L4
             rows.append(dict(set=k, gene=g, proteins=len(d), bacterial_proteins=int((d.domain == "Bacteria").sum()),
                              species=len(sp), hot_species=int((sp.ogt >= HOT).sum()),
+                             hot_bacterial_species=int(b[b.ogt >= HOT].taxid.nunique()),
                              median_kept_length=float(d.n.median()), analysed=g in used[k]))
     s1 = pd.DataFrame(rows)
-    notes["S1_families"] = "One row per protein family and set. analysed = False for the three families skipped by the fixed inclusion rules."
+    notes["S1_families"] = ("One row per protein family and set. analysed = False for the three families skipped by the fixed "
+                            "inclusion rules. hot_species = species at or above 50 C, all domains, before any filter. "
+                            "hot_bacterial_species = bacterial species at or above 50 C after the length filter "
+                            "(the count used in the text).")
 
     both = pd.concat([t.assign(set=k) for k, t in tabs.items()])
     sp = both.groupby("taxid").agg(domain=("domain", "first"), phylum=("phylum", "first"), family=("family", "first"),
@@ -72,7 +82,7 @@ def main():
 
     s5 = pd.concat([rd(f"confirm_{k}_primary").assign(set=k) for k in tabs])
     s5 = s5[["set"] + [c for c in s5.columns if c != "set"]]
-    notes["S5_primary_tests"] = "The 12 preregistered tests. lo, hi = species-cluster bootstrap interval (level in the interval column); fam_lo, fam_hi = across-family interval; p_holm = Holm-adjusted P after the P-floor correction. The exploratory rows are a descriptive dry run with 200 draws."
+    notes["S5_primary_tests"] = "The 12 pre-specified tests (plan committed in the author's repository, not an external registry). P is two-sided for T1a, T2 and T3 and the equivalence (TOST) P for T1b and T4. lo, hi = species-cluster bootstrap interval (level in the interval column); fam_lo, fam_hi = across-family interval; p_holm = Holm-adjusted P after the P-floor correction. The exploratory rows are a descriptive dry run with 200 draws."
 
     s6 = tree_fam
     notes["S6_tree_family_fits"] = "Per-family phylogenetic GLS. version A = no GC, B = with genome GC. lam = fitted Pagel's lambda; ols_* = same data with lambda 0."
@@ -85,8 +95,12 @@ def main():
     notes["S7_tree_pooled"] = "Pooled tree-model slopes with across-family (Hartung-Knapp) intervals; species_* and se_species = delete-half jackknife over species (68 families, version B only)."
 
     s8 = rd("secondary_lopo")
-    s8.insert(1, "phylum_name", s8.dropped.map(PHYLA).fillna(""))
-    notes["S8_leave_one_phylum_out"] = "144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met."
+    s8.insert(1, "phylum_name", pd.to_numeric(s8.dropped, errors="coerce").map(PHYLA).fillna(""))
+    notes["S8_leave_one_phylum_out"] = ("144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. "
+                                        "dropped = NCBI taxid of the phylum removed; phylum_name = its NCBI name. k = families "
+                                        "left for that test, which differs by test because a family needs at least 30 Bacteria "
+                                        "for that quantity. criterion = whether the across-family criterion of that primary "
+                                        "test was still met.")
 
     s9 = pd.concat([
         rd("secondary_sasa").query("gene == 'POOLED'").assign(check="apolar surface, levels L1-L4")
@@ -95,8 +109,10 @@ def main():
             ["check", "set", "model", "k", "est", "lo95", "hi95"]],
         rd("salt_bridge_his").assign(check=lambda d: "salt bridges, " + d.variant.str.replace("_", " "))
         .rename(columns={"level": "model"})[["check", "set", "model", "k", "est", "lo95", "hi95"]],
-        rd("referee_tree").assign(check="tree model with GC").rename(columns={"model": "model"})[
-            ["check", "set", "model", "k", "est", "lo95", "hi95"]],
+        # model confidence was computed for the confirmatory families only; referee_checks.py also wrote
+        # those two rows under set "all" (k = 57), so the duplicates are dropped here
+        rd("referee_tree").query("not (set == 'all' and model in ['mean_plddt_all_residues', 'fraction_residues_kept'])")
+        .assign(check="tree model with GC")[["check", "set", "model", "k", "est", "lo95", "hi95"]],
     ])
     notes["S9_post_hoc_checks"] = "All chosen after the main results were seen. Slopes in within-family SD per 10 C with Hartung-Knapp 95% intervals."
     s9b = rd("referee_counts")

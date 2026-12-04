@@ -35,5 +35,3 @@ tree model with GC,confirmatory,mean_plddt_all_residues,57,0.031348,0.011992,0.0
 tree model with GC,confirmatory,fraction_residues_kept,57,0.020434,0.0010628,0.039805
 tree model with GC,all,salt_bridges_per100,68,0.13101,0.1089,0.15312
 tree model with GC,all,salt_bridges_per100 | charged fraction,68,0.063049,0.045348,0.080751
-tree model with GC,all,mean_plddt_all_residues,57,0.031348,0.011992,0.050705
-tree model with GC,all,fraction_residues_kept,57,0.020434,0.0010628,0.039805

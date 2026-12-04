@@ -3,9 +3,9 @@
 Built by `paper1_supplement.py` from the result tables in `data/`; nothing is refitted.
 
 ## S1_families.csv (71 rows)
-One row per protein family and set. analysed = False for the three families skipped by the fixed inclusion rules.
+One row per protein family and set. analysed = False for the three families skipped by the fixed inclusion rules. hot_species = species at or above 50 C, all domains, before any filter. hot_bacterial_species = bacterial species at or above 50 C after the length filter (the count used in the text).
 
-Columns: set, gene, proteins, bacterial_proteins, species, hot_species, median_kept_length, analysed
+Columns: set, gene, proteins, bacterial_proteins, species, hot_species, hot_bacterial_species, median_kept_length, analysed
 
 ## S2_species.csv (584 rows)
 One row per species (NCBI taxid). Growth temperatures from Engqvist (2018). gtdb_* empty = not mapped to the GTDB tree.
@@ -23,7 +23,7 @@ Pooled slopes (DerSimonian-Laird mean; lo_hk, hi_hk = Hartung-Knapp 95% interval
 Columns: set, quantity, level, note, k, est, lo_hk, hi_hk, I2, p_hk_vs0, q_bh_nonprimary
 
 ## S5_primary_tests.csv (24 rows)
-The 12 preregistered tests. lo, hi = species-cluster bootstrap interval (level in the interval column); fam_lo, fam_hi = across-family interval; p_holm = Holm-adjusted P after the P-floor correction. The exploratory rows are a descriptive dry run with 200 draws.
+The 12 pre-specified tests (plan committed in the author's repository, not an external registry). P is two-sided for T1a, T2 and T3 and the equivalence (TOST) P for T1b and T4. lo, hi = species-cluster bootstrap interval (level in the interval column); fam_lo, fam_hi = across-family interval; p_holm = Holm-adjusted P after the P-floor correction. The exploratory rows are a descriptive dry run with 200 draws.
 
 Columns: set, test, quantity, claim, est, lo, hi, interval, p, criterion, L1, L4, p_holm, fam_lo, fam_hi, family_criterion, confirmed, k_families
 
@@ -38,11 +38,11 @@ Pooled tree-model slopes with across-family (Hartung-Knapp) intervals; species_*
 Columns: set, quantity, version, k, est, lo95, hi95, lo90, hi90, I2, median_lambda, no_tree_est, no_tree_lo95, no_tree_hi95, median_tips, se_species, half_sample_mean, species_lo95, species_hi95, species_lo90, species_hi90
 
 ## S8_leave_one_phylum_out.csv (144 rows)
-144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. dropped = NCBI taxid of the phylum removed (names given for the three discussed in the text). criterion = whether the across-family criterion of that primary test was still met.
+144 rows: the 132 checks (11 phyla x 12 tests) plus 12 baseline rows with dropped = none. dropped = NCBI taxid of the phylum removed; phylum_name = its NCBI name. k = families left for that test, which differs by test because a family needs at least 30 Bacteria for that quantity. criterion = whether the across-family criterion of that primary test was still met.
 
 Columns: dropped, phylum_name, proteins_removed, test, quantity, k, est, lo, hi, criterion
 
-## S9_post_hoc_checks.csv (38 rows)
+## S9_post_hoc_checks.csv (36 rows)
 All chosen after the main results were seen. Slopes in within-family SD per 10 C with Hartung-Knapp 95% intervals.
 
 Columns: check, set, model, k, est, lo95, hi95

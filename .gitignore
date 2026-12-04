@@ -60,3 +60,10 @@ research/data/gtdb/
 # third-party code archive (licence: AGPL; never redistribute from here)
 research/data/kontopoulos/
 research/PROJECT2_SCOUT.md
+
+# Third-party code, models and their environment (see research/external/README.md)
+research/external/
+research/paper1/*.pdf
+research/paper1/*.html
+research/paper1/build_pdf.py
+research/data/proteomes/

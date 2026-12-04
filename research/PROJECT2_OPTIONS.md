@@ -49,6 +49,16 @@ Lesson carried forward (interpretation): the program's reliable assets are exact
 - Stage 2: download the proteomes (after the PI approves the exact size) and compute the signatures.
 - Stage 3: the decomposition (PGLS), then the OU lag fits, then confirmation on the held-out clades.
 
+**Stage 0 results (2026-12-04, lead).**
+- **Toki's reference 30** is Lee et al. 2024, *ISME Commun*, doi 10.1093/ismeco/ycae163. **Read in full by the lead.** It is a short communication on two genera. It fits OU and jump models to growth temperature itself and compares Arg/(Arg+Lys) between clades. It fits no lag model of any signature. Its "prolonged genome-wide optimization" is a qualitative reading that G can test.
+- **Hu et al. 2022**, *BMC Genomics*, doi 10.1186/s12864-022-08353-7 (PubMed abstract checked by the lead). Phylogenetic comparative GC analysis on 681 bacteria and 155 archaea. The archaeal genomic GC correlation is not significant at n = 155.
+- **Bacteria**, counted with the existing taxid-to-GTDB map (GTDB release 232, bacterial tree only):
+  - 9,236 distinct GTDB tips have a growth temperature;
+  - **3,580 tips** remain after excluding 25, 28, 30 and 37 C, across 34 phyla;
+  - of those, 372 are at 50 C or above, 170 at 60 C or above, and 131 below 20 C. The exclusion removes mesophiles almost only.
+- **Archaea:** 438 in the table; 219 remain after the exclusion, 140 of them at 60 C or above. That is close to Hu's 155, so **Archaea stay exploratory**. Archaea also need the GTDB ar53 tree and metadata (GTDB is an allowed source, about 0.1 GB).
+- **Download estimate.** About 0.5 to 0.6 MB per compressed bacterial proteome, so roughly **2 GB for about 3,800 genomes**, or about 5 GB if the lab-default species are also fetched for the sensitivity analysis. Estimated from typical proteome sizes, not measured. Source: NCBI Datasets, by the GTDB representative accession.
+
 **Effort.** About 4 to 6 weeks. Downloads: roughly 3 to 6 GB compressed for 10,000 to 20,000 proteomes (a critic's estimate, unverified); probably less, since only genomes with a growth temperature are needed.
 
 **What could kill it.**
@@ -105,7 +115,7 @@ The changes are folded in above:
 
 The referee critic's main objection, that Toki 2026 already does the fast-shift test, came from its abstract. The full text shows Toki measures prediction *error* against shifts in growth temperature and leaves the lag itself untested. That gap is what G now targets.
 
-**Separate, urgent, paper 1.** Paper 1 used the same growth-temperature table. Lab-default values (48% of entries) add error to the temperature axis, and error on the predictor flattens a slope toward zero. Paper 1's headline is a near-zero slope. The effect is probably small, because the error is a few degrees against a range of about 10 to 100 C. Still, a referee could raise it. A sensitivity rerun of the main tests without species at 25, 28, 30 and 37 C should happen **before paper 1 is posted**. It is reversible, local and cheap, and it needs no new data.
+**Paper 1 (correction, 2026-12-04).** An earlier version of this memo said paper 1 had not checked lab-default temperatures. That was wrong. PREREGISTRATION section 7 pre-specified a secondary analysis excluding 28, 30 and 37 C, and the draft reports it: flexibility is unchanged (−0.043 against −0.040) and the four signatures stay positive. The only gap is 25 C, which was never excluded (3.7% of bacteria). The PI approved a post-hoc rerun with 25 C added (`sens_lab_defaults.py`; result in RESEARCH_LOG).
 
 ## What the PI is asked to decide
 1. Direction: G (recommended), R, T, or something else.

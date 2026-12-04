@@ -8,7 +8,8 @@ Stages, run in this order; each writes its own files and reads only what is stat
             -> data/G_selftest.csv, G_nulls_rep.csv, G_power.csv, G_placebo.csv.
   primary : confirmatory Q1, E1, E2; per-signature null sets; Holm over 10 tests
             -> data/G_primary_q1.csv, G_primary_q2.csv, G_leaveout.csv, G_sigcorr.csv.
-  test    : unit checks (Pagel fit against paper 1's tree.pgls; jump-process variance; E1 weights).
+  test    : unit checks (Pagel fit against paper 1's tree.pgls; Holm). Jump variance, lineage error and E1
+            weights were checked separately by the 2026-12-04 review (scratch script, not in this file).
 
 Usage: ../.venv/bin/python -W ignore g_analysis.py <stage>
 
@@ -36,6 +37,20 @@ Implementation choices not fixed by the plan (stated here, before any confirmato
   under the placebo's own generating model.
 - Power criteria use the real procedures (bootstrap, 500 draws) at alpha 0.05 and at 0.005 (the
   strictest Holm step for 10 tests), so the true power lies between the two.
+- Lineage-structured error uses the tree CORRELATION matrix (unit diagonal), so every tip's error SD is
+  exactly the stated value; strict Brownian motion would scale it with root-to-tip distance.
+- Break-even error uses the lineage-structured sets (no error, 2, 4, 6 C), percentiles made monotone by a
+  running maximum; outside that range it is flagged ("not exceeded" or "> 6 C").
+- Q2 power: data come from the OU model (exploratory E2 b, v) while the (ii)/(iv) thresholds come from
+  Pagel-model null sets (exploratory Q1 beta, lambda, s2). A limitation of the power estimate only; in
+  primary the observed data and their nulls share one model. Power E1 bootstraps use seed [5, 1].
+- load() drops tips whose signature is not finite (it reads finiteness only, never values); none were
+  non-finite in G_signatures.csv.
+- Rule 5 details (g_data): "under 50 residues" counts standard residues; "fewer than 1,000 proteins"
+  counts proteins kept after the stop and length filters.
+- The "underpowered" label (Q2 power at 4 h* below 50%) is applied from G_power.csv when reporting.
+- Code review 2026-12-04 (independent agent): leave-out slopes now use full-set z-scores; primary null
+  b_rel uses the same 0.01 lambda grid as the observed value.
 - After proteome exclusion (rule 5) the tree is re-pruned to the final tips (cache tag
   '<set>_final') and u and h* are recomputed on it.
 """
@@ -181,6 +196,8 @@ def neighbour_matrix(setname, labels, S):
             node = node.parent_node
         oth = np.array([j for j in below[node] if j != i])
         dist = d[i] + d[oth] - 2 * S[i, oth]
+        if (dist <= 1e-9).any():
+            neighbour_matrix.n_zero = getattr(neighbour_matrix, "n_zero", 0) + 1
         w = 1.0 / np.maximum(dist, 1e-9)
         rows += [i] * len(oth)
         cols += oth.tolist()
@@ -522,7 +539,7 @@ def stage_primary(m=200):
         z = lambda v: (v - v.mean()) / v.std(ddof=1)  # noqa: E731
         covs = np.column_stack([z(cov[keep, 0]), z(cov[keep, 1])])
         for s in SIGS:
-            _, f = q1_fit(pgs, zs(df[s].values[keep]), x[keep], covs)
+            _, f = q1_fit(pgs, ys[s][keep], x[keep], covs)   # full-set z-scale (review fix 2026-12-04)
             lo_rows.append(dict(sig=s, left_out=f"{kind}:{k}", n=int(keep.sum()), slope=f["beta"][1]))
         log(f"leave-out {kind} {k} done")
     lo_df = pd.DataFrame(lo_rows)
@@ -538,7 +555,7 @@ def stage_primary(m=200):
         ns = null_sets(pg, x, cov, f["beta"], f["lam"], f["s2"], "confirmatory", labels, scale, sx2, x0,
                        m, rng7, NULL_ALL)
         for k, (Y_, X_) in ns.items():
-            e1null[(s, k)] = e1_point_many(pg, Y_, X_, cov, Wn)
+            e1null[(s, k)] = e1_point_many(pg, Y_, X_, cov, Wn, grid=GRID01)
             if k in ("lin_4", "d"):
                 groups[f"{s}|{k}"] = (Y_, X_)
         log(f"E1 {s}: b_rel {e1obs[s][0]:.4f}, one-sided P {e1obs[s][1]:.4f}")
@@ -557,10 +574,17 @@ def stage_primary(m=200):
         # break-even: OGT error SD where the null 95th percentile of b_rel reaches the observed b_rel
         sd = np.array([0, 2, 4, 6])
         q95 = np.array([np.percentile(e1null[(s, k)], 95) for k in ["a", "lin_2", "lin_4", "lin_6"]])
-        be = np.interp(e1obs[s][0], q95, sd, left=0.0, right=np.inf) if np.all(np.diff(q95) > 0) else np.nan
+        q95m = np.maximum.accumulate(q95)          # Monte Carlo noise can break monotonicity
+        if e1obs[s][0] <= q95m[0]:
+            be, be_flag = np.nan, "not exceeded even with no error"
+        elif e1obs[s][0] > q95m[-1]:
+            be, be_flag = np.nan, "> 6 C (censored)"
+        else:
+            be, be_flag = float(np.interp(e1obs[s][0], q95m, sd)), "interpolated"
         q2.append(dict(sig=s, b_rel=e1obs[s][0], p_e1=e1obs[s][1], b_rel_null95_lin4=b95,
                        half=o.half, half_lo=o.lo, half_hi=o.hi, cens_lo=o.cens_lo, cens_hi=o.cens_hi,
                        e2_b=o.b, half_null95_lin4=h95c, half_null95_d=h95d, breakeven_sd=be,
+                       breakeven_flag=be_flag,
                        **{f"b_rel_null95_{k}": np.percentile(e1null[(s, k)], 95) for k in NULL_ALL}))
     q2 = pd.DataFrame(q2)
 

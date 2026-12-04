@@ -67,3 +67,5 @@ research/paper1/*.pdf
 research/paper1/*.html
 research/paper1/build_pdf.py
 research/data/proteomes/
+research/data/G_S_*.npy
+research/data/G_e2cache_*.npz

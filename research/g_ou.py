@@ -200,7 +200,7 @@ def profile(prepared, y, x, Wcov=None):
                 loglik=ll[k], b=b_hat, ll=ll)
 
 
-def profile_many(S, ys, xs, Wcov=None):
+def profile_many(S, ys, xs, Wcov=None, log_every=0):
     """Profile many data sets on one tree with alpha in the OUTER loop, so only one alpha's
     n x n matrices are held at a time (needed at n of about 2,600). ys, xs: arrays (m, n).
     Returns a list of dicts as profile()."""
@@ -208,6 +208,7 @@ def profile_many(S, ys, xs, Wcov=None):
     Cchol = None
     ll = np.full((m, len(HALF_GRID)), -np.inf)
     bhat = np.zeros((m, len(HALF_GRID)))
+    vhat = np.zeros((m, len(HALF_GRID)))
     fits = None
     for g, half in enumerate(HALF_GRID):
         P = Prepared(S, half, Cchol)
@@ -215,15 +216,17 @@ def profile_many(S, ys, xs, Wcov=None):
         if fits is None:
             fits = [bm_fit(xs[k], Cchol) for k in range(m)]
         for k in range(m):
-            ll[k, g], bhat[k, g], _ = fit_alpha(P, ys[k], xs[k], Wcov, *fits[k])
+            ll[k, g], bhat[k, g], vhat[k, g] = fit_alpha(P, ys[k], xs[k], Wcov, *fits[k])
         del P
+        if log_every and (g + 1) % log_every == 0:
+            print(f"  E2 grid {g + 1}/{len(HALF_GRID)}", flush=True)
     out = []
     for k in range(m):
         j = int(np.argmax(ll[k]))
         inside = ll[k] >= ll[k, j] - CHI
         out.append(dict(half=HALF_GRID[j], lo=HALF_GRID[inside].min(), hi=HALF_GRID[inside].max(),
                         cens_lo=bool(inside[0]), cens_hi=bool(inside[-1]), loglik=ll[k, j],
-                        b=bhat[k, j], ll=ll[k]))
+                        b=bhat[k, j], v=vhat[k, j], ll=ll[k]))
     return out
 
 

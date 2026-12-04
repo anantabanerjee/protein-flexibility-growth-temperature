@@ -4,8 +4,9 @@ Usage:
   ../.venv/bin/python g_data.py split      # exclusions 1-4, phylum-stratified order split -> data/G_split.csv
   ../.venv/bin/python g_data.py download   # NCBI Datasets protein FASTA, one request at a time (needs PI approval)
   ../.venv/bin/python g_data.py status     # counts per download status
+  ../.venv/bin/python g_data.py signatures # proteome QC (exclusion 5) and signatures -> data/G_counts.csv, data/G_signatures.csv
 
-The 'signatures' step is deliberately absent until PLAN_G.md and G_split.csv are committed.
+Signatures step added 2026-12-04 after PLAN_G.md v2 and G_split.csv were committed (66df3e9).
 """
 import io
 import json
@@ -151,6 +152,113 @@ def download(limit=None):
     pd.DataFrame(rows).to_csv(stat_path, index=False)
 
 
+AA = "ACDEFGHIKLMNPQRSTVWY"
+AMBIG = set("XBZJ")
+
+
+def parse_counts(path):
+    """Content rules of PLAN_G 3. Returns pooled counts (all kept proteins and those >= 100 aa),
+    per-protein count rows (for per-protein medians) and QC numbers."""
+    import gzip
+    idx = {a: i for i, a in enumerate(AA)}
+    pooled, pooled100 = np.zeros(20, np.int64), np.zeros(20, np.int64)
+    per = []
+    n_rec = n_stop = n_short = 0
+    amb = tot = 0
+    seq = []
+
+    def flush():
+        nonlocal n_rec, n_stop, n_short, amb, tot
+        if not seq:
+            return
+        q = "".join(seq).upper()
+        n_rec += 1
+        if q.endswith("*"):
+            q = q[:-1]
+        if "*" in q:
+            n_stop += 1
+            return
+        amb += sum(q.count(c) for c in AMBIG)
+        tot += len(q)
+        c = np.zeros(20, np.int64)
+        for a, k in zip(*np.unique(np.frombuffer(q.encode(), "S1"), return_counts=True)):
+            j = idx.get(a.decode())
+            if j is not None:
+                c[j] += k
+        if c.sum() < 50:
+            n_short += 1
+            return
+        pooled[:] += c
+        if c.sum() >= 100:
+            pooled100[:] += c
+        per.append(c)
+
+    with gzip.open(path, "rt") as fh:
+        for line in fh:
+            if line.startswith(">"):
+                flush()
+                seq = []
+            else:
+                seq.append(line.strip())
+        flush()
+    return pooled, pooled100, np.array(per), dict(n_records=n_rec, n_internal_stop=n_stop, n_short=n_short,
+                                                  frac_ambig=amb / max(tot, 1))
+
+
+def sigs_from_counts(c):
+    """The five signatures of PLAN_G 4 from a 20-vector (or rows of them), with their transforms."""
+    c = np.atleast_2d(c).astype(float)
+    f = {a: c[:, i] for i, a in enumerate(AA)}
+    n = c.sum(1)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        ivy = sum(f[a] for a in "IVYWREL") / n
+        chg = (f["D"] + f["E"] + f["K"] + f["R"]) / n
+        cvp = chg - (f["N"] + f["Q"] + f["S"] + f["T"]) / n
+        ekqh = np.log((f["E"] + f["K"]) / (f["Q"] + f["H"]))
+        rr = f["R"] / (f["R"] + f["K"])
+        rlogit = np.log(rr / (1 - rr))
+    return dict(ivywrel=ivy, cvp=cvp, log_ekqh=ekqh, logit_rratio=rlogit, charged=chg)
+
+
+def signatures():
+    sp = pd.read_csv(os.path.join(D, "G_split.csv"))
+    st = pd.read_csv(os.path.join(D, "G_download_status.csv"))
+    ok = set(st[st.status == "ok"].assembly)
+    rows, crow = [], []
+    for k, acc in enumerate(sp.assembly):
+        path = os.path.join(PROT, acc + ".faa.gz")
+        if acc not in ok or not os.path.exists(path):
+            continue
+        pooled, p100, per, qc = parse_counts(path)
+        n_kept = len(per)
+        excl = []
+        if n_kept < 1000:
+            excl.append("lt1000_proteins")
+        if qc["frac_ambig"] > 0.01:
+            excl.append("ambig_gt1pct")
+        if qc["n_internal_stop"] > 0.01 * max(qc["n_records"], 1):
+            excl.append("internal_stop_gt1pct")
+        r = dict(assembly=acc, n_kept=n_kept, excluded=";".join(excl), **qc)
+        for name, v in sigs_from_counts(pooled).items():
+            r[name] = v[0]
+        for name, v in sigs_from_counts(p100).items():
+            r[name + "_ge100"] = v[0]
+        if n_kept:
+            pp = sigs_from_counts(per)
+            for name, v in pp.items():
+                r[name + "_ppmed"] = float(np.nanmedian(v[np.isfinite(v)])) if np.isfinite(v).any() else np.nan
+        rows.append(r)
+        crow.append(dict(assembly=acc, **{a: int(pooled[i]) for i, a in enumerate(AA)}))
+        if (k + 1) % 500 == 0:
+            log(f"{k + 1} genomes scanned")
+    out = pd.DataFrame(rows)
+    out.to_csv(os.path.join(D, "G_signatures.csv"), index=False, float_format="%.8g")
+    pd.DataFrame(crow).to_csv(os.path.join(D, "G_counts.csv"), index=False)
+    n_ex = (out.excluded != "").sum()
+    log(f"genomes with signatures: {len(out)}; excluded by rule 5: {n_ex} "
+        f"({out[out.excluded != ''].excluded.value_counts().to_dict()})")
+
+
 def status():
     s = pd.read_csv(os.path.join(D, "G_download_status.csv"))
     sp = pd.read_csv(os.path.join(D, "G_split.csv"))
@@ -168,5 +276,7 @@ if __name__ == "__main__":
         download(int(sys.argv[2]) if len(sys.argv) > 2 else None)
     elif step == "status":
         status()
+    elif step == "signatures":
+        signatures()
     else:
         print(__doc__)

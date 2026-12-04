@@ -1,0 +1,33 @@
+section,scope,est,lo,hi,n,note
+primary,"A: controls length, pLDDT, frac<50",0.1761,0.0899,0.2598,746.0000,
+primary,B: A + composition prediction,0.0996,0.0180,0.1637,746.0000,
+primary,eligible species with positive A,5.0000,,,5.0000,
+primary,VERDICT INCONCLUSIVE,,,,746.0000,
+s1_per_species,Escherichia coli,0.1618,0.0441,0.2834,248.0000,
+s1_per_species,Bacillus subtilis,0.2488,0.0894,0.3947,184.0000,
+s1_per_species,Thermus thermophilus,0.1166,-0.0614,0.2893,141.0000,
+s1_per_species,Picrophilus torridus,0.1483,-0.0338,0.3178,118.0000,
+s1_per_species,Oleispira antarctica,0.2430,-0.0290,0.5009,55.0000,
+s2_global_ranks,"A, ranks over all species",0.1829,,,746.0000,
+s3_composition,ivywrel,-0.0722,,,746.0000,
+s3_composition,charged,-0.2773,,,746.0000,
+s3_composition,comp_pred,0.2851,,,746.0000,
+s4_without,ribosomal,0.1004,,,662.0000,flagged mean dg 3.109 vs unflagged 3.837
+s4_without,complex,0.1943,,,638.0000,flagged mean dg 3.568 vs unflagged 3.786
+s4_without,membrane,0.1334,,,692.0000,flagged mean dg 5.028 vs unflagged 3.655
+s5_edges,Bacillus subtilis,,,,184.0000,tied Tm 21; top2% 4; bottom2% 3; dg at output limits 1
+s5_edges,Escherichia coli,,,,248.0000,tied Tm 25; top2% 5; bottom2% 4; dg at output limits 1
+s5_edges,Oleispira antarctica,,,,55.0000,tied Tm 0; top2% 2; bottom2% 1; dg at output limits 0
+s5_edges,Picrophilus torridus,,,,118.0000,tied Tm 8; top2% 3; bottom2% 2; dg at output limits 0
+s5_edges,Thermus thermophilus,,,,141.0000,tied Tm 4; top2% 3; bottom2% 2; dg at output limits 0
+s5_edges,A without top and bottom 5% Tm,0.1189,,,671.0000,
+s6_disorder,"A, models with >=90% residues pLDDT>=70",0.2011,,,618.0000,
+s7_leave_one_out,Bacillus subtilis,0.1536,,,562.0000,
+s7_leave_one_out,Escherichia coli,0.1985,,,498.0000,
+s7_leave_one_out,Oleispira antarctica,0.1757,,,691.0000,
+s7_leave_one_out,Picrophilus torridus,0.1773,,,628.0000,
+s7_leave_one_out,Thermus thermophilus,0.1849,,,605.0000,
+s8_compression,kcal/mol per C (species intercepts),0.0355,,,,
+s8_compression,"Spearman dg with mean pLDDT, within species",0.0928,,,,
+s9_between_species,predictor: hotter member higher,0.7647,0.6129,0.8919,34.0000,25 clusters
+s9_between_species,IVYWREL: hotter member higher,0.7647,0.6061,0.9062,34.0000,25 clusters

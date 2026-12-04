@@ -16,6 +16,8 @@ The code in this repository is licensed separately under the MIT License.
    (CC BY 4.0). Structures are read at analysis time and are not redistributed here
    except through the derived feature values.
 
+4. **Not redistributed here** (PI decision, 3 December 2026): measured melting temperatures (ProMelt and Meltome-derived tables) and KEGG-derived orthologue tables. Only the download script, the list of protein IDs used (`calibrate_ids.csv`) and our own summary tables are included.
+
 ## Which files carry which source
 
 | File pattern | Source |

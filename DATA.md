@@ -2,6 +2,24 @@
 
 The repository does not include the datasets below. They are either third-party data we do not redistribute, too large for Git, or cached downloads that the scripts re-create. Paths are relative to the project root.
 
+## Paper 1: what is in the repository and what is not
+
+Committed: every result table behind the paper (`research/data/confirm_*`, `tree_*`, `secondary_*`, `referee_*`, `salt_bridge_his.csv`, `tree_selftest.csv`), the per-protein feature tables they are computed from (`confirm_*_signatures.csv`, `pilot_<gene>.csv`), the species-to-tip map (`gtdb_species_map.csv`), the pruned tree (`gtdb_pruned.tree`) and the supplementary tables (`research/supplement/`). With the growth-temperature table added, `confirm.py confirmatory` and `tree.py` reproduce their tables exactly from a fresh clone (checked 3 December 2026).
+
+Not committed: AlphaFold models, the full GTDB files, and third-party melting-temperature tables (see below). Download dates: UniProt entries, AlphaFold models and growth temperatures by 2 December 2026; GTDB on 2 December 2026. UniProt and AlphaFold database release numbers were not recorded.
+
+Third-party tables copied from other sources (measured melting temperatures; KEGG-derived orthologue groupings) are deliberately left out. What is published instead is the recipe: the download script (`research/fetch_data.py --meltome`), the list of protein IDs sampled for the calibration (`research/data/calibrate_ids.csv`, accession and species only), and our own summary tables.
+
+## GTDB tree and metadata: `research/data/gtdb/`
+
+- **What:** Genome Taxonomy Database release 232 (released 15 April 2026): `bac120.tree.gz` (bacterial reference tree, 2.5 MB) and `bac120_metadata.tsv.gz` (289 MB; genome GC percentage, NCBI species IDs, GTDB lineage).
+- **Source:** the GTDB release 232 download area at `https://data.gtdb.ecogenomic.org/releases/`. Licence CC BY-SA 4.0.
+- **Re-creation:** place the two files in `research/data/gtdb/`, then run `research/gtdb_map.py`. `tree.py` only needs the full tree when the committed pruned tree does not cover the requested species.
+
+## Held-out families: `research/data/scale_*`
+
+- **What:** the 60 held-out protein families, downloaded by `research/scale.py` in the order given in `research/data/scale_order.txt` (at most 200 species per family; seed 0). `scale_order.txt` and `scale_families.csv` were first committed after the confirmatory results, so their timing cannot be verified from the repository history; the family list itself (`confirmatory_families.txt`) and table checksums (`confirmatory_sha256.txt`) are in the plan commit 7ad7aee.
+
 ## AlphaFold models: `research/data/af/`, `research/data/af_filt/`
 
 - **What:** AlphaFold Protein Structure Database predicted models (one PDB file per UniProt accession), and pLDDT-filtered copies of them.

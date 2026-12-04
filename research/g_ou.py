@@ -230,6 +230,42 @@ def profile_many(S, ys, xs, Wcov=None, log_every=0):
     return out
 
 
+def direct_profile_many(S, ys, xs, Wcov=None, grid=None):
+    """NO-LAG comparison model (slouch's 'direct covariate'; PLAN_G amendment candidate, 2026-12-04):
+         y = theta + b x + gamma'w + e,   e ~ N(0, v W2(alpha)),
+    i.e. the trait tracks the tip predictor instantly and only the residual is an OU process (from the
+    root, same W2 as the lagged model). alpha -> 0 gives a Brownian-like residual, alpha -> inf white noise.
+    Same parameter count as the lagged model (theta, gamma, b, v, alpha), so the log-likelihood
+    difference lagged - direct is an AIC difference; its null distribution is calibrated by simulation.
+    theta, gamma, b and v are profiled exactly by GLS at each alpha. Returns arrays (loglik, half, b)."""
+    grid = HALF_GRID if grid is None else grid
+    ys, xs = np.atleast_2d(ys), np.atleast_2d(xs)
+    m, n = ys.shape
+    base = np.column_stack([np.ones(n)] + ([Wcov] if Wcov is not None else []))
+    best = np.full(m, -np.inf)
+    bh = np.zeros(m)
+    bb = np.zeros(m)
+    with np.errstate(all="ignore"):
+        for half in grid:
+            alpha = np.log(2) / half
+            W2 = pieces(S, alpha)[3] + 1e-10 * np.eye(n)
+            L = linalg.cholesky(W2, lower=True)
+            logdet = 2 * np.log(np.diag(L)).sum()
+            Bt = linalg.solve_triangular(L, base, lower=True)
+            Yt = linalg.solve_triangular(L, ys.T, lower=True)
+            Xt = linalg.solve_triangular(L, xs.T, lower=True)
+            _finite(Bt, Yt, Xt)
+            for k in range(m):
+                A = np.column_stack([Bt, Xt[:, k]])
+                coef, *_ = np.linalg.lstsq(A, Yt[:, k], rcond=None)
+                r = Yt[:, k] - A @ coef
+                v = (r @ r) / n
+                ll = -0.5 * (n * np.log(2 * np.pi * v) + logdet + n)
+                if ll > best[k]:
+                    best[k], bh[k], bb[k] = ll, half, coef[-1]
+    return best, bh, bb
+
+
 def simulate(S, half, b, sx2, v, x0=0.0, theta=0.0, nsim=1, rng=None):
     """Draw tip (x, y) from the exact joint Gaussian of the model."""
     alpha = np.log(2) / half

@@ -308,10 +308,11 @@ def e2_many(S, Y, Xobs, cov, tag):
     if os.path.exists(path):
         z = np.load(path)
         if z["Y"].shape == Y.shape and np.allclose(z["Y"], Y) and np.allclose(z["X"], Xobs):
-            return pd.DataFrame({k: z[k] for k in ["half", "lo", "hi", "b", "v", "cens_lo", "cens_hi"]})
+            return pd.DataFrame({k: z[k] for k in ["half", "lo", "hi", "b", "v", "cens_lo", "cens_hi", "loglik"]})
     log(f"E2 on {len(Y)} data sets ({tag})")
     res = O.profile_many(S, Y, Xobs, cov, log_every=10)
-    df = pd.DataFrame([{k: r[k] for k in ["half", "lo", "hi", "b", "v", "cens_lo", "cens_hi"]} for r in res])
+    df = pd.DataFrame([{k: r[k] for k in ["half", "lo", "hi", "b", "v", "cens_lo", "cens_hi", "loglik"]}
+                       for r in res])
     np.savez(path, Y=Y, X=Xobs, **{k: df[k].values for k in df.columns})
     return df
 

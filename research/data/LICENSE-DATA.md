@@ -1,7 +1,5 @@
 # Data license and attribution
 
-**DRAFT: to be reviewed by the PI before the repository is made public.**
-
 The data tables in this folder are derived from the sources below. The tables are distributed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with attribution to these sources.
 The code in this repository is licensed separately under the MIT License.
@@ -17,6 +15,15 @@ The code in this repository is licensed separately under the MIT License.
    except through the derived feature values.
 
 4. **Not redistributed here** (PI decision, 3 December 2026): measured melting temperatures (ProMelt and Meltome-derived tables) and KEGG-derived orthologue tables. Only the download script, the list of protein IDs used (`calibrate_ids.csv`) and our own summary tables are included.
+
+5. **Present in the commit history only.** Commits 7057e9d and 5e79a62 (1 December 2026) contain
+   `research/data/calibrate_sample.csv` (about 2,100 proteins with measured melting temperatures) and
+   `calibrate_fetch.csv` (download status). They were removed from the working tree afterwards and are kept
+   in history so that commit identifiers cited in the paper stay valid. The melting temperatures come from
+   Pailozian K, Kohout P, Damborsky J, Mazurenko S (2026), "Training and evaluation datasets for the TmProt
+   tool", Zenodo record 20067528, licence CC BY 4.0, which compiles the Meltome Atlas (Jarzab et al. 2020,
+   Nature Methods) and ProThermDB (Nikam et al. 2021, Nucleic Acids Research). Please cite those sources if
+   you use these values.
 
 ## Which files carry which source
 

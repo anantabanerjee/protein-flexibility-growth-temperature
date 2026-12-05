@@ -3,7 +3,7 @@
 Code and result tables for a three-stage study of bacterial proteins (AlphaFold models, growth temperatures from Engqvist 2018):
 
 1. **Exploratory:** 11 protein families, 17 signatures, four levels of ancestry control.
-2. **Preregistered confirmatory:** 12 tests on 57 held-out families. Plan: `research/PREREGISTRATION.md` (commit 7ad7aee; amendment 717be73; results 877bc23).
+2. **Pre-specified confirmatory:** 12 tests on 57 held-out families. Plan (committed before any confirmatory fit; an author-held repository, not an external registry): `research/PREREGISTRATION.md` (commit 7ad7aee; amendment 717be73; results 877bc23).
 3. **Tree-based sensitivity analysis:** generalised least squares with Pagel's lambda on the GTDB tree, with and without genome GC content, 68 families (plan: Addendum A, commit 74f1a11).
 
 The project began as a test of protein flexibility against growth temperature. That measure failed its positive control (`research/POSITIVE_CONTROL.md`), so no conclusion about flexibility is drawn; the older flexibility scripts are kept and described below.
@@ -192,3 +192,7 @@ Everything else needs AlphaFold models in `data/af/`, which `pilot.py` downloads
 ## Licence
 
 MIT. See `LICENSE`.
+
+## Licence
+
+Code: MIT (`LICENSE`). Derived data tables: CC BY-SA 4.0 with attribution to their sources; see `research/data/LICENSE-DATA.md`, which also lists third-party data that appear only in early commit history.

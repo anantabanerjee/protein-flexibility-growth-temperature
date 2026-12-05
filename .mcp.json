@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bio-structures": {
+      "command": "python3",
+      "args": [
+        "/Users/anantabanerjee/Code/Projects/biophysics-journey/research/mcp/bio_structures_server.py"
+      ],
+      "env": {}
+    }
+  }
+}
